@@ -28,9 +28,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,662</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">205,669</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+347</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,663</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">205,708</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+348</span></div>
 <div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,885</span></div>
 </div>
 <!-- SC:STATS:END -->
@@ -51,7 +51,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:GRID:START -->
 <div class="sc-grid">
-<a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="58" data-folders="9" data-tags="232"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 58 · 📁 9 · 🏷️ 232</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="59" data-folders="9" data-tags="232"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 59 · 📁 9 · 🏷️ 232</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="561" data-folders="46" data-tags="314"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 561 · 📁 46 · 🏷️ 314</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1412" data-folders="51" data-tags="712"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1412 · 📁 51 · 🏷️ 712</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2722" data-folders="168" data-tags="1613"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2722 · 📁 168 · 🏷️ 1613</span></span></span><span class="sc-go">→</span></a>
@@ -65,6 +65,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
+- [[주간복습_2026-11-29|주간복습_2026-11-29]]<span class="sc-recent-d">2026-11-29</span>
 - [[2026-11-29-YouTube-Digest|2026-11-29 YouTube Daily Productivity Digest]]<span class="sc-recent-d">2026-11-29</span>
 - [[블랙핑크 지수의 '블핑하우스' 시절 핵심 매력 및 비주얼 모먼트 하이라이트|블랙핑크 지수의 '블핑하우스' 시절 핵심 매력 및 비주얼 모먼트 하이라이트]]<span class="sc-recent-d">2026-11-29</span>
 - [[환자 교육 스크립트_통증·생활·운동·경과관찰_2026-11-28|환자 교육 스크립트 통증·생활·운동·경과관찰 2026-11-28]]<span class="sc-recent-d">2026-11-28</span>
@@ -72,7 +73,6 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 - [[간이신체수행평가(SPPB)|간이신체수행평가(SPPB)]]<span class="sc-recent-d">2026-11-28</span>
 - [[몬트리올 인지평가(MoCA)|몬트리올 인지평가(MoCA)]]<span class="sc-recent-d">2026-11-28</span>
 - [[2026-11-28_대사노인질환_개념학습|2026-11-28 대사노인질환 개념학습]]<span class="sc-recent-d">2026-11-28</span>
-- [[2026-11-28_대사노인질환_심층리뷰|대사노인질환 심층리뷰]]<span class="sc-recent-d">2026-11-28</span>
 
 </div>
 <!-- SC:RECENT:END -->
