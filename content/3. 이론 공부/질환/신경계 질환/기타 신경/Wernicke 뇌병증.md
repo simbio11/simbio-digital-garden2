@@ -1,7 +1,7 @@
 ---
 title: "Wernicke 뇌병증"
 created: 2026-09-25
-updated: 2026-10-14
+updated: 2026-12-01
 status: 완성
 출처: "MSD 매뉴얼 (전문가용), EFNS Guidelines on Diagnosis and Treatment of Wernicke's Encephalopathy"
 분류: 질환
@@ -75,6 +75,9 @@ tags:
 [선택적 표적 핵(유두체·시상·PAG·소뇌) 출혈성 괴사 및 신경세포 사멸]
 ```
 
+![[Wernicke 뇌병증_1_시상하부유두체3D.png|450]]
+> [그림 1: 뇌 시상하부와 유두체 부위를 붉게 표시한 정면·시상 3D 뇌 모형 — 출처: Wikimedia Commons — File:Hypothalamus image.png (CC BY-SA 2.1 jp)]
+
 ---
 
 ## 2. 병태생리 메커니즘 & 신경대사 고갈 네트워크
@@ -87,6 +90,15 @@ tags:
 
 ### 3) 코르사코프 증후군 (Korsakoff Syndrome)으로의 이행
 베르니케 뇌병증 단계에서 신속히 고용량 티아민을 투여하지 못해 시상 배내측핵(Mediodorsal nucleus)과 유두체-시상하부 연결로(Papez 회로)가 비가역적으로 파괴되면, 심각한 **선행성 기억상실증(새로운 정보를 기억하지 못함)** 및 결손된 기억을 거짓된 이야기로 메우는 **작화증(Confabulation)** 을 특징으로 하는 비가역적 만성 정신장애인 베르니케-코르사코프 증후군(WKS)으로 영구 고착된다.
+
+![[Wernicke 뇌병증_2_유두체해부강조.png|450]]
+> [그림 1: 시신경교차·뇌하수체·유두체를 라벨로 표시한 뇌저부 해부 도해(유두체 분홍 강조) — 출처: Wikimedia Commons — File:Gray1180 Corpus Mamillare highlighted.png (CC0)]
+
+![[Wernicke 뇌병증_2_대뇌관상단면유두체.png|450]]
+> [그림 2: 대뇌 관상단면에서 뇌량·시상·유두체·시신경로를 라벨로 표시한 Gray 해부 도해 — 출처: Wikimedia Commons — File:Gray718.png (Public domain)]
+
+![[Wernicke 뇌병증_2_티아민구조식.png|450]]
+> [그림 3: 피리미딘 고리와 티아졸 고리가 메틸렌 다리로 연결된 티아민(비타민 B1) 2D 구조식 — 출처: Wikimedia Commons — File:VitamineB1.png (CC BY-SA 3.0)]
 
 ---
 

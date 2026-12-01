@@ -1,7 +1,7 @@
 ---
 title: "볼프 파킨슨 화이트 wpw 증후군"
 created: 2026-09-25
-updated: 2026-10-14
+updated: 2026-12-01
 status: 완성
 출처: "MSD 매뉴얼 (전문가용), ACC/AHA/HRS Guideline for the Management of Adult Patients With Supraventricular Tachycardia"
 분류: 질환
@@ -68,6 +68,9 @@ tags:
          [QRS 융합파 형성 (넓은 QRS, 짧은 PR 간격)]
 ```
 
+![[볼프 파킨슨 화이트 wpw 증후군_1_정상vs부전도로모식도.png|450]]
+> [그림 1: 정상 전기전도로와 부전도로(accessory pathway)를 통한 우회 전도를 나란히 비교한 심장 단면 모식도 — 출처: Wikimedia Commons — File:WPW.jpeg (CC BY 3.0)]
+
 ---
 
 ## 2. 병태생리 메커니즘 & 전기생리학적 회귀 회로 네트워크
@@ -84,6 +87,9 @@ tags:
 ### 2) 조기흥분성 심방세동 (Pre-excited AF)과 심실세동(VF) 급사 기전
 WPW 환자의 20~30%에서 심방세동(AF)이 병발한다. 정상인에서는 방실결절의 불응기 때문에 심방의 400~600회/분 미세 진동이 심실로 다 전달되지 못하지만, **부전도로의 불응기가 극도로 짧은(Anterograde refractory period < 250 ms) 고위험 WPW 환자**에서는 심방의 초고속 전기 충격이 부전도로를 통해 1:1로 여과 없이 심실로 폭격(1분당 250~300회 이상)된다.
 이는 심실의 전기적 불안정성을 극대화하여 순식간에 **심실세동(Ventricular Fibrillation, VF) 및 급성 심장사(Sudden Cardiac Death)** 로 직결된다.
+
+![[볼프 파킨슨 화이트 wpw 증후군_2_델타파확대심전도.png|450]]
+> [그림 1: 짧아진 PR 간격에 이어 QRS 시작부가 사선으로 완만히 상승하는 델타파를 화살표로 지시한 심전도 확대 기록 — 출처: Wikimedia Commons — File:DeltaWave09.JPG (CC BY-SA 3.0)]
 
 ---
 
@@ -124,6 +130,12 @@ WPW 환자의 20~30%에서 심방세동(AF)이 병발한다. 정상인에서는 
            <font color="#fa7e7e">[즉각적 동기화</font>      - IV 이부틸라이드 투여
            <font color="#fa7e7e"> DC 심율동전환]</font>     - 반응 없으면 전기 심율동전환
 ```
+
+![[볼프 파킨슨 화이트 wpw 증후군_3_12유도심전도.png|450]]
+> [그림 1: I·II·III·aVR~aVF·V1~V6 12유도를 기록한 WPW 심전도 — 짧은 PR과 QRS 시작부의 사선상승(델타파)을 보인다 — 출처: Wikimedia Commons — File:Wolff-Parkinson-White syndrome 12 lead EKG.png (CC BY-SA 3.0)]
+
+![[볼프 파킨슨 화이트 wpw 증후군_3_부전도로전도비교.png|450]]
+> [그림 2: Pre-excitation·Orthodromic AVRT·Antidromic AVRT 세 패널로 전도 경로와 심전도 소견(짧은 PR, 델타파, 역행성 P파)을 비교한 그림 — 출처: Wikimedia Commons — File:Electrocardiographic features of pre excitation, orthrodromic, and antidromic AVRT.jpg (CC BY 4.0)]
 
 ---
 
