@@ -69,3 +69,9 @@ category: 평가도구
 ## 8. 참고문헌
 
 1. Pham TP, et al. (2026). Relative Efficacy of Next-Generation Incretin Therapies for Cardio-Renal Protection in Type 2 Diabetes: Evidence From a Network Meta-Analysis. *Diabetes Obes Metab*. PMID: 41804851
+
+---
+
+## 📎 개념 학습 보충 (2026-12-03 논문 연계)
+
+- 비당뇨성 CKD 임상시험 선정 기준 및 [[eGFR]] 연계 (FIND-CKD, NEJM 2026, [PMID 42246672](https://pubmed.ncbi.nlm.nih.gov/42246672/)): 비당뇨성 [[만성 신장 질환]]에서 [[피네레논]]의 신보호 효과를 입증한 FIND-CKD 3상 시험은 [[RAS 억제제]] 복용 중이면서 [[eGFR]] 25~<90 mL/min/1.73m² 및 UACR 200~≤3,500 mg/g인 알부민뇨 동반 비당뇨성 CKD 환자를 대상으로 했다. 이번 회차에서 [[eGFR]] 독립 노트를 신설해 UACR–eGFR 2축 체계를 상호 연결했다. (연계: [[2026-12-03_통합의학약리학_개념학습]])

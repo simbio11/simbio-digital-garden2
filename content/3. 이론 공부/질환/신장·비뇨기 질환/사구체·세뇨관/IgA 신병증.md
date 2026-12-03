@@ -1,5 +1,6 @@
 ---
 aliases:
+  - IgA 신증
   - IgA 신병증
   - IgA Nephropathy
   - IgAN

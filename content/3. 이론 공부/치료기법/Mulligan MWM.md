@@ -69,3 +69,13 @@ category: 치료기법
 1. Hegazy MMA, et al. (2026). Comparative effects of neural mobilization, mulligan, and maitland mobilization techniques in patients with tennis elbow: A randomized clinical trial. *J Back Musculoskelet Rehabil*. 39(5):1727-1738. PMID: 42095617
 
 2. Dunning J, et al. (2024). Percutaneous tendon dry needling and thrust manipulation as an adjunct to multimodal physical therapy in patients with lateral elbow tendinopathy: A multicenter randomized clinical trial. *Clin Rehabil*. 38(8):1063-1079. PMID: 38676324
+
+---
+
+## 📎 개념 학습 보충 (2026-12-03 논문 연계)
+
+- **무릎 퇴행성 관절염 이중눈가림 샴 대조 RCT (Medicina 2026;62(10):2016, [PMID 42942546](https://pubmed.ncbi.nlm.nih.gov/42942546/) · [PMC13706732](https://pmc.ncbi.nlm.nih.gov/articles/PMC13706732/))**:
+  - **대상·설계**: Kellgren-Lawrence 2~3등급 [[퇴행성 슬관절염]] 40명(VAS >3)에게 표준 교육+레그컬 근력운동에 더해 MWM vs [[샴 대조군]]을 주 2회×4주(총 8회기) 적용(평균 출석 6.7회).
+  - **경골 활주 선별 프로토콜**: 앙와위에서 시술자가 경골에 **전두면 내·외측 → 시상면 전·후방 → 횡단면 회전** 활주를 순차 적용해 가장 통증 없이 ROM이 열리는 방향을 탐색(복수 시 부분 스쿼트 체중부하 평가로 확정) → 중간 가동범위에서 활주를 유지한 채 능동 무통성 굴곡·신전 + 끝범위 과압, **회당 3세트 × 10회**.
+  - **핵심 결과**: 4주 후 양군 모두 [[C반응성 단백질]](CRP)·VAS·WOMAC·근력이 개선되었으나 ANCOVA 군간 비교에서 염증·통증·기능·근력은 유의차가 없었고, 슬관절 굴곡 [[관절가동범위]](ROM)만 MWM군이 샴군 대비 +6.57° 유의하게 우월했다(95% CI 0.14–13.00, p=0.046; 군내 +17.5° vs +5.0°).
+  - **임상 해석**: 전신 염증 감소와 통증·기능 호전은 공통 시행한 [[저항운동]]이 주도했고, MWM 고유의 [[위치결함]] 교정과 [[기계수용기]] 입력은 **특이적 굴곡 각도 확보**를 담당한다. 무릎이 뻣뻣해 각도가 안 나오는 환자에서 운동 전 MWM을 먼저 배치하는 근거가 된다. (연계: [[2026-12-03_통합의학약리학_개념학습]])
