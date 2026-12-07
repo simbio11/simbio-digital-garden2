@@ -85,3 +85,10 @@ category: 평가도구
 ## 7. 참고문헌 및 최신 근거
 1. Bronfort G, et al. (2026). Spinal Manipulation and Clinician-Supported Biopsychosocial Self-Management for Acute Back Pain: The PACBACK Randomized Clinical Trial. *JAMA*. 335(6):497-510. [PMID: 41460638](https://pubmed.ncbi.nlm.nih.gov/41460638/)
    - **핵심 요약**: 요통 만성화 위험 선별도구로 중등도~고위험군 1,000명을 선별한 뒤, 생물심리사회적 자기관리 코칭이 1년 기능장애를 유의하게 개선함을 입증한 대규모 무작위 임상시험.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-07 논문 연계)
+- **근거 논문**: [[2026-12-07_근골격계-척추관절_심층리뷰]] 논문 2 — PACBACK 3상 RCT (n=1,000, PMID: 42223934)
+- **층화 선별 도구로서의 위상**: PACBACK은 STarT Back 도구 기준 **만성화 중등도~고위험군**(발병/악화 2~12주, NRS ≥3) 성인 1,000명을 선별 등록했다.
+- **임상적 함의**: STarT Back으로 심리사회적 위험이 확인된 환자에게는 수동적 도수교정([[추나]]·[[HVLA]]) 단독으로는 1년 만성화 궤적을 꺾지 못하므로, 선별 직후부터 4~8회 [[통증신경과학 교육]]+자가관리 코칭으로 자원을 배분해야 한다.
