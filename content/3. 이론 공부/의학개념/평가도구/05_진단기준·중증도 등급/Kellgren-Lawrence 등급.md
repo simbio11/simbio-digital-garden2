@@ -75,3 +75,11 @@ tags:
 - 주의: 고관절에서는 KL 등급보다 **Tönnis 분류**를 쓰는 문헌이 많다. 고관절 논문을 읽을 때 등급 체계가 무엇인지 먼저 확인하지 않으면 중증도를 오독한다.
 - 등급은 방사선 소견일 뿐 통증 강도와 일치하지 않는다. 임상 결정은 등급 + 야간통 + 보행거리 + [[WOMAC]] 변화를 함께 보고 내린다.
 - 관련: [[골관절증(고관절)]] · [[인공고관절 전치환술]] · [[WOMAC]] · [[Harris Hip Score]]
+
+---
+
+## 📎 개념 학습 보충 (2026-12-08 논문 연계)
+- **연계 논문**: Frequency-Dependent Effects of Warm Needle Acupuncture in Patients With Knee Osteoarthritis With Cold-Dampness Obstruction Syndrome (*Pain Research & Management* 2026;2026(1):e1674261, [PMID: 42841454](https://pubmed.ncbi.nlm.nih.gov/42841454/))
+- **이 개념에서의 역할**: [[퇴행성 슬관절염]] 한습비증 [[온침]] 빈도 RCT에서 대상 환자 선정 기준(KL 1~3기 포함, 말기 KL 4기 제외)으로 적용됐다.
+- **임상 핵심 및 주의**: 초기 2주 주 5회 고빈도 온침의 빠른 통증·AROM 개선 효과는 KL 1~3기 경~중등도 구조적 손상 환자에서 입증된 것이므로, KL 4기 말기 관절염 환자에게 동일 예후를 외삽하지 않도록 설명 시 구분해야 한다.
+- **관련 개념**: [[퇴행성 슬관절염]] · [[WOMAC]] · [[온침]]

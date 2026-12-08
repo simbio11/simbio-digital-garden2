@@ -95,3 +95,11 @@ category: 평가도구
 ## 7. 참고문헌 및 최신 근거
 1. Dunning J, et al. (2024). Percutaneous tendon dry needling and thrust manipulation as an adjunct to multimodal physical therapy in patients with lateral elbow tendinopathy: A multicenter randomized clinical trial. *Clin Rehabil*. 38(8):1063-1079. [PMID: 38676324](https://pubmed.ncbi.nlm.nih.gov/38676324/)
    - **핵심 요약**: 외측 팔꿈치 힘줄병증 환자에서 건침과 도수교정 병행 시 3개월 시점 환자평가 테니스엘보 설문의 임상적 최소 중요 변화 초과 개선, 큰 효과크기 및 반응자 치료필요수를 보고한 다기관 무작위 임상시험.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-08 논문 연계)
+- **연계 논문**: Focused shock wave and ultrasound therapies in the treatment of lateral epicondylitis - a randomized control trial (*Scientific Reports* 2024;14(1):26053, [PMID: 39472446](https://pubmed.ncbi.nlm.nih.gov/39472446/))
+- **이 개념에서의 역할**: 만성 [[외측상과염]] 3군 RCT(n=60)에서 상지 특이 기능 변화를 평가하는 핵심 종점으로 사용되어, 6주와 12주 모두에서 집중형 [[체외충격파]]+[[심부 횡마찰 마사지]] 군(58.53→12.93, −80.09%)이 [[치료적 초음파]] 군(55.18→27.95, −44.75%) 대비 유의한 우위(p=0.005)를 변별했다.
+- **임상 핵심 및 주의**: 같은 연구에서 [[악력]] 변화율은 군간 차이가 비유의(p>0.05)였던 반면 [[PRTEE]]는 뚜렷한 차이를 포착해, 팔꿈치 건병증 추적 시 주관적 기능·통증 특이 척도의 민감도를 재확인했다.
+- **관련 개념**: [[외측상과염]] · [[체외충격파]] · [[악력]]

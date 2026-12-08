@@ -122,3 +122,11 @@ category: 평가도구
 ## 📎 개념 학습 보충 (2026-12-03 논문 연계)
 
 - **무릎 OA MWM vs 샴 MWM RCT 4주 결과 (Medicina 2026, [PMID 42942546](https://pubmed.ncbi.nlm.nih.gov/42942546/))**: 양군 모두 표준 [[저항운동]]을 병행한 4주 중재 후 WOMAC 총점이 기저 대비 유의하게 감소했다(MWM -19.9점 vs 샴 -13.3점). 그러나 ANCOVA 군간 비교에서는 유의차가 없어(p=0.796), MWM의 추가 이득은 WOMAC 총점보다 슬관절 굴곡 [[관절가동범위]](+6.57°, p=0.046)에 특이적으로 나타났다. (연계: [[Mulligan MWM]] · [[퇴행성 슬관절염]] · [[2026-12-03_통합의학약리학_개념학습]])
+
+---
+
+## 📎 개념 학습 보충 (2026-12-08 논문 연계)
+- **연계 논문**: Frequency-Dependent Effects of Warm Needle Acupuncture in Patients With Knee Osteoarthritis With Cold-Dampness Obstruction Syndrome (*Pain Research & Management* 2026;2026(1):e1674261, [PMID: 42841454](https://pubmed.ncbi.nlm.nih.gov/42841454/))
+- **이 개념에서의 역할**: [[퇴행성 슬관절염]] [[온침]] 빈도 비교 RCT에서 통증 하위척도(0~20점)가 일차 평가지표로, 경직·기능 하위척도가 이차 평가지표로 사용됐다.
+- **임상 핵심 및 주의**: 고빈도(주 5회×2주) vs 저빈도(주 2회×2주) 간 [[WOMAC]] 통증 차이는 2주(3.07점, p<0.001)·6주(1.81점, p=0.001)·12주(1.214점, p=0.034)까지 유지된 반면, 경직(p=0.141)과 기능(p=0.069)은 12주에 군간 유의성을 상실해 통증과 기능·경직 궤적의 시간적 해리를 보여줬다.
+- **관련 개념**: [[퇴행성 슬관절염]] · [[온침]] · [[Kellgren-Lawrence 등급]]
