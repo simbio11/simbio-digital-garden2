@@ -7,7 +7,7 @@ tags:
   - 개념사전
   - 메타분석
   - 네트워크
-출처: "PMID: 41110662"
+출처: "[PMID 41110662](https://pubmed.ncbi.nlm.nih.gov/41110662/)"
 aliases:
   - SUCRA
   - Surface Under the Cumulative Ranking curve
@@ -94,10 +94,16 @@ category: 평가도구
 ---
 
 ## 📎 개념 학습 보충 (2026-12-07 논문 연계)
-- **근거 논문**: [[2026-12-07_근골격계-척추관절_심층리뷰]] 논문 1 — [[요추 추간판 탈출증]] [[뜸]] 병용요법 50편 [[네트워크 메타분석]] (PMID: 42222533)
+- **근거 논문**: [[2026-12-07_근골격계-척추관절_심층리뷰]] 논문 1 — [[요추 추간판 탈출증]] [[뜸]] 병용요법 50편 [[네트워크 메타분석]] ([PMID 42222533](https://pubmed.ncbi.nlm.nih.gov/42222533/))
 - **결과 지표별 서열 분화 사례**:
   - **통증(VAS)**: [[추나]]+[[뜸]] 87.6%(1위) > [[침]]+[[뜸]] 82.6%
   - **기능장애([[ODI]])**: [[침]]+[[뜸]] 99.9%(1위) > [[추나]]+[[뜸]] 85.2%
   - **증상([[JOA 점수]])**: 통상치료+[[뜸]] 99.6%(1위) > [[추나]]+[[뜸]] 88.1%
   - **완치율**: [[추나]]+[[뜸]] 97.2%(1위, RR 2.45)
 - **해석 주의**: SUCRA 1위라도 포함된 개별 RCT의 비뚤림 위험(RoB 2 고위험 19/50편, 저위험 2/50편)과 [[GRADE 근거수준]](VAS 매우 낮음~낮음 vs ODI·JOA·완치율 중등도)을 함께 보지 않으면 순위를 과신할 위험이 있다.
+
+## 출처 및 참고문헌
+- [SUCRA 개념 제안 및 수리적 정의 원논문] Salanti G et al. (2011). Graphical methods and numerical summaries for presenting results from multiple-treatment meta-analysis: an overview and tutorial. *J Clin Epidemiol*. 64(2):163-171. [PMID 20688472](https://pubmed.ncbi.nlm.nih.gov/20688472/)
+- [고령자 낙상 예방 운동 네트워크 메타분석 적용 예] Cheng M et al. (2026). Optimal type and dose of exercise to improve fall behavior in older adults: A systematic evaluation and network meta-analysis. *Ageing Res Rev*. 113:102924. [PMID 41110662](https://pubmed.ncbi.nlm.nih.gov/41110662/)
+- [만성 요통 TENS/ICT 주파수별 네트워크 메타분석 적용 예] Wang JJ et al. (2026). Frequencies of transcutaneous electrical nerve stimulation and interferential current for chronic low back pain: a network meta-analysis. *Ann Phys Rehabil Med*. 69(3):102056. [PMID 41275581](https://pubmed.ncbi.nlm.nih.gov/41275581/)
+- [요추 추간판 탈출증 뜸 병용 네트워크 메타분석·RoB/GRADE 병행 해석 예] Du D et al. (2026). Comparative effectiveness of moxibustion-based combination therapies for lumbar disc herniation: a systematic review and network meta-analysis of 50 randomized trials. *Front Neurol*. 17:1809677. [PMID 42222533](https://pubmed.ncbi.nlm.nih.gov/42222533/)

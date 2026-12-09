@@ -8,7 +8,7 @@ tags:
   - 도수치료
   - 수기치료
   - 중재로테이션
-출처: "PMID: 37176750"
+출처: "[PMID 37176750](https://pubmed.ncbi.nlm.nih.gov/37176750/)"
 aliases:
   - HVLA
   - High Velocity Low Amplitude
@@ -113,7 +113,7 @@ category: 수기·도수 중재
 ---
 ## 📎 개념 학습 보충 (2026-10-26 논문 연계)
 ### 이 논문에서의 역할 — 보충
-2026-10-26 회차 논문 2번(PMID 32931763)은 흉요추 이행부(T11~L1) 회전 제한을 표적으로 하는 Maigne 기법을 HVLA 계열 술기로 사용했다.
+2026-10-26 회차 논문 2번([PMID 32931763](https://pubmed.ncbi.nlm.nih.gov/32931763/))은 흉요추 이행부(T11~L1) 회전 제한을 표적으로 하는 Maigne 기법을 HVLA 계열 술기로 사용했다.
 
 ### 새로 확인된 내용
 - 기법 성격: 요추 전체를 흔드는 비특이적 교정이 아니라, 전환 분절의 회전을 회복시키는 접근이다. 환자를 측와위 또는 복와위로 두고 극돌기·횡돌기·후관절에 접촉을 잡은 뒤 상부 체간을 회전시켜 관절을 잠그고 짧은 추력을 넣는다.
@@ -134,6 +134,13 @@ category: 수기·도수 중재
 ---
 
 ## 📎 개념 학습 보충 (2026-12-07 논문 연계)
-- **근거 논문**: [[2026-12-07_근골격계-척추관절_심층리뷰]] 논문 2 — PACBACK 3상 RCT (n=1,000, PMID: 42223934)
+- **근거 논문**: [[2026-12-07_근골격계-척추관절_심층리뷰]] 논문 2 — PACBACK 3상 RCT (n=1,000, [PMID 42223934](https://pubmed.ncbi.nlm.nih.gov/42223934/))
 - **적용 범위 및 한계**: PACBACK에서 물리치료사·카이로프랙터가 T5~L5 및 [[천장관절]]에 HVLA 쓰러스트 및 등급 1~4 관절가동술을 적용했으나, 10~12개월 만성 요통 이행 예방에서는 표준 약물치료 대비 무효였다(−0.3점).
 - **금기 재확인**: 연구 제외·중단 기준대로 요추 유합술 기왕력, 척추 골절·골다공증, 진행성 신경학적 결손(신경근 마비·마미 증후군), 염증성 척추관절병증 환자에서는 HVLA 교정이 절대 금기다.
+
+## 8. 출처 및 참고문헌
+- [만성 요통 척추교정술 메타분석] Rubinstein SM et al. (2019). Benefits and harms of spinal manipulative therapy for the treatment of chronic low back pain: systematic review and meta-analysis of randomised controlled trials. *BMJ*. 364:l689. [PMID 30867144](https://pubmed.ncbi.nlm.nih.gov/30867144/)
+- [만성 요통 개별환자 메타분석] de Zoete A et al. (2021). The effect of spinal manipulative therapy on pain relief and function in patients with chronic low back pain: an individual participant data meta-analysis. *Physiotherapy*. 112:121-134. [PMID 34049207](https://pubmed.ncbi.nlm.nih.gov/34049207/)
+- [만성 요통 이행 예방 3상 RCT (PACBACK)] Bronfort G et al. (2026). Spinal Manipulation and Clinician-Supported Self-Management for Preventing Chronic Low Back Pain Impact: The PACBACK Randomized Clinical Trial. *JAMA Intern Med*. 186(8):952-963. [PMID 42223934](https://pubmed.ncbi.nlm.nih.gov/42223934/)
+- [요추 신경근병증 척추교정술 RCT] Ghasabmahaleh SH et al. (2021). Spinal Manipulation for Subacute and Chronic Lumbar Radiculopathy: A Randomized Controlled Trial. *Am J Med*. 134(1):135-141. [PMID 32931763](https://pubmed.ncbi.nlm.nih.gov/32931763/)
+- [외측 상과건병증 thrust manipulation 다기관 RCT] Dunning J et al. (2024). Percutaneous tendon dry needling and thrust manipulation as an adjunct to multimodal physical therapy in patients with lateral elbow tendinopathy: A multicenter randomized clinical trial. *Clin Rehabil*. 38(8):1063-1079. [PMID 38676324](https://pubmed.ncbi.nlm.nih.gov/38676324/)
