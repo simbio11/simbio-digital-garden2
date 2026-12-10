@@ -110,3 +110,10 @@ category: 평가도구
 - **해석 주의**: 2%p 차이는 군 평균 수준에서는 유의하지만, 개별 환자 판정에서 쓰는 최소 검출 변화(MDC)보다 작을 수 있다. 한 사람의 호전을 판정할 때 2%p를 근거로 삼지 말고, 3방향(전방·후내·후외) 프로파일과 좌우 비대칭을 함께 본다.
 - **측정 조건**: 하지 길이로 정규화하고, 맨발·동일 신발 조건을 유지한다. 상지 고정 여부와 발판 도달 방식(가벼운 접촉)을 시험 내내 동일하게 유지해야 재측정 비교가 성립한다.
 - 함께 보기: [[혈류제한 운동]] · [[전방십자인대 재건술]] · [[복귀 기준]]
+
+## 출처 및 참고문헌
+1. **SEBT 및 하체 Y-Balance Test(YBT-LQ)의 측정 신뢰도 체계적 문헌고찰**: Powden CJ et al. (2019). The Reliability of the Star Excursion Balance Test and Lower Quarter Y-Balance Test in Healthy Adults: A Systematic Review. *Int J Sports Phys Ther*. 14(5):683-694. [PMID 31598406](https://pubmed.ncbi.nlm.nih.gov/31598406/)
+2. **하지 부상 예측 인자로서의 SEBT 복합점수·좌우 비대칭 기준**: Plisky PJ et al. (2006). Star Excursion Balance Test as a predictor of lower extremity injury in high school basketball players. *J Orthop Sports Phys Ther*. 36(12):911-9. [PMID 17193868](https://pubmed.ncbi.nlm.nih.gov/17193868/)
+3. **외측 발목 염좌 환자에서의 SEBT 최소 검출 변화(MDC) 및 신뢰도**: Pierobon A et al. (2020). Minimal detectable change and reliability of the star excursion balance test in patients with lateral ankle sprain. *Physiother Res Int*. 25(4):e1850. [PMID 32458531](https://pubmed.ncbi.nlm.nih.gov/32458531/)
+4. **만성 발목 불안정성(CAI)에서 균형 훈련 및 Maitland 관절가동술의 SEBT 개선 효과**: McKeon PO et al. (2008). Balance training improves function and postural control in those with chronic ankle instability. *Med Sci Sports Exerc*. 40(10):1810-9. [PMID 18799992](https://pubmed.ncbi.nlm.nih.gov/18799992/) · Tang F et al. (2024). The effect of joint mobilization of Maitland on chronic ankle instability: A randomized trial. *Medicine (Baltimore)*. 103(32):e39100. [PMID 39121319](https://pubmed.ncbi.nlm.nih.gov/39121319/)
+5. **전방십자인대 재건술(ACLR) 후 혈류제한(BFR) 재활의 YBT 동적 균형 평가**: Zheng QY et al. (2026). Blood flow restriction as an adjunct during mid-stage rehabilitation after ACL reconstruction: a randomized sham-controlled study. *BMC Musculoskelet Disord*. 27(1). [PMID 42092903](https://pubmed.ncbi.nlm.nih.gov/42092903/)

@@ -102,3 +102,9 @@ category: 치료기법
 
 ## 7. 함께 보기
 - [[Maitland 관절가동술]] · [[Mulligan MWM]] · [[도수치료]] · [[추나]] · [[HVLA]] · [[신경가동술]] · [[CMC 골관절염]] · [[압통역치(PPT)]] · [[관문조절설]] · [[Aβ 섬유]] · [[WDR 뉴런]] · [[중추 감작]] · [[등척성 운동]] · [[운동요법]] · [[MCID]] · [[GRADE 근거수준]]
+
+## 8. 출처 및 참고문헌
+1. **엄지 수근중수관절(CMC) 골관절염에서 Kaltenborn 관절가동술의 저통각 및 운동 효과 RCT**: Villafañe JH et al. (2011). Hypoalgesic and motor effects of kaltenborn mobilization on elderly patients with secondary thumb carpometacarpal osteoarthritis: a randomized controlled trial. *J Manipulative Physiol Ther*. 34(8):547-56. [PMID 21899891](https://pubmed.ncbi.nlm.nih.gov/21899891/)
+2. **편측 Kaltenborn 관절가동술의 반대측 감각·운동 효과(2차 분석)**: Villafañe JH et al. (2014). Contralateral sensory and motor effects of unilateral kaltenborn mobilization in patients with thumb carpometacarpal osteoarthritis: a secondary analysis. *J Phys Ther Sci*. 26(6):807-12. [PMID 25013272](https://pubmed.ncbi.nlm.nih.gov/25013272/)
+3. **동결견(유착성 관절낭염)에서 Kaltenborn 가동술의 가동범위·통증·기능 개선 RCT**: Hammad SM et al. (2019). Comparing the effectiveness of kaltenborn mobilization with thermotherapy versus kaltenborn mobilization alone in patients with frozen shoulder [adhesive capsulitis]: A randomized control trial. *J Pak Med Assoc*. 69(10):1421-1424. [PMID 31622290](https://pubmed.ncbi.nlm.nih.gov/31622290/) · Pattnaik S et al. (2023). Comparison of Kaltenborn mobilization technique and muscle energy technique on range of motion, pain and function in subjects with chronic shoulder adhesive capsulitis. *Hong Kong Physiother J*. 43(2):149-159. [PMID 37583922](https://pubmed.ncbi.nlm.nih.gov/37583922/)
+4. **Kaltenborn-Evjenth 개념, 요철 법칙(Convex-Concave Rule) 및 I~III 등급 체계 원전**: Kaltenborn FM (2011). *Manual Mobilization of the Joints: The Extremities* (Vol. 1, 7th ed.). Orthopedic Physical Therapy Products (OPTP).
