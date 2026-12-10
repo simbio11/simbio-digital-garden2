@@ -116,3 +116,16 @@ category: 평가도구
 
 - **연계 논문**: Sloan 등 (OPTION-DM), *The Lancet* 2022;400(10353):680-690 ([PMID: 36007534](https://pubmed.ncbi.nlm.nih.gov/36007534/)) — [[2026-12-04_신경계통증의학_심층리뷰]]
 - **투약 용량 기준**: [[당뇨병성 말초신경병증]] 시험에서 [[프레가발린]]은 eGFR ≥60 mL/min/1.73m² 시 최대 600 mg/일까지 증량했으나, **eGFR 30~59 구간에서는 최대 300 mg/일(75→150→300 mg)**로 상한을 절반 감량하고 eGFR <30은 제외했다. 신장 배설 약물 적정 시 eGFR 확인이 필수다.
+
+## 출처 및 참고문헌
+- Inker LA, Eneanya ND, Coresh J, et al. (2021). New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race. *N Engl J Med*. 385(19):1737-1749. [PMID 34554658](https://pubmed.ncbi.nlm.nih.gov/34554658/)
+  - 대응 근거: CKD-EPI 2021 인종 배제 추정식 및 Cr-CysC 병합식.
+- Awdishu L, Maxson R (2025). KDIGO 2024 clinical practice guideline on evaluation and management of chronic kidney disease: A primer on what pharmacists need to know. *Am J Health Syst Pharm*. 82(12):660-671. [PMID 40197825](https://pubmed.ncbi.nlm.nih.gov/40197825/)
+  - 대응 근거: KDIGO 2024 CKD 평가·병기 분류 및 시스타틴 C 권고.
+- Kusunoki H, Tsuji S, Kusukawa T, et al. (2021). Relationships between cystatin C- and creatinine-based eGFR in Japanese rural community-dwelling older adults with sarcopenia. *Clin Exp Nephrol*. 25(3):231-239. [PMID 33090338](https://pubmed.ncbi.nlm.nih.gov/33090338/)
+  - 대응 근거: 근감소증·고령자에서 크레아티닌 기반 eGFR 왜곡 및 시스타틴 C 비교.
+- Heerspink HJL, Neuen BL, et al. (2026). Finerenone in Persons with Chronic Kidney Disease without Diabetes. *N Engl J Med*. 395(6):533-545. [PMID 42246672](https://pubmed.ncbi.nlm.nih.gov/42246672/)
+  - 대응 근거: 연간 eGFR slope 기반 신기능 저하 지연 평가(FIND-CKD).
+- Tesfaye S, Sloan G, et al. (2022). Comparison of amitriptyline supplemented with pregabalin, pregabalin supplemented with amitriptyline, and duloxetine supplemented with pregabalin for the treatment of diabetic peripheral neuropathic pain (OPTION-DM). *Lancet*. 400(10353):680-690. [PMID 36007534](https://pubmed.ncbi.nlm.nih.gov/36007534/)
+  - 대응 근거: eGFR 구간별 신배설 약물 용량 조절 기준.
+
