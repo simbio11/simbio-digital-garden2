@@ -28,10 +28,10 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,738</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">209,516</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+72</span></div>
-<div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,926</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,742</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">209,523</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+76</span></div>
+<div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,929</span></div>
 </div>
 <!-- SC:STATS:END -->
 
@@ -55,7 +55,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="314"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 314</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1416" data-folders="51" data-tags="724"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1416 · 📁 51 · 🏷️ 724</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2745" data-folders="168" data-tags="1630"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2745 · 📁 168 · 🏷️ 1630</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="623" data-folders="125" data-tags="161"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 623 · 📁 125 · 🏷️ 161</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="627" data-folders="125" data-tags="164"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 627 · 📁 125 · 🏷️ 164</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1171" data-folders="54" data-tags="476"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1171 · 📁 54 · 🏷️ 476</span></span></span><span class="sc-go">→</span></a>
 </div>
 <!-- SC:GRID:END -->
@@ -65,14 +65,14 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
+- [[부동산 브리핑-2026-12-11|서울 그 외·도심권 14구 스냅샷 · 성북구 딥다이브 · 격주 지방 특집(천안 서북구)]]<span class="sc-recent-d">2026-12-11</span>
+- [[개원 리서치-2026-12-11|개원 리서치-2026-12-11]]<span class="sc-recent-d">2026-12-11</span>
+- [[세종 나성·새롬·도담_후보지카드|세종 나성·새롬·도담_후보지카드]]<span class="sc-recent-d">2026-12-11</span>
+- [[주식 브리핑-2026-12-11|주식 브리핑-2026-12-11]]<span class="sc-recent-d">2026-12-11</span>
+- [[2주차_주식·매크로_주간_요약|2주차 주식·매크로 주간 요약]]<span class="sc-recent-d">2026-12-11</span>
 - [[탄시논 IIA|탄시논 IIA]]<span class="sc-recent-d">2026-12-10</span>
 - [[케타민|케타민]]<span class="sc-recent-d">2026-12-10</span>
 - [[CK18-M30|CK18-M30]]<span class="sc-recent-d">2026-12-10</span>
-- [[MRI-PDFF|MRI-PDFF]]<span class="sc-recent-d">2026-12-10</span>
-- [[2026-12-10_통합의학약리학_개념학습|2026-12-10 통합의학약리학 개념학습]]<span class="sc-recent-d">2026-12-10</span>
-- [[2026-12-10_통합의학약리학_심층리뷰|통합의학약리학 심층리뷰]]<span class="sc-recent-d">2026-12-10</span>
-- [[2026-W50 주간 결산|2026-W50 주간 결산]]<span class="sc-recent-d">2026-12-10</span>
-- [[주식 브리핑-2026-12-10|주식 브리핑-2026-12-10]]<span class="sc-recent-d">2026-12-10</span>
 
 </div>
 <!-- SC:RECENT:END -->
