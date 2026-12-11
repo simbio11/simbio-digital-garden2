@@ -1,7 +1,7 @@
 ---
 title: rTMS
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-11
 tags:
   - 이론
   - 치료기법
@@ -70,3 +70,11 @@ tags:
 4. Wang Z, et al. (2025). Clinical efficacy observation of repetitive magnetic stimulation for treating upper limb spasticity after stroke. *Sci Rep*. 15(1):17722. PMID: 40399427
 
 5. Lefaucheur JP, et al. (2020). Evidence-based guidelines on the therapeutic use of repetitive transcranial magnetic stimulation (rTMS): An update (2014-2018). *Clin Neurophysiol*. 131(2):474-528. PMID: 31901449
+
+---
+## 📎 개념 학습 보충 (2026-12-11 논문 연계)
+
+- **연계 논문**: Stokes R, et al. (2026). *Neuropsychopharmacology* 51(12):2740-2749 ([PMID 42162266](https://pubmed.ncbi.nlm.nih.gov/42162266/))
+- **이번 논문에서의 역할**: 기존 10 Hz [[rTMS]]보다 소요시간을 단축한 패턴화 프로토콜인 [[간헐적 세타버스트 자극(iTBS)]](좌측 DLPFC, 80% rMT, 50 Hz 3중 펄스 5 Hz 간격 2초 자극/8초 휴지, 600펄스)을 [[섬유근육통]]에 적용한 근거를 추가했다.
+- **임상 핵심 추가**: 좌측 DLPFC iTBS는 [[FIQR]]·[[중추감작척도(CSI)]]를 크게 낮췄으나, [[D-시클로세린]] 병용 시 우울(MADRS)은 추가 호전된 반면 전신 통증(FIQR) 추가 감소는 없어 통증 처리에서 M1 표적 대비 DLPFC 표적의 특이적 차이를 시사했다.
+- **함께 보기**: [[간헐적 세타버스트 자극(iTBS)]] · [[신경가소성]] · [[NMDA 수용체]] · [[섬유근육통]] · [[2026-12-11_신경계통증의학_개념학습]]

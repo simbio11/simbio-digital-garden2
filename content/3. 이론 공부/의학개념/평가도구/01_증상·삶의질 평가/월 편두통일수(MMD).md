@@ -1,7 +1,7 @@
 ---
 title: 월 편두통일수(MMD)
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-11
 tags:
   - 이론
   - 개념사전
@@ -77,3 +77,10 @@ category: 평가도구
   * [연구 요약] 28편 시험의 MMD 궤적을 모형화해 위약 효과와 약물 고유 효과를 분리했다(고유 효과 월 −1.5~−2.0일).
 - Pozo-Rosich P, Ailani J, Ashina M, et al. Atogepant for the preventive treatment of chronic migraine (PROGRESS): a randomised, double-blind, placebo-controlled, phase 3 trial. *Lancet*. 2023;402(10404):775-785 ([PMID 37516125](https://pubmed.ncbi.nlm.nih.gov/37516125/))
   * [연구 요약] 만성 편두통 3상 시험으로, 1차 종료점을 12주 평균 월 편두통일수 변화로 설정했다.
+
+---
+## 📎 개념 학습 보충 (2026-12-11 논문 연계)
+
+- **연계 논문**: Tassorelli C, et al. (2026). *Neurology* 107(12):e218773 ([PMID 43056654](https://pubmed.ncbi.nlm.nih.gov/43056654/))
+- **이번 논문에서의 역할**: 삽화성 [[편두통]] 4상 시험에서 기저 MMD 7.7~8.0일 환자의 1~12주 MMD 변화량(일차지표)과 중등도~중증 MMD $\ge 50\%$ 반응률(핵심 이차지표)을 측정했다. [[리메게판트]] QD군은 −4.0일(위약 대비 −1.8일, $p<0.0001$) 및 $\ge 50\%$ 반응률 60.5%를 기록했다.
+- **함께 보기**: [[리메게판트]] · [[편두통]] · [[CGRP 표적 약물]] · [[2026-12-11_신경계통증의학_개념학습]]
