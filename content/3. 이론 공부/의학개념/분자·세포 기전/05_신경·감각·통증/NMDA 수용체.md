@@ -63,3 +63,23 @@ category: 분자·세포 기전
 - **이번 논문에서의 역할**: [[간헐적 세타버스트 자극(iTBS)]]의 장기강화(LTP) 유사 [[신경가소성]]을 증폭하기 위해 NMDA 수용체 글리신 부위 부분 작용제인 [[D-시클로세린]] 100 mg(시술 90분 전 경구)을 병용했다.
 - **임상 핵심 추가**: [[D-시클로세린]]을 통한 NMDA 수용체 조절은 좌측 DLPFC 회로의 우울·정동 증상(MADRS·CGI-I) 개선은 유의하게 증강했으나, [[섬유근육통]]의 전신 통증·[[FIQR]]에서는 천장/바닥 효과로 추가 이득을 보이지 않았다.
 - **함께 보기**: [[신경가소성]] · [[D-시클로세린]] · [[간헐적 세타버스트 자극(iTBS)]] · [[중추 감작]] · [[2026-12-11_신경계통증의학_개념학습]]
+
+## 출처 및 참고문헌
+- Hansen KB, Wollmuth LP, Bowie D, et al. (2021). Structure, Function, and Pharmacology of Glutamate Receptor Ion Channels. *Pharmacol Rev*. 73(4):298-487. [PMID 34753794](https://pubmed.ncbi.nlm.nih.gov/34753794/)
+  - 대응 근거: 이온통로형 글루타메이트 수용체(iGluR) 분류, GluN1·GluN2A-D·GluN3 소단위 구조, 글리신·D-세린 공동작용제, 전압 의존성 Mg²⁺ 차단, Ca²⁺ 투과성 및 길항제(케타민·메만틴) 약리 표준 총설.
+- Paoletti P, Bellone C, Zhou Q (2013). NMDA receptor subunit diversity: impact on receptor properties, synaptic plasticity and disease. *Nat Rev Neurosci*. 14(6):383-400. [PMID 23686171](https://pubmed.ncbi.nlm.nih.gov/23686171/)
+  - 대응 근거: GluN2 소단위 다양성에 따른 약리·동역학 차이, Ca²⁺ 매개 LTP/LTD 시냅스 가소성 및 흥분독성·신경질환 기전.
+- Woolf CJ, Thompson SWN (1991). The induction and maintenance of central sensitization is dependent on N-methyl-D-aspartic acid receptor activation; implications for the treatment of post-injury pain hypersensitivity states. *Pain*. 44(3):293-299. [PMID 1828878](https://pubmed.ncbi.nlm.nih.gov/1828878/)
+  - 대응 근거: 척수 후각에서 C섬유 반복 입력에 의한 윈드업 및 중추 감작의 유도·유지에 NMDA 수용체 활성화가 필수적임을 확립한 원전 연구.
+- Cull-Candy S, Brickley S, Farrant M (2001). NMDA receptor subunits: diversity, development and disease. *Curr Opin Neurobiol*. 11(3):327-335. [PMID 11399431](https://pubmed.ncbi.nlm.nih.gov/11399431/)
+  - 대응 근거: NMDA 수용체 소단위 구성과 신경발달·병태생리적 역할 고찰.
+- Caumo W, Franca BR, Orzechowski R, et al. (2025). Home-Based Transcranial Direct Current Stimulation vs Placebo for Fibromyalgia: A Randomized Clinical Trial. *JAMA Netw Open*. 8(6):e2514262. [PMID 40478572](https://pubmed.ncbi.nlm.nih.gov/40478572/)
+  - 대응 근거: 섬유근육통 가정용 tDCS 반복 자극의 NMDA 의존성 시냅스 가소성 및 하행 통증억제계 회복 기전 해석.
+- Suzuki H, Kaito T, Nakashima H, et al. (2025). Efficacy and Safety of Mirogabalin as an Add-on to Nonsteroidal Anti-inflammatory Drugs for Neuropathic Pain Caused by Lumbar Disc Herniation: A Randomized Controlled Study (Miro-Hers). *Pain Ther*. 14(6):1879-1898. [PMID 41102508](https://pubmed.ncbi.nlm.nih.gov/41102508/)
+  - 대응 근거: α2δ 리간드 미로가발린의 감각신경 글루타메이트·Substance P·CGRP 방출 억제를 통한 척수 후각 흥분 전달 감소 근거.
+- Peyton PJ, Leslie K, Story DA, et al. (2026). Perioperative ketamine for prevention of chronic post-surgical pain: a multicentre randomised controlled clinical trial. *Lancet*. [PMID 43132082](https://pubmed.ncbi.nlm.nih.gov/43132082/)
+  - 대응 근거: 주술기 비경쟁적 NMDA 길항제 케타민 주입의 3개월 만성 수술 후 통증 예방 불발(RR 0.91, p=0.074) 및 정신모방 이상반응 증가 다기관 3상 RCT(ROCKet).
+- DeMayo MM, Sharifi V, Chen L, et al. (2026). Adjunctive D-cycloserine to intermittent theta-burst transcranial magnetic stimulation in fibromyalgia: a randomized placebo-controlled trial. *Neuropsychopharmacology*. 51(12):2740-2749. [PMID 42162266](https://pubmed.ncbi.nlm.nih.gov/42162266/)
+  - 대응 근거: iTBS와 NMDA 글리신 부위 부분 작용제 D-시클로세린 100 mg 병용 시 정동 증상(MADRS·CGI-I) 증강 및 통증·FIQR 무추가 이득 RCT.
+- Shao H, Yang Y, Mi Z, et al. (2016). Anticonvulsant effect of Rhynchophylline involved in the inhibition of persistent sodium current and NMDA receptor current in the pilocarpine rat model of temporal lobe epilepsy. *Neuroscience*. 337:355-369. [PMID 27670903](https://pubmed.ncbi.nlm.nih.gov/27670903/)
+  - 대응 근거: 조구등 유래 린코필린(rhynchophylline)의 NMDA 수용체 전류 억제 전임상 약리 근거.

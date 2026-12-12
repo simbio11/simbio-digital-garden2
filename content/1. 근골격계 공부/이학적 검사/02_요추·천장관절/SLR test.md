@@ -43,6 +43,9 @@ aliases:
 
 ## 2. 해부학적 유발 메커니즘 & 생체역학적 원리 (Biomechanical Mechanism)
 
+![[SLR검사_좌골신경_요천추신경근_해부도해.png]]
+> [그림 1: 요천추 신경근에서 기시하여 이상근 하부를 지나 대퇴 후면으로 주행하는 좌골신경 해부 도해 — Wikimedia Commons (File:Nervous system - Sciatic nerve -- Smart-Servier.png), CC BY-SA 3.0 (원문: https://commons.wikimedia.org/wiki/File:Nervous_system_-_Sciatic_nerve_--_Smart-Servier.png)]
+
 ### 1) 하지 거상 각도별 신경근의 활주 및 긴장도 (Breig 생체역학)
 - 알프 브라이그(Alf Breig)의 카데바 및 임상 실험 연구에 따르면, 다리를 들어 올릴 때 좌골신경과 요천추 신경근은 다음과 같은 역학적 단계를 거칩니다:
   1. **0° ~ 35° 구간**: 신경의 여유분(Slack)이 풀리는 단계로, 신경근 자체에는 물리적 긴장력이 거의 걸리지 않습니다. 이 각도에서의 통증 호소는 극심한 거대 디스크 탈출증이거나 꾀병(Waddell)을 의심합니다.
@@ -56,6 +59,9 @@ aliases:
 ---
 
 ## 3. 표준 검사 시행 절차 (Step-by-Step Clinical Protocol)
+
+![[SLR검사_하지직거상_거상각도_도해.gif]]
+> [그림 2: 앙와위에서 슬관절을 신전한 채 하지를 0°~90° 각도로 거상하는 하지직거상 검사(SLRT) 거상 각도 도해 — Wikimedia Commons (File:Straight-leg-test.gif), CC0 (원문: https://commons.wikimedia.org/wiki/File:Straight-leg-test.gif)]
 
 ```
 [환자 앙와위 세팅 (침대에 반듯이 눕힘)]
@@ -89,6 +95,9 @@ aliases:
 ---
 
 ## 4. 양성 반응 판정 기준 & 신경근/조직별 감별 맵핑 (Diagnostic Criteria & Mapping)
+
+![[SLR검사_요추L4L5_추간판탈출_시상면MRI.png]]
+> [그림 3: SLRT 양성(35°~70° 방사통)의 대표 원인인 L4-L5 요추 추간판 탈출 및 척추관 압박 소견(시상면 T2 MRI) — Wikimedia Commons (File:L4-l5-disc-herniation.png), CC BY-SA 3.0 (원문: https://commons.wikimedia.org/wiki/File:L4-l5-disc-herniation.png)]
 
 ### 1) 진성 양성 반응 (True Positive Radicular Sign)
 - **거상 각도 35° ~ 70° 사이**에서 환측 둔부, 허벅지 뒤쪽, **무릎 아래 종아리 및 발등/발가락으로 뻗치는 전격성 방사통**이 재현될 때.
@@ -153,3 +162,14 @@ aliases:
 2. Breig, A. & Troup, J. D. (1979). Biomechanical considerations in the straight-leg-raising test. Cadaveric and clinical studies of the effects of medial hip rotation. *Spine (Phila Pa 1976)*. 4(3):242-250. PMID: 157532.
 
 3. van der Windt, D. A. et al. (2010). Physical examination for lumbar radiculopathy due to disc herniation in patients with low-back pain. *Cochrane Database Syst Rev*. (2):CD007431. PMID: 20166095.
+
+---
+## 📎 개념 학습 보충 (2026-11-11 논문 연계)
+
+**논문**: Lumbar Tractions in Radicular Pain Caused by Herniated Disc: Randomised, Open-Label, Superiority, and Controlled Trial on 424 Participants. J Clin Med 2025;14(15):5192. [PMID 40806815](https://pubmed.ncbi.nlm.nih.gov/40806815/)
+
+- **이 논문에서의 역할**: [[SLR test]]가 요추 견인 시험에서 **5일째 보조 평가 항목**으로 쓰였다. 1차 결과는 1개월 방사통 25% 개선 비율이었고, SLR은 신경 기계적 민감도의 보조 축이었다.
+- **새로 확인된 내용**: 견인군과 약물군 모두 5일째 SLR을 측정했고, 시험의 주 결과는 SLR이 아니라 통증 반응자 비율이었다. 즉 이 시험에서 SLR은 **치료 판정의 주 지표가 아니다**.
+- **임상 적용**: 견인·도수 후 SLR 각도 변화는 "신경의 기계적 민감도가 즉시 낮아졌는가"를 보는 지표로 쓰되, 1개월 기능·통증 결과를 대신하지 않는다. 초진 → 3~5일 → 4주에 같은 방식(앙와위, 무릎 신전, 발목 배측굴곡 추가 여부 통일)으로 측정한다.
+- **주의**: 고령·햄스트링 단축·둔부 압통에서 위양성이 흔하다. 방사통 재현 여부(하지 원위부)를 각도보다 우선해 읽는다. 교차 SLR·Slump test와 함께 해석한다.
+- **관련 개념**: [[견인치료]] · [[요추 추간판 탈출증]] · [[Slump test]] · [[수핵내압]]

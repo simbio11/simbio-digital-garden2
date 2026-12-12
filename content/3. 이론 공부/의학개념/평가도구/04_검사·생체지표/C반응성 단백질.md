@@ -83,3 +83,23 @@ category: 평가도구
 ## 📎 개념 학습 보충 (2026-12-03 논문 연계)
 
 - **무릎 골관절염에서 운동 vs 도수치료의 CRP 반응 비교 (Medicina 2026, [PMID 42942546](https://pubmed.ncbi.nlm.nih.gov/42942546/))**: KL 2~3등급 [[퇴행성 슬관절염]] 40명에서 4주 후 MWM+[[저항운동]]군(-0.3 ln mg/L, p=0.024)과 [[샴 대조군]]+저항운동군(-0.5 ln mg/L, p=0.007) 모두 기저 대비 CRP가 유의하게 감소했으나, 기저치 보정 ANCOVA 군간 차이는 없었다(p=0.926; ESR도 p=0.256 비유의). 저등급 전신 염증 감소에는 관절가동술 자체보다 공통 시행한 점진적 저항운동의 항염 효과가 주된 동력임을 시사한다. (연계: [[2026-12-03_통합의학약리학_개념학습]])
+
+## 출처 및 참고문헌
+- Sproston NR, Ashworth JJ (2018). Role of C-Reactive Protein at Sites of Inflammation and Infection. *Front Immunol*. 9:754. [PMID 29706967](https://pubmed.ncbi.nlm.nih.gov/29706967/)
+  - 대응 근거: 펜트락신 오량체 구조, IL-6·IL-1β·TNF-α에 의한 간 합성 조절, 보체 활성화·식균 보조 기전 및 급성기 동역학(4~6시간 상승, 36~50시간 정점, 반감기 약 19시간).
+- Pearson TA, Mensah GA, Alexander RW, et al. (2003). Markers of inflammation and cardiovascular disease: application to clinical and public health practice: A statement for healthcare professionals from the Centers for Disease Control and Prevention and the American Heart Association. *Circulation*. 107(3):499-511. [PMID 12551878](https://pubmed.ncbi.nlm.nih.gov/12551878/)
+  - 대응 근거: CDC/AHA 공동 성명의 hs-CRP 심혈관 위험 층화 기준(<1 mg/L 저위험, 1~3 mg/L 평균, >3 mg/L 고위험) 및 감염·수술·비만 등 교란 요인 해석 원칙.
+- Lapić I, Padoan A, Bozzato D, et al. (2020). Erythrocyte Sedimentation Rate and C-Reactive Protein in Acute Inflammation. *Am J Clin Pathol*. 153(1):14-29. [PMID 31598629](https://pubmed.ncbi.nlm.nih.gov/31598629/)
+  - 대응 근거: 급성 염증·감염에서 CRP와 ESR의 반응 속도 차이, 빈혈·이상단백에 의한 ESR 교란 및 임상 병용 해석.
+- Li X, Wang R, Lu K, et al. (2025). Efficacy and safety of Shen-Qi Paste, a Traditional Chinese Medicine, in dialysis patients with sarcopenia: A randomized, double-blind, placebo-controlled trial. *Phytomedicine*. 147:157190. [PMID 40886476](https://pubmed.ncbi.nlm.nih.gov/40886476/)
+  - 대응 근거: 투석 환자 근감소증 128명 대상 12주 위약대조 RCT에서 한약 중재 후 CRP·BUN 감소 및 골격근지수·악력 변화 보고.
+- Perkovic V, Cherney D, Erazo-Tapia E, et al. (2026). The Role of Inflammation and High-Sensitivity C-Reactive Protein in Atherosclerotic Cardiovascular Disease and Chronic Kidney Disease: The FLAME-ASCVD Survey among Nephrologists. *Cardiorenal Med*. 16(1):14-24. [PMID 41406048](https://pubmed.ncbi.nlm.nih.gov/41406048/)
+  - 대응 근거: 만성콩팥병 및 죽상경화성 심혈관질환에서 hs-CRP 기반 만성 염증 평가의 임상적 역할.
+- Ogolla CO, Karani LW, Musyoki S, et al. (2026). Inflammation and Erythropoietin Resistance in Chronic Kidney Disease: A Cross-Sectional Study of C-Reactive Protein and Anemia in Hemodialysis Patients. *J Clin Lab Anal*. 40(10):e70247. [PMID 42068154](https://pubmed.ncbi.nlm.nih.gov/42068154/)
+  - 대응 근거: 혈액투석 환자에서 CRP 상승과 에리트로포이에틴(EPO) 저항·빈혈의 연관성 단면 분석.
+- Li M, Jiang Z, Zhang D (2025). The C-reactive protein/albumin ratio as a nutritional biomarker in maintenance hemodialysis patients: a cross-sectional study of malnutrition-inflammation status assessment. *Front Med (Lausanne)*. 12:1637536. [PMID 41368302](https://pubmed.ncbi.nlm.nih.gov/41368302/)
+  - 대응 근거: 유지 투석 환자에서 CRP/알부민 비를 활용한 영양불량-염증 복합 상태(단백질-에너지 소모) 평가.
+- Lei L, Wang B, Zhao L, et al. (2026). Berberine and Adiposity in Diabetes-Free Individuals With Obesity and MASLD: A Randomized Clinical Trial. *JAMA Netw Open*. 9(1):e2554152. [PMID 41543854](https://pubmed.ncbi.nlm.nih.gov/41543854/)
+  - 대응 근거: 비만·대사이상 지방간질환 6개월 베르베린 RCT에서 hs-CRP 유의 감소 및 기저 hs-CRP >0.3 mg/dL 하위군 분석(2026-11-19 보충 연계).
+- Ayoub AH, Muslem MZ, Ahmed MM, et al. (2026). Effects of Mobilization with Movement Versus Sham Mobilization on Inflammatory Biomarkers and Clinical Outcomes in Patients with Knee Osteoarthritis: A Randomized Double-Blind Clinical Trial. *Medicina (Kaunas)*. 62(10):2016. [PMID 42942546](https://pubmed.ncbi.nlm.nih.gov/42942546/)
+  - 대응 근거: 퇴행성 슬관절염 환자에서 관절가동술(MWM)+저항운동 대 샴+저항운동의 CRP·ESR 변화 비교 RCT(2026-12-03 보충 연계).

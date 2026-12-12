@@ -1,7 +1,7 @@
 ---
 title: "C. difficile 장염"
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-12
 status: 완결
 출처: 질병관리청, StatPearls, Clinical Infectious Diseases
 분류: 질환
@@ -53,6 +53,14 @@ status: 완결
 - **주요 위험 인자**: 최근 3개월 이내 항생제 노출력(클린다마이신, 3세대 세파계, 퀴놀론계), 65세 이상 고령, 최근 입원력, 양성자펌프억제제([[PPI]]) 복용, 면역저하자.
 - **아포(Spore)의 전파력**: C. diff 아포는 열, 건조, 알코올 소독제에 완벽히 저항하며 병원 환경(침대 난간, 화장실 손잡이)에서 수개월간 생존하여 접촉을 통해 폭발적으로 원내 전파된다.
 
+![[Cdifficile장염_1_클로스트리디오이데스_간균_주사전자현미경.png|450]]
+> [그림 1: 알코올 손소독제에 저항성을 지닌 아포를 형성하는 그람양성 혐기성 간균 Clostridioides difficile의 주사전자현미경(SEM, 4753배) 형태 사진 — 출처: Wikimedia Commons — File:Clostridium difficile EM.png (Public domain, CDC)]
+출처: https://commons.wikimedia.org/wiki/File:Clostridium_difficile_EM.png
+
+![[Cdifficile장염_1_위막성대장염_절제대장_육안소견.jpg|450]]
+> [그림 2: 중증 전격성 C. difficile 감염으로 절제된 대장 점막 전체를 황갈색 융기 위막(Pseudomembrane)이 미만성으로 덮고 있는 육안 병리 표본 — 출처: Wikimedia Commons — File:Clostridioides (pseudomembranous) colitis.jpg (CC0)]
+출처: https://commons.wikimedia.org/wiki/File:Clostridioides_%28pseudomembranous%29_colitis.jpg
+
 ---
 
 ## 2. 병태생리 메커니즘 & 생체역학적 악순환 네트워크
@@ -63,6 +71,10 @@ status: 완결
 
 ### 2) 분변 미생물총의 황폐화와 높은 재발률 (20~30%)
 - 표준 항생제(반코마이신)로 균을 죽이더라도 장내 정상 미생물 생태계가 복원되지 못하면, 잔류 아포가 다시 발아하여 1차 치료 종료 후 2~8주 내에 20~30%에서 재발한다. 재발할수록 다음 재발률은 40%, 60%로 기하급수적으로 상승한다.
+
+![[Cdifficile장염_2_위막성대장염_화산형삼출물_조직병리.jpg|450]]
+> [그림 3: 독소 A/B에 의해 손상된 대장 선와(Crypt)에서 섬유소·점액·호중구·괴사 파편이 버섯/화산 분출 모양(Volcano lesion)으로 뿜어져 나와 위막을 형성하는 H&E 조직병리 사진 — 출처: Wikimedia Commons — File:Colonic pseudomembranes low mag.jpg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Colonic_pseudomembranes_low_mag.jpg
 
 ---
 
@@ -101,6 +113,14 @@ status: 완결
   - 점막 전반에 다발성의 불규칙한 노란색/백색 융기성 플라크(위막) 확인
 ```
 
+![[Cdifficile장염_3_위막성대장염_황백색플라크_대장내시경.jpg|450]]
+> [그림 4: 발적·부종이 동반된 대장 점막 표면에 다발성으로 융기된 황백색 위막성 플라크(Pseudomembranous plaques)가 관찰되는 대장내시경 소견 — 출처: Wikimedia Commons — File:Pseudomembranous colitis 1.jpg (CC BY 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Pseudomembranous_colitis_1.jpg
+
+![[Cdifficile장염_3_위막성대장염_결장벽비후_관상면CT.jpg|450]]
+> [그림 5: 하행결장 전반에 걸쳐 현저한 장벽 비후와 점막하 부종으로 인한 주름 비대(Accordion sign 양상)가 관찰되는 위막성 대장염 복부 관상면 조영 CT 영상 — 출처: Wikimedia Commons — File:Pseudomembranoese Colitis coronar.jpg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Pseudomembranoese_Colitis_coronar.jpg
+
 ---
 
 ## 4. 감별 진단 매트릭스 (Differential Diagnosis)
@@ -109,15 +129,15 @@ status: 완결
 | :--- | :--- | :--- | :--- | :--- |
 | **C. difficile 장염 (CDI)** | **매우 높음 (필수적)** | **특이 악취, 수양성 점액변** | **다발성 황백색 위막 플라크** | 대변 GDH + Toxin A/B, PCR |
 | **단순 항생제 관련 설사 (AAD)** | 있음 | 경미한 묽은 변 (혈변/백혈구 없음) | 정상 점막 | C. diff 독소 음성 |
-| **[[세균성 장염(살모넬라/캄필로)]]** | 음식물 섭취 연관 | 점혈변, 고열 | 발적, 미란, 삼출물 | 대변 세균 배양 양성 |
-| **[[바이러스성 장염(노로/로타)]]** | 유행성 접촉 | 쌀뜨물 물설사, 구토 우세 | 정상 또는 경미한 발적 | 대변 바이러스 항원/PCR |
-| **[[궤양성 대장염(UC)]] 급성 악화** | 무관 (염증성 장질환 병력) | 지속적 혈변, 이급후 | 연속적 점막 궤양, 취약성 | 생검상 음와농양, 독소 음성 |
+| [[세균성 장염]](살모넬라/캄필로) | 음식물 섭취 연관 | 점혈변, 고열 | 발적, 미란, 삼출물 | 대변 세균 배양 양성 |
+| [[바이러스성 장염]](노로/로타) | 유행성 접촉 | 쌀뜨물 물설사, 구토 우세 | 정상 또는 경미한 발적 | 대변 바이러스 항원/PCR |
+| [[궤양성 대장염]](UC) 급성 악화 | 무관 (염증성 장질환 병력) | 지속적 혈변, 이급후 | 연속적 점막 궤양, 취약성 | 생검상 음와농양, 독소 음성 |
 
 ---
 
 ## 5. 한의 통합 치료 프로토콜 (침·약침·추나·한약)
 
-한의학에서 C. diff 장염은 **[[설사(泄瀉)]]**, **[[열독리(熱毒痢)]]**, **[[비허습성(脾虛濕盛)]]**, **[[약독설사(藥毒泄瀉)]]** 의 범주에 속한다. 서양의학의 고용량 항생제는 극도로 쓰고 찬 약물(苦寒之劑)로 볼 수 있으며, 이로 인해 비위의 양기(陽氣)가 손상되고 대장에 습열과 열독이 울체되어 점막이 부패한 병리이다.
+한의학에서 C. diff 장염은 [[설사]](泄瀉), [[열독리(熱毒痢)]], [[비허습성(脾虛濕盛)]], [[약독설사(藥毒泄瀉)]] 의 범주에 속한다. 서양의학의 고용량 항생제는 극도로 쓰고 찬 약물(苦寒之劑)로 볼 수 있으며, 이로 인해 비위의 양기(陽氣)가 손상되고 대장에 습열과 열독이 울체되어 점막이 부패한 병리이다.
 
 ### 1) 침구 치료
 - **해독청열(解毒淸熱) 및 건비지사(健脾止瀉) 혈위**:
@@ -133,10 +153,10 @@ status: 완결
 
 | 변증 분류 | 주치 증상 | 다빈도 처방 | 핵심 구성 및 약리 기전 |
 | :--- | :--- | :--- | :--- |
-| **습열온독·적리 (濕熱蘊毒·赤痢, 급성 독소형)** | 썩은 냄새의 물설사, 복통 산통, 발열, 이급후, 설홍태황조 | **[[백두옹탕]] 합 [[황련해독탕]]** | 백두옹, 황련, 황백, 진피, 치자. C. diff 독소 생성 억제 및 대장 상피 괴사 차단 |
-| **비허독울·한열착잡 (脾虛毒鬱·寒熱錯雜, 재발형)** | 항생제 후 설사가 멈추지 않음, 배가 차고 끓음, 소화불량 | **[[반하사심탕(半夏瀉心湯)]]** | 반하, 황련, 황금, 건강, 인삼, 자감초, 대조. 한열을 조화시키고 파괴된 장내 미생물총 재생 환경 조성 |
-| **비신양허·설사구치 (脾腎陽虛·泄瀉久致, 만성 쇠약형)** | 장염 후 수주째 묽은 변 지속, 극심한 무기력, 안색창백, 수족냉 | **[[이중탕(理中湯)]] 합 [[사신환(四神丸)]]** | 인삼, 백출, 건강, 자감초, 보골지, 육두구, 오미자. 항생제로 손상된 비위의 온기 회복 및 장관 수렴 |
-| **기음양허·허열내생 (氣陰兩虛·虛熱內生)** | 설사 후 구갈, 미열, 식은땀, 가슴 두근거림, 혀가 붉고 건조 | **[[생맥산]] 합 [[삼령백출산]]** | 인삼, 맥문동, 오미자, 백출, 복령, 산약. 탈수로 인한 체액 고갈 보충 및 면역 복구 |
+| **습열온독·적리 (濕熱蘊毒·赤痢, 급성 독소형)** | 썩은 냄새의 물설사, 복통 산통, 발열, 이급후, 설홍태황조 | [[백두옹탕]] 합 [[황련해독탕]] | 백두옹, 황련, 황백, 진피(秦皮), 치자. C. diff 독소 생성 억제 및 대장 상피 괴사 차단 |
+| **비허독울·한열착잡 (脾虛毒鬱·寒熱錯雜, 재발형)** | 항생제 후 설사가 멈추지 않음, 배가 차고 끓음, 소화불량 | [[반하사심탕]](半夏瀉心湯) | 반하, 황련, 황금, 건강, 인삼, 자감초, 대조. 한열을 조화시키고 파괴된 장내 미생물총 재생 환경 조성 |
+| **비신양허·설사구치 (脾腎陽虛·泄瀉久致, 만성 쇠약형)** | 장염 후 수주째 묽은 변 지속, 극심한 무기력, 안색창백, 수족냉 | [[이중탕]](理中湯) 합 [[사신환]](四神丸) | 인삼, 백출, 건강, 자감초, 보골지, 육두구, 오미자. 항생제로 손상된 비위의 온기 회복 및 장관 수렴 |
+| **기음양허·허열내생 (氣陰兩虛·虛熱內生)** | 설사 후 구갈, 미열, 식은땀, 가슴 두근거림, 혀가 붉고 건조 | [[생맥산]] 합 [[삼령백출산]] | 인삼, 맥문동, 오미자, 백출, 복령, 산약. 탈수로 인한 체액 고갈 보충 및 면역 복구 |
 
 ---
 
@@ -185,19 +205,19 @@ status: 완결
 
 ## 9. 출처 및 학술 참고 문헌 (References)
 
-- Identification Characterization Patient Populations High Risk Clostridioides Difficile Infection Narrative. *Infect Dis Ther*. PMID: 42873420.
+- Allegretti JR, et al. (2026). Identification and Characterization of Patient Populations at High Risk for Clostridioides difficile Infection (CDI): A Narrative Review. *Infect Dis Ther*, 15(12):3231-3259. PMID: 42873420.
 
-- Trajectory Gastrointestinal Symptom Experience Following Fecal Microbiota Transplant Recurrent Clostridioides Difficile Infection. *J Clin Gastroenterol*. PMID: 42881491.
+- Zehra H, Kuchma N, Lin AW, Morris G, Solano O, et al. (2026). The Trajectory of Gastrointestinal Symptom Experience Following Fecal Microbiota Transplant for Recurrent Clostridioides Difficile Infection. *J Clin Gastroenterol*. PMID: 42881491.
 
-- McDonald LC, et al. (2018). Clinical practice guidelines for Clostridium difficile infection in adults and children: 2017 update by IDSA and SHEA. *Clin Infect Dis*, 66(7):e1-e48.
+- McDonald LC, Gerding DN, Johnson S, Bakken JS, Carroll KC, et al. (2018). Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update by the Infectious Diseases Society of America (IDSA) and Society for Healthcare Epidemiology of America (SHEA). *Clin Infect Dis*, 66(7):e1-e48. PMID: 29462280.
 
-- Johnson S, et al. (2021). Clinical practice guideline by IDSA and SHEA: 2021 focused update guidelines on management of Clostridioides difficile infection in adults. *Clin Infect Dis*, 73(5):e1029-e1044.
+- Johnson S, Lavergne V, Skinner AM, Gonzales-Luna AJ, Garey KW, et al. (2021). Clinical Practice Guideline by the Infectious Diseases Society of America (IDSA) and Society for Healthcare Epidemiology of America (SHEA): 2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults. *Clin Infect Dis*, 73(5):e1029-e1044. PMID: 34164674.
 
 ---
 
 ## 관련 노트
 - [[_의학/03_이론/질환/감염 질환/세균 감염/세균성 장염|세균성 장염]]
 - [[_의학/03_이론/질환/감염 질환/바이러스 감염/바이러스성 장염|바이러스성 장염]]
-- [[_의학/03_이론/질환/소화기 질환/대장·항문/궤양성 대장염|궤양성 대장염]]
+- [[_의학/03_이론/질환/소화기 질환/03_소장·대장·복막/궤양성 대장염|궤양성 대장염]]
 - [[_의학/02_약리/처방/06_청열·해독·사화제/백두옹탕|백두옹탕]]
-- [[_의학/02_약리/처방/02_사하·화해제/반하사심탕|반하사심탕]]
+- [[_의학/02_약리/처방/04_이기·화해제/반하사심탕|반하사심탕]]

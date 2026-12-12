@@ -44,6 +44,9 @@ category: 이학적 검사
 
 ## 1. 검사 기본 정보 & 진단 목적 (Diagnostic Overview)
 
+![[ULNTT_상완신경총_해부도해.png]]
+> [그림 1: 경추 신경근(C5~T1)에서 신경간·분지·신경속을 거쳐 정중·요골·척골신경으로 이어지는 상완신경총 해부 도해 — Wikimedia Commons (File:Brachial plexus 2.svg), Public Domain (원문: https://commons.wikimedia.org/wiki/File:Brachial_plexus_2.svg)]
+
 | 항목 | 상세 내용 |
 | :--- | :--- |
 | **검사명 (Test Name)** | Upper Limb Neurodynamic Test / Upper Limb Neural Tension Test (상지신경긴장검사 / ULNTT) |
@@ -56,6 +59,9 @@ category: 이학적 검사
 ---
 
 ## 2. 해부학적 유발 메커니즘 & 생체역학적 원리 (Biomechanical Mechanism)
+
+![[ULNTT_정중신경_주행_포착부위_도해.jpg]]
+> [그림 2: 상지 정중신경의 주행 경로 및 주요 포착 부위(스트러더스 인대·원회내근·수근관) 해부 도해 — Wikimedia Commons (File:The median nerve is shown. Entrapment neuropathies of the median nerve include carpal tunnel syndrome, pronator teres syndrome and supracondylar process syndrome.webp), CC BY 4.0 (원문: https://commons.wikimedia.org/wiki/File:The_median_nerve_is_shown._Entrapment_neuropathies_of_the_median_nerve_include_carpal_tunnel_syndrome,_pronator_teres_syndrome_and_supracondylar_process_syndrome.webp)]
 
 ```mermaid
 graph TD
@@ -77,6 +83,9 @@ graph TD
 ---
 
 ## 3. 표준 검사 시행 절차 (Step-by-Step Clinical Protocol)
+
+![[ULNTT_정중신경_ULNT1_임상시행자세.png]]
+> [그림 3: 앙와위 견갑대 하강 고정·견관절 외전 및 외회전·전완 회외·손목 및 손가락 신전·주관절 신전 각도 측정을 포함한 ULNT1(정중신경) 표준 시행 자세 — PMC11201705 (PMID: 38928615, *Brain Sciences* 2024), CC BY 4.0 (원문: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11201705/)]
 
 ### Step 1: 환자 준비 및 초기 자세 (ULNT1 정중신경 기준)
 * 환자는 베개 없이(또는 얇은 베개) 앙와위로 눕고, 검사 측 상지가 침대 가장자리에 걸치도록 위치한다.

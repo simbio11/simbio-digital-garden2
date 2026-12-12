@@ -42,6 +42,9 @@ category: 호르몬, 신호전달물질
 
 ## 1. 기본 생화학 정보 & 분자 구조식 (Biochemical Identity)
 
+![[CGRP_수용체복합체_3D입체구조.png]]
+> [그림 1: CGRP 펩타이드와 수용체 복합체(CLR·RAMP1·Gs 단백질)의 3차원 리본 입체 구조 — Wikimedia Commons (File:Estructura CGRP.png), CC BY-SA 4.0 (원문: https://commons.wikimedia.org/wiki/File:Estructura_CGRP.png)]
+
 | 항목 | 상세 내용 |
 | :--- | :--- |
 | **분자 유형** | 37-아미노산 신경펩타이드 — PubChem 소분자 CID 없음(기존 기재 CID 16132480은 무관한 분자로 확인돼 삭제) |
@@ -59,11 +62,17 @@ category: 호르몬, 신호전달물질
 
 ## 3. 수용체 & 세포 내 신호전달 경로 (Receptors & Signaling Pathways)
 
+![[CGRP_수용체_Gs_cAMP_신호전달_표적도해.png]]
+> [그림 2: 삼차신경 말단에서의 CGRP 유리, CGRP 수용체 복합체(CALCRL·RAMP1·RCP)의 Gαs-AC-cAMP-PKA 혈관확장 신호전달 및 게판트·항CGRP 단일클론항체 작용 표적 도해 — Wikimedia Commons (File:Migraine, targets for gepants+MABs v.01.svg), CC BY-SA 4.0 (원문: https://commons.wikimedia.org/wiki/File:Migraine,_targets_for_gepants%2BMABs_v.01.svg)]
+
 * **CGRP 수용체(CLR+RAMP1) → Gs-cAMP**: 수용체 활성화 → cAMP 증가 → 혈관 평활근 이완·확장을 유발한다.
 
 ---
 
 ## 4. 주요 생리 활성 & 표적 장기 효능 (Physiological Actions)
+
+![[CGRP_삼차신경혈관계_편두통_매개도해.png]]
+> [그림 3: 삼차신경 중추·말초 말단에서 TRPA1·프로스타글란딘·5-HT1D 수용체를 통한 CGRP·Substance P 유리와 뇌혈관 평활근 확장(신경성 염증) 기전 도해 — Wikimedia Commons (File:Antimigrain drug.png), CC BY 4.0 (원문: https://commons.wikimedia.org/wiki/File:Antimigrain_drug.png)]
 
 * **삼차혈관계 활성화**: 경수막 혈관 주변 삼차신경 종말 자극 → CGRP 유리 → 혈관 확장 + 혈장 유출·비만세포 탈과립(신경성 염증) → 구심성 통증 신호 증폭 → [[편두통]] 발작.
 * 편두통 발작 중 경정맥 CGRP 농도 상승, CGRP 주입 시 편두통 유발 — **인과적 매개** 근거(PMID 42673559).

@@ -76,3 +76,19 @@ aliases:
 ## 함께 보기
 
 - [[족저근막염]] · [[족저근막]] · [[숏풋 운동]] · [[저염색 테이핑]] · [[뒤꿈치 리프트]] · [[편심성 운동]] · [[등척성 운동]] · [[점진적 과부하]] · [[운동요법]] · [[가자미근]] · [[비복근]] · [[종골]] · [[힘줄병증]] · [[아킬레스건병증]] · [[FFI]] · [[발 자세 지수]] · [[도수치료]]
+
+## 출처 및 참고문헌
+- Rathleff MS, Mølgaard CM, Fredberg U, et al. (2015). High-load strength training improves outcome in patients with plantar fasciitis: A randomized controlled trial with 12-month follow-up. *Scand J Med Sci Sports*. 25(3):e292-300. [PMID 25145882](https://pubmed.ncbi.nlm.nih.gov/25145882/)
+  - 대응 근거: 수건으로 발가락을 배굴시킨 고부하 뒤꿈치 들기(3초 구심성·2초 유지·3초 원심성, 격일, 3×12RM→4×10RM→5×8RM 점진 증량) 원 프로토콜 및 12개월 추적 효과 RCT.
+- Koc TA Jr, Bise CG, Neville C, et al. (2023). Heel Pain - Plantar Fasciitis: Revision 2023. *J Orthop Sports Phys Ther*. 53(12):CPG1-CPG39. [PMID 38037331](https://pubmed.ncbi.nlm.nih.gov/38037331/)
+  - 대응 근거: 2023 JOSPT 족저근막염 임상진료지침 — 스트레칭·테이핑·근력 강화 권고 및 스트레칭 보조 초음파 비권고 근거.
+- Riel H, Griffiths I, Heide M, et al. (2025). Reinterpreting the Clinical Practice Guidelines for Plantar Heel Pain Through an International Lens. *J Orthop Sports Phys Ther*. 55(1):72-73. [PMID 39741456](https://pubmed.ncbi.nlm.nih.gov/39741456/)
+  - 대응 근거: 2023 JOSPT 족저 발뒤꿈치 통증 임상진료지침의 국제 임상 재해석 논평.
+- Bolgla LA, Malone TR (2004). Plantar fasciitis and the windlass mechanism: a biomechanical link to clinical practice. *J Athl Train*. 39(1):77-82. [PMID 16558682](https://pubmed.ncbi.nlm.nih.gov/16558682/)
+  - 대응 근거: 발가락 배굴이 족저근막에 선행 인장을 거는 윈드라스 기전(windlass mechanism)의 생체역학적 원리와 임상 적용.
+- Huffer D, Hing W, Newton R, et al. (2017). Strength training for plantar fasciitis and the intrinsic foot musculature: A systematic review. *Phys Ther Sport*. 24:44-52. [PMID 27692740](https://pubmed.ncbi.nlm.nih.gov/27692740/)
+  - 대응 근거: 족저근막염에서 고부하 근력 훈련 및 족부 내재근 강화(숏풋 운동 등)의 기능·통증 개선 효과 체계적 고찰.
+- Skou ST, Rathleff MS, Moelgaard CM, et al. (2012). The influence of time-of-day variation and loading on the aponeurosis plantaris pedis: an ultrasonographic study. *J Sports Med Phys Fitness*. 52(5):506-512. [PMID 22976737](https://pubmed.ncbi.nlm.nih.gov/22976737/)
+  - 대응 근거: 하루 중 시점 및 부하에 따른 족저건막(aponeurosis plantaris) 초음파 두께·변형 반응 근거.
+- Ibraheem MR, El-Moneim MAA, Ibrahim MM (2026). The effect of multimodal rehabilitation program on pain, functional outcomes, and plantar fascia thickness in patients with plantar fasciitis: a randomized controlled trial. *BMC Musculoskelet Disord*. 27(1). [PMID 41715005](https://pubmed.ncbi.nlm.nih.gov/41715005/)
+  - 대응 근거: 스트레칭·숏풋 운동·저염색 테이핑·Rathleff식 고부하 뒤꿈치 들기 다요소 재활 패키지 및 FFI·발 자세 지수 평가 RCT.

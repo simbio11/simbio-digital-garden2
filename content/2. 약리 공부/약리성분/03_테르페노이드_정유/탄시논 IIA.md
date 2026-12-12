@@ -43,6 +43,9 @@ type: 약리성분
 
 ## 1. 기본 화학 정보 & 분자 구조식 (Chemical Identity)
 
+![[탄시논IIA_2D_화학구조식.png]]
+> [그림 1: 탄시논 IIA(Tanshinone IIA, C19H18O3)의 아비에탄형 디테르페노이드 퀴논 2차원 화학 구조식 — Wikimedia Commons (File:Tanshinone IIA.svg), Public Domain (원문: https://commons.wikimedia.org/wiki/File:Tanshinone_IIA.svg)]
+
 > [!abstract]+ 🧪 3D 약리 분자 구조 (Interactive 3D Viewer)
 > <iframe src="https://molecule-viewer-rho.vercel.app/?cid=164676" width="100%" height="450px" frameborder="0" allow="webgl" style="border-radius: 8px;"></iframe>
 
@@ -58,6 +61,12 @@ type: 약리성분
 ---
 
 ## 2. 주요 함유 본초 및 천연 기원 (Botanical Sources & Content)
+
+![[탄시논IIA_단삼_기원식물_전초.jpg]]
+> [그림 2: 탄시논 IIA의 기원 본초인 단삼(*Salvia miltiorrhiza*)의 자색 꽃대와 잎 생육 사진 — Wikimedia Commons (File:Salvia miltiorrhiza kz01.jpg), CC BY-SA 4.0 (원문: https://commons.wikimedia.org/wiki/File:Salvia_miltiorrhiza_kz01.jpg)]
+
+![[탄시논IIA_단삼_건재약재_절편.jpg]]
+> [그림 3: 단삼(*Salvia miltiorrhiza*) 뿌리 절편 생약 원물 사진 — Wikimedia Commons (File:Purple salvia miltiorrhiza slices.jpg), CC0 (원문: https://commons.wikimedia.org/wiki/File:Purple_salvia_miltiorrhiza_slices.jpg)]
 
 | 함유 본초 (한글/한자) | 기원 식물학적 명칭 (과명 / 학명) | 주요 함유 약용 부위 | 한의학적 귀경 및 약효 특성 |
 | :--- | :--- | :--- | :--- |
