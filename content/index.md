@@ -28,9 +28,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,753</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">210,239</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+87</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,754</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">210,284</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+88</span></div>
 <div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,939</span></div>
 </div>
 <!-- SC:STATS:END -->
@@ -51,7 +51,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:GRID:START -->
 <div class="sc-grid">
-<a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="62" data-folders="9" data-tags="240"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 62 · 📁 9 · 🏷️ 240</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="63" data-folders="9" data-tags="240"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 63 · 📁 9 · 🏷️ 240</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="314"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 314</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1418" data-folders="51" data-tags="729"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1418 · 📁 51 · 🏷️ 729</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2749" data-folders="168" data-tags="1632"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2749 · 📁 168 · 🏷️ 1632</span></span></span><span class="sc-go">→</span></a>
@@ -65,6 +65,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
+- [[주간복습_2026-12-13|주간복습_2026-12-13]]<span class="sc-recent-d">2026-12-13</span>
 - [[GitHub_리포트_2026-12-12|GitHub 리포트 2026-12-12]]<span class="sc-recent-d">2026-12-12</span>
 - [[기본의학_학습보고_2026-12-12|기본의학 학습보고 2026-12-12]]<span class="sc-recent-d">2026-12-12</span>
 - [[미장 주간 마감-2026-12-12|미장 주간 마감-2026-12-12]]<span class="sc-recent-d">2026-12-12</span>
@@ -72,7 +73,6 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 - [[리메게판트|리메게판트]]<span class="sc-recent-d">2026-12-11</span>
 - [[신경가소성|신경가소성]]<span class="sc-recent-d">2026-12-11</span>
 - [[FIQR|FIQR]]<span class="sc-recent-d">2026-12-11</span>
-- [[확산텐서영상(DTI)|확산텐서영상(DTI)]]<span class="sc-recent-d">2026-12-11</span>
 
 </div>
 <!-- SC:RECENT:END -->
