@@ -1,7 +1,7 @@
 ---
 title: EQ-5D-5L
 created: 2026-09-24
-updated: 2026-11-15
+updated: 2026-12-14
 tags:
   - 이론
   - 개념사전
@@ -78,3 +78,9 @@ category: 평가도구
    - **핵심 요약**: 곽향정기산 투여 시 1차 피부 지표(SCORAD)는 불변이었으나 EQ-5D-5L과 위장 증상이 개선되어 지표 간 해리를 보여준 무작위 대조시험이다.
 5. Jankowska A, et al. (2021). Validity of EQ-5D-5L health-related quality of life questionnaire in self-reported diabetes: evidence from a general population survey. *Health Qual Life Outcomes*. [PMID: 33952271](https://pubmed.ncbi.nlm.nih.gov/33952271/)
    - **핵심 요약**: 일반 인구 기반 자가보고 당뇨 코호트에서 EQ-5D-5L의 구성 타당도와 수렴 타당도를 검증한 연구이다.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-14 논문 연계)
+- **연계 논문**: 만성 [[요통]] 이동식 [[부항]] [[전단파 탄성초음파(SWE)]] RCT (*Medicine (Baltimore)* 2026;105(46):e51486, [PMID: 43024291](https://pubmed.ncbi.nlm.nih.gov/43024291/)) · [[2026-12-14_근골격계-척추관절_심층리뷰]] 1번
+- **핵심 해석**: 2주 이동식 [[부항]]군(0.79 → 0.86 → 0.88)과 가짜 부항군(0.77 → 0.83 → 0.83) 간 [[EQ-5D-5L]] 군×시간 상호작용은 유의하지 않았다(P = 0.162). 3주 단기 추적과 높은 기저 효용치(천장효과) 하에서 수동 근이완 단독만으로는 전반적 삶의 질 지표에서 샴 대비 차이를 만들기 어렵다.

@@ -1,7 +1,7 @@
 ---
 title: RMDQ
 created: 2026-09-07
-updated: 2026-11-15
+updated: 2026-12-14
 tags:
   - 이론
   - 개념사전
@@ -94,3 +94,9 @@ category: 평가도구
    - **핵심 요약**: 60세 이상 노인 만성 요통 272명 이혈 압박 시험에서 이차 결과로 측정된 기능장애 점수 변화와 최소 임상적 중요 차이 미달 해석 사례.
 6. Ko SB, et al. (2026). The Effect of Comprehensive and Integrative Medical Services on Patients with Degenerative Lumbar Spinal Stenosis: A Randomized Controlled Study. *Medicina (Kaunas)*. 62(1):225. [PMID: 41597511](https://pubmed.ncbi.nlm.nih.gov/41597511/)
    - **핵심 요약**: 퇴행성 요추 척추관 협착증 통합의학 시험에서 두 가지 요통 기능 지표가 서로 다른 반응 양상을 보인 원인과 해석 규율을 다룬 무작위 대조연구.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-14 논문 연계)
+- **연계 논문**: 만성 비특이 [[요통]] PBMT+MCE 삼중맹검 1년 추적 RCT (*J Physiother* 2026;72(4):271-277, [PMID: 42864195](https://pubmed.ncbi.nlm.nih.gov/42864195/)) · [[2026-12-14_근골격계-척추관절_심층리뷰]] 3번
+- **판독 사례**: 0~24점 [[RMDQ]]에서 6주 시점 PBMT+MCE vs 위약+MCE 군간 평균차는 **MD −0.7점(95% CI −2.4~0.9)**으로 사전 설정 [[MCID]](5점)에 크게 미달했으며, 1·3·6·12개월 장기 추적 전 시점에서도 미미한 차이로 유지되었다.
