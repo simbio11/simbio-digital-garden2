@@ -1,7 +1,7 @@
 ---
 title: HVLA
 created: 2026-10-11
-updated: 2026-10-20
+updated: 2026-12-15
 tags:
   - 이론
   - 치료기법
@@ -144,3 +144,8 @@ category: 수기·도수 중재
 - [만성 요통 이행 예방 3상 RCT (PACBACK)] Bronfort G et al. (2026). Spinal Manipulation and Clinician-Supported Self-Management for Preventing Chronic Low Back Pain Impact: The PACBACK Randomized Clinical Trial. *JAMA Intern Med*. 186(8):952-963. [PMID 42223934](https://pubmed.ncbi.nlm.nih.gov/42223934/)
 - [요추 신경근병증 척추교정술 RCT] Ghasabmahaleh SH et al. (2021). Spinal Manipulation for Subacute and Chronic Lumbar Radiculopathy: A Randomized Controlled Trial. *Am J Med*. 134(1):135-141. [PMID 32931763](https://pubmed.ncbi.nlm.nih.gov/32931763/)
 - [외측 상과건병증 thrust manipulation 다기관 RCT] Dunning J et al. (2024). Percutaneous tendon dry needling and thrust manipulation as an adjunct to multimodal physical therapy in patients with lateral elbow tendinopathy: A multicenter randomized clinical trial. *Clin Rehabil*. 38(8):1063-1079. [PMID 38676324](https://pubmed.ncbi.nlm.nih.gov/38676324/)
+
+---
+## 📎 개념 학습 보충 (2026-12-15 논문 연계)
+- **만성 [[뇌졸중]] 거퇴관절 장축 견인 단일 쓰러스트 교차 RCT (J Foot Ankle Res 2026, [PMID: 43145273](https://pubmed.ncbi.nlm.nih.gov/43145273/))**: 하지 [[Brunnstrom 회복단계]] ≥4 만성 [[뇌졸중]] 36명에서 앙와위 [[경골]] 원위부·[[거골]] 전방 파지 및 [[종골]] 후면 엄지 지지 후 미측 장축 견인 예비부하 + 경미한 배측굴곡 벡터로 **단일 쓰러스트를 정확히 1회** 적용한 결과(염발음 미발생 시에도 반복 금지), 샴 20초 접촉 대비 직후 10분 내 내·외측 [[비복근]]과 [[전경골근]]의 우상각 감소(p<0.001, 대효과 크기) 및 근두께 증가(p<0.001)가 확인되었고 이상반응은 0건이었다.
+- **임상 적용**: [[관절 염발음(Cavitation)]] 유무(42% vs 58%)와 무관하게 효과가 나타났으므로 소리를 노린 반복 교정은 금지하며, 단회 교정 직후 능동 배측굴곡·보행 훈련으로 프라이밍 연결한다. → [[근구조와 우상각]] · [[관절 염발음(Cavitation)]] · [[추나]] · [[2026-12-15_근골격계-사지말초_개념학습]]

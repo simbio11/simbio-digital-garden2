@@ -96,3 +96,17 @@ category: 평가도구
 - [[지방간]] · [[대사이상 관련 지방간염]] · [[지방간염]]
 - [[CK18-M30]] · [[인슐린 저항성]] · [[지방산]]
 - [[2026-12-10_통합의학약리학_심층리뷰]] · [[2026-12-10_통합의학약리학_개념학습]]
+
+## 8. 출처 및 참고문헌
+- Caussy C, Reeder SB, Sirlin CB, et al. (2018). Noninvasive, Quantitative Assessment of Liver Fat by MRI-PDFF as an Endpoint in NASH Trials. *Hepatology*. 68(2):763-772. [PMID 29356032](https://pubmed.ncbi.nlm.nih.gov/29356032/)
+  - 대응 근거: 다중 에코 화학적 이동 부호화(CSE-MRI) 기반 MRI-PDFF의 T1 편향·T2* 감쇠·다중 지방 피크 보정 원리, 1.5T/3.0T 재현성, 철분 과부하 교란 및 임상시험 평가지표 위상.
+- Stine JG, Munaganuru N, Barnard A, et al. (2021). Change in MRI-PDFF and Histologic Response in Patients With Nonalcoholic Steatohepatitis: A Systematic Review and Meta-Analysis. *Clin Gastroenterol Hepatol*. 19(11):2274-2283.e5. [PMID 32882428](https://pubmed.ncbi.nlm.nih.gov/32882428/)
+  - 대응 근거: 기저치 대비 양성자 밀도 지방분율 30% 이상 상대 감소가 조직학적 지방증 및 지방간염 호전과 유의하게 연관됨을 입증한 메타분석.
+- European Association for the Study of the Liver (EASL), European Association for the Study of Diabetes (EASD), European Association for the Study of Obesity (EASO) (2024). EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD). *J Hepatol*. 81(3):492-542. [PMID 38851997](https://pubmed.ncbi.nlm.nih.gov/38851997/)
+  - 대응 근거: MASLD 국제 진료지침 — 간 지방 정량 평가에서의 MRI-PDFF 역할 및 FIB-4·간탄성도검사(VCTE) 등 비침습적 섬유화 평가 병행 기준.
+- Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, et al. (2023). AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease. *Hepatology*. 77(5):1797-1835. [PMID 36727674](https://pubmed.ncbi.nlm.nih.gov/36727674/)
+  - 대응 근거: AASLD 지방간 진료지침 — 정상 간 지방 기준(<5%), 복부 초음파 대비 MRI-PDFF 민감도 우위 및 간 섬유화·소진 지방간경변 감별 시 타 지표 병행 원칙.
+- Caussy C, Alquiraish MH, Nguyen P, et al. (2018). Optimal threshold of controlled attenuation parameter with MRI-PDFF as the gold standard for the detection of hepatic steatosis. *Hepatology*. 67(4):1348-1359. [PMID 29108123](https://pubmed.ncbi.nlm.nih.gov/29108123/)
+  - 대응 근거: MRI-PDFF를 정량 참조 표준(gold standard)으로 삼아 FibroScan(CAP) 및 5% 지방증 진단 임계값을 검증한 전향적 연구.
+- Zhang L, Liu S, Zhao Q, et al. (2026). Effects and safety of Huatan Qushi Huoxue granules on obesity-associated non-alcoholic fatty liver disease: a multicenter, randomized, double-blind, placebo-controlled trial. *Front Pharmacol*. 17:1899068. [PMID 42712610](https://pubmed.ncbi.nlm.nih.gov/42712610/)
+  - 대응 근거: 비만 동반 지방간 248명 대상 12주 화담거습활혈 과립 다기관 이중맹검 RCT — MRI-PDFF 군간 차이(−2.32%) 및 ≥30% 상대 감소 달성률(41.23% vs 20.18%) 보고.

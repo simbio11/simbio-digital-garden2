@@ -78,3 +78,7 @@ tags:
 
 1. Wang Z, et al. (2025). Clinical efficacy observation of repetitive magnetic stimulation for treating upper limb spasticity after stroke. *Sci Rep*. 15(1):17722. PMID: 40399427
 - **핵심 요약**: 뇌졸중 후 아급성기 상지 경직 환자에서 중추(M1) 고주파와 말초 저주파 반복경두개자기자극 동시 적용이 MAS와 상지 운동기능(FMA)을 유의하게 개선함을 입증한 임상 연구이다.
+
+---
+## 📎 개념 학습 보충 (2026-12-15 논문 연계)
+- **만성 [[뇌졸중]] 족관절 경직·수동 강직도 완화 프라이밍 (J Foot Ankle Res 2026, [PMID: 43145273](https://pubmed.ncbi.nlm.nih.gov/43145273/))**: 만성 [[뇌졸중]] 하지 [[Brunnstrom 회복단계]] ≥4 환자에서 거퇴관절 [[HVLA]] 단일 쓰러스트가 발목 중립 90° 고정 상태에서도 길항관계인 [[비복근]]과 [[전경골근]]의 [[근구조와 우상각]]을 동시에 변화시켰으며, 이는 관절낭 순응도 개선과 연부조직 수동 장력 완화 및 [[고유수용감각]] 구심성 입력 조절 가설로 해석된다(단 MAS 점수는 미측정). → [[HVLA]] · [[관절 염발음(Cavitation)]] · [[2026-12-15_근골격계-사지말초_개념학습]]

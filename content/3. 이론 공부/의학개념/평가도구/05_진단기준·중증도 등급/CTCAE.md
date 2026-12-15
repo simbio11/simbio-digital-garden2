@@ -90,3 +90,17 @@ category: 평가도구
 ## 6. 함께 보기
 
 - [[항암치료 유발 말초신경병증]] · [[옥살리플라틴]] · [[황기계지오물탕]] · [[둘록세틴]] · [[프레가발린]] · [[시각아날로그척도(VAS)]] · [[당뇨병성 말초신경병증]] · [[2026-12-03_통합의학약리학_개념학습]] · [[2026-10-01_통합의학약리학_개념학습]]
+
+## 7. 출처 및 참고문헌
+- National Cancer Institute (NCI). (2017). Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0. U.S. Department of Health and Human Services, National Institutes of Health. [링크](https://ctep.cancer.gov/protocoldevelopment/electronic_applications/ctc.htm)
+  - 대응 근거: NCI CTCAE v5.0 공식 기준서 — 26개 기관계(SOC) 구조, 1~5등급 중증도 일반 원칙 및 말초감각신경병증 iADL(Grade 2)·ADL(Grade 3) 분류 정의.
+- Freites-Martinez A, Santana N, Arias-Santiago S, et al. (2021). Using the Common Terminology Criteria for Adverse Events (CTCAE - Version 5.0) to Evaluate the Severity of Adverse Events of Anticancer Therapies. *Actas Dermosifiliogr (Engl Ed)*. 112(1):90-92. [PMID 32891586](https://pubmed.ncbi.nlm.nih.gov/32891586/)
+  - 대응 근거: 항암치료 이상반응 중증도 평가를 위한 CTCAE v5.0 등급 체계의 임상 적용 및 다기관 표준화 원리 해설.
+- Atkinson TM, Ryan SJ, Bennett AV, et al. (2016). The association between clinician-based common terminology criteria for adverse events (CTCAE) and patient-reported outcomes (PRO): a systematic review. *Support Care Cancer*. 24(8):3669-3676. [PMID 27260018](https://pubmed.ncbi.nlm.nih.gov/27260018/)
+  - 대응 근거: 임상의 평가 기반 CTCAE 등급과 환자보고성과(PRO) 간 일치도 한계 및 주관적 증상 과소평가 경향을 입증한 체계적 문헌고찰.
+- Basch E, Reeve BB, Mitchell SA, et al. (2014). Development of the National Cancer Institute's patient-reported outcomes version of the common terminology criteria for adverse events (PRO-CTCAE). *J Natl Cancer Inst*. 106(9):dju244. [PMID 25265940](https://pubmed.ncbi.nlm.nih.gov/25265940/)
+  - 대응 근거: 임상의 평가 한계를 보완하기 위해 NCI가 개발한 환자보고형 이상반응 평가도구(PRO-CTCAE)의 개발 및 병행 활용 근거.
+- Loprinzi CL, Lacchetti C, Bleeker J, et al. (2020). Prevention and Management of Chemotherapy-Induced Peripheral Neuropathy in Survivors of Adult Cancers: ASCO Guideline Update. *J Clin Oncol*. 38(28):3325-3348. [PMID 32663120](https://pubmed.ncbi.nlm.nih.gov/32663120/)
+  - 대응 근거: ASCO 항암치료 유발 말초신경병증(CIPN) 진료지침 — 중증도 평가, 항암 용량 조절·중단 고려 및 통증성 CIPN에서 둘록세틴 약물 개입 권고.
+- Sun X, Fang Y, Yang X, et al. (2026). Neuroprotection and prevention of oxaliplatin-induced neuropathy with Huangqi Guizhi Wuwu Decoction: a 12-center randomized, double-blind trial with mechanistic validation. *Phytomedicine*. 159:158539. [PMID 42435525](https://pubmed.ncbi.nlm.nih.gov/42435525/)
+  - 대응 근거: XELOX 대장암 환자 354명에서 CTCAE Grade ≥2 만성 옥살리플라틴 유발 말초신경병증 발생률을 1차 평가지표로 채택한 황기계지오물탕 12기관 이중맹검 RCT.

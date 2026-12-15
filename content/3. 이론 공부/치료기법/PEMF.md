@@ -73,3 +73,17 @@ aliases:
 ## 함께 보기
 
 - [[아킬레스건병증]] · [[아킬레스건염]] · [[힘줄병증]] · [[편심성 운동]] · [[등척성 운동]] · [[체외충격파]] · [[rTMS]] · [[치료적 초음파]] · [[TENS]] · [[점진적 과부하]] · [[VISA-A]] · [[군발두통]] · [[골 재형성]]
+
+## 출처 및 참고문헌
+- Ko VM, Fu SC, Yung PS, et al. (2026). Randomised control trial on the sustained carry-over effects of pulsed electromagnetic field therapy for the treatment of Achilles tendinopathy. *Sci Rep*. 16(1):7567. [PMID 41651914](https://pubmed.ncbi.nlm.nih.gov/41651914/)
+  - 대응 근거: 만성 중간부 아킬레스건병증 65명 대상 활성 맥동 전자기장(1 mT·50 Hz, 주 2회×8주) 대 위약 및 12주 원심성 운동 병용 이중맹검 무작위 대조시험(추가 이득 미입증, 양군 시간 경과 개선, 안전성 및 검정력·탈락률 한계).
+- Ko VM, He X, Fu SC, et al. (2023). Clinical effectiveness of pulsed electromagnetic field therapy as an adjunct treatment to eccentric exercise for Achilles tendinopathy: a randomised controlled trial. *Trials*. 24(1):394. [PMID 37308969](https://pubmed.ncbi.nlm.nih.gov/37308969/)
+  - 대응 근거: 아킬레스건병증 PEMF + 가정용 원심성 종아리 운동 병행 시험의 상세 프로토콜(코일 배치, 1 mT·50 Hz·10분·16회 파라미터, 능동 전자 이식체·하지 골절/수술·임신 배제기준).
+- Chimenti RL, Neville C, Houck J, et al. (2024). Achilles Pain, Stiffness, and Muscle Power Deficits: Midportion Achilles Tendinopathy Revision - 2024. *J Orthop Sports Phys Ther*. 54(12):CPG1-CPG32. [PMID 39611662](https://pubmed.ncbi.nlm.nih.gov/39611662/)
+  - 대응 근거: JOSPT 2024 중간부 아킬레스건병증 임상진료지침 — 점진적 부하 운동과 교육을 1차 치료로 배치하고 물리 기기 중재를 보조 위치로 정렬.
+- Bromley C, McManus C, McManus D (2026). Novel Approach to Plantar Fasciitis Treatment: Pulsed Electromagnetic Field Therapy. *J Am Podiatr Med Assoc*. 116(4):24136. [PMID 42646040](https://pubmed.ncbi.nlm.nih.gov/42646040/)
+  - 대응 근거: 만성 족저근막염에서의 PEMF 적용 임상 보고(타 족부 연부조직 질환 보조 근거).
+- Rosso F, Bonasia DE, Marmotti A, et al. (2015). Mechanical Stimulation (Pulsed Electromagnetic Fields "PEMF" and Extracorporeal Shock Wave Therapy "ESWT") and Tendon Regeneration: A Possible Alternative. *Front Aging Neurosci*. 7:211. [PMID 26617513](https://pubmed.ncbi.nlm.nih.gov/26617513/)
+  - 대응 근거: 저강도 PEMF의 건세포 증식, 건 특이 유전자 발현 및 항염증 사이토카인(IL-10 등) 조절에 관한 전임상·생물물리학적 작용 기전 고찰.
+- Picelli A, DI Censo R, Tomasello S, et al. (2024). Effects of pulsed electromagnetic fields on bone fractures: a systematic review update. *Eur J Phys Rehabil Med*. 60(6):989-994. [PMID 39387850](https://pubmed.ncbi.nlm.nih.gov/39387850/)
+  - 대응 근거: 골절 유합 지연 및 골유합 촉진 영역에서의 PEMF 임상 근거 체계적 문헌고찰(연부조직·건병증과 구분되는 골대사 적응증).
