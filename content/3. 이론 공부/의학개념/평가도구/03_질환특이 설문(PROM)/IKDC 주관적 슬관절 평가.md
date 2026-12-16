@@ -1,7 +1,7 @@
 ---
 title: IKDC 주관적 슬관절 평가
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-16
 tags:
   - 이론
   - 개념사전
@@ -62,3 +62,11 @@ category: 평가도구
   - [연구 요약] 다양한 슬관절 질환군에서 시간 경과에 따른 변화 감지력을 검증. 다른 슬관절 지표와의 비교에서 반응성이 우수하다고 보고했다.
 - Zheng QY, et al. Blood flow restriction as an adjunct during mid-stage rehabilitation after ACL reconstruction: a randomized sham-controlled study. BMC Musculoskelet Disord. 2026;27(1). [PMID 42092903](https://pubmed.ncbi.nlm.nih.gov/42092903/) · [DOI](https://doi.org/10.1186/s12891-026-09908-5)
   - [연구 요약] ACLR 13~20주에 BFR을 8주 부가한 sham 대조 RCT. 술후 24주 IKDC 73.9 대 69.4(P<0.01)로 BFR군 우세, 근두께는 차이 없음.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-16 논문 연계)
+
+- **논문에서의 역할**: [[전방십자인대 재건술]] 후 5~14주 시각 피드백 [[평형훈련]] RCT(*BMC Musculoskeletal Disorders* 2026, [PMID: 41998557](https://pubmed.ncbi.nlm.nih.gov/41998557/))에서 시각 피드백군의 [[IKDC 주관적 슬관절 평가]] 점수는 평균 **+10.53점(d=0.726, p=0.009) 상승해 [[MCID]](9점)를 충족**했으며, 표준 [[평형훈련]]군 대비 ANCOVA에서도 유의 우위(p=0.007, ηp²=0.227)를 보였다.
+- **임상 주의**: 같은 시험에서 [[시각아날로그척도(VAS)]] 감소(−1.18점)는 MCID(1.5점)에 미달해, 술후 14주 시점에는 통증 단독보다 IKDC 기능 점수와 [[하지 대칭성 지수(LSI)]]를 함께 추적하는 것이 회복 평가에 민감하다.
+- **연관 개념**: [[전방십자인대 재건술]] · [[하지 대칭성 지수(LSI)]] · [[MCID]] · [[평형훈련]] · [[2026-12-16_재활운동의학_개념학습]]
