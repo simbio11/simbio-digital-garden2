@@ -28,10 +28,10 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,774</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">211,714</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+108</span></div>
-<div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,944</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,777</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">211,720</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+111</span></div>
+<div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,946</span></div>
 </div>
 <!-- SC:STATS:END -->
 
@@ -55,7 +55,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="313"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 313</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1418" data-folders="51" data-tags="729"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1418 · 📁 51 · 🏷️ 729</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2756" data-folders="168" data-tags="1633"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2756 · 📁 168 · 🏷️ 1633</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="639" data-folders="128" data-tags="168"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 639 · 📁 128 · 🏷️ 168</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="642" data-folders="128" data-tags="170"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 642 · 📁 128 · 🏷️ 170</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1177" data-folders="54" data-tags="481"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1177 · 📁 54 · 🏷️ 481</span></span></span><span class="sc-go">→</span></a>
 </div>
 <!-- SC:GRID:END -->
@@ -65,14 +65,14 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
+- [[부동산 브리핑-2026-12-16|경기 남부 21곳 가격 지도 · 의왕시 첫 딥다이브 · 수요일 지역 고르기·청약 전략 (코픽스 3.74% 역전)]]<span class="sc-recent-d">2026-12-16</span>
+- [[주식 브리핑-2026-12-16|주식 브리핑-2026-12-16]]<span class="sc-recent-d">2026-12-16</span>
+- [[3주차_주식·매크로_주간_요약|3주차 주식·매크로 주간 요약]]<span class="sc-recent-d">2026-12-16</span>
 - [[관절 염발음(Cavitation)|관절 염발음(Cavitation)]]<span class="sc-recent-d">2026-12-15</span>
 - [[근구조와 우상각|근구조와 우상각]]<span class="sc-recent-d">2026-12-15</span>
 - [[Brunnstrom 회복단계|Brunnstrom 회복단계]]<span class="sc-recent-d">2026-12-15</span>
 - [[메타회귀분석|메타회귀분석]]<span class="sc-recent-d">2026-12-15</span>
 - [[2026-12-15_근골격계-사지말초_개념학습|2026-12-15_근골격계-사지말초_개념학습]]<span class="sc-recent-d">2026-12-15</span>
-- [[2026-12-15_근골격계-사지말초_심층리뷰|근골격계-사지말초 심층리뷰]]<span class="sc-recent-d">2026-12-15</span>
-- [[AI뉴스_리포트_2026-12-15|AI뉴스 리포트 2026-12-15]]<span class="sc-recent-d">2026-12-15</span>
-- [[개원 리서치-2026-12-15|개원 리서치-2026-12-15]]<span class="sc-recent-d">2026-12-15</span>
 
 </div>
 <!-- SC:RECENT:END -->
