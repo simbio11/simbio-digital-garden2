@@ -1,7 +1,7 @@
 ---
 title: "비타민 a 과잉"
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-17
 status: 완료
 출처: MSD 매뉴얼 (전문가용), StatPearls
 분류: 질환
@@ -10,7 +10,7 @@ status: 완료
 # 🩺 비타민 A 과잉 (Vitamin A Toxicity / Hypervitaminosis A)
 
 > **핵심 요약 (Key Summary)**:
-> - 📍 병소 부위 & 해부·병태생리: 체내 지용성 [[비타민 A]]의 과도한 축적으로 간 성상세포(Ito cell)의 지방 수용 한계 초과 → 유리 [[레티놀]] 및 레티닐 에스테르의 순환계 유출 → 뇌척수액 흡수 장애(가성 뇌종양, [[특발성 두개내압 상승]]), 간 섬유화 및 [[간경변]], 조골세포 억제 및 파골세포 자극에 의한 [[고칼슘혈증]] 유발.
+> - 📍 병소 부위 & 해부·병태생리: 체내 지용성 [[비타민 A]]의 과도한 축적으로 간 성상세포(Ito cell)의 지방 수용 한계 초과 → 유리 [[레티놀]] 및 레티닐 에스테르의 순환계 유출 → 뇌척수액 흡수 장애(가성 뇌종양, [[특발성 두개내 고혈압]](특발성 두개내압 상승)), 간 섬유화 및 [[간경화]](간경변), 조골세포 억제 및 파골세포 자극에 의한 [[고칼슘혈증]] 유발.
 > - 🚩 전형적 임상 양상: 급성 중독 시 심한 두통, 오심·구토, 기면, 시신경유두부종, 피부 낙설(Desquamation). 만성 중독 시 건조하고 소양감이 심한 피부, 구순염(Cheilitis), 탈모, 골막 비후 및 관절통, 간비대, 피로, 가임기 여성의 기형아 출산(최기형성).
 > - 🛠️ 핵심 검사 & 치료 전략: 공복 혈청 레티닐 에스테르(Retinyl ester) 분율 측정(총 비타민 A의 >10% 상승), 혈청 [[레티놀]] 농도(>100 mcg/dL), 혈청 [[칼슘]] 및 간효소(AST/ALT, ALP) 검사. 즉각적인 비타민 A 제제 중단, 고칼슘혈증 및 두개내압 상승 치료(수액, 만니톨, 스테로이드).
 > - <font color="#fa7e7e">⚠️ 응급 의뢰 레드플래그: 시신경유두부종(Papilledema) 및 시야 결손을 동반한 극심한 두통(뇌압 상승 의심), 의식 혼탁, 급성 간부전, 혼수, 임산부의 고용량 레티노이드 노출.</font>
@@ -58,6 +58,14 @@ status: 완료
 간경변     가성 뇌종양 (두통/부종)   고칼슘혈증, 피질골 비후    구순염, 탈모
 ```
 
+![[비타민A과잉_1_레티놀_레티날_레티노산_대사전환.png|380]]
+> [그림 1: 비타민 A 대사 전환 경로 — 레티닐 에스테르(저장형, LRAT 매개) ↔ 레티놀(비타민 A1) ↔ 레티날(알데하이드) → 레티노산(ALDH 산화) 구조 비교 도해 — 출처: Wikimedia Commons — File:Vitamin A synthesis.svg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Vitamin_A_synthesis.svg
+
+![[비타민A과잉_2_1세대_2세대_레티노이드_화학구조비교.png|380]]
+> [그림 2: 1세대(Retinol, Tretinoin, Isotretinoin) 및 2세대(Etretinate, Acitretin) 레티노이드 화합물 화학 구조 비교 — 고용량 합성 레티노이드 복용 시 만성 비타민 A 과잉 독성 및 최기형성 유발 — 출처: Wikimedia Commons — File:Retinoids.svg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Retinoids.svg
+
 ---
 
 ## 2. 병태생리 메커니즘 & 생체역학적 악순환 네트워크
@@ -65,12 +73,12 @@ status: 완료
 ### 1) 간 독성 및 간 섬유화
 - 간 성상세포는 체내 비타민 A의 80~90%를 지방적으로 저장한다.
 - 과잉 상태가 지속되면 성상세포가 근섬유아세포(Myofibroblast) 형태로 전환되어 제1형 콜라겐 합성을 폭발적으로 분비한다.
-- 이로 인해 간 동양혈관(Sinusoid) 주위 섬유화가 발생하고, 문맥압 항진증 및 소엽 중심성 울혈, 비가역적인 [[간경변]]으로 이행한다.
+- 이로 인해 간 동양혈관(Sinusoid) 주위 섬유화가 발생하고, 문맥압 항진증 및 소엽 중심성 울혈, 비가역적인 [[간경화]](간경변)으로 이행한다.
 
 ### 2) 가성 뇌종양(Pseudotumor cerebri) 및 두개내압 상승
 - 순환하는 과잉 레티노이드는 지주막 융모(Arachnoid villi)의 내피세포 기능을 마비시키고 뇌척수액(CSF)의 재흡수를 방해한다.
 - 뇌척수액 생성량과 흡수량의 불균형으로 인해 뇌실 확장 없는 두개내압 상승(특발성 두개내압 상승, IIH)이 유발된다.
-- 이로 인해 박동성 두통, 오심, 구토 및 시신경 축삭류(Axoplasmic flow) 정체로 인한 양측성 [[시신경유두부종]](Papilledema)이 초래된다.
+- 이로 인해 박동성 두통, 오심, 구토 및 시신경 축삭류(Axoplasmic flow) 정체로 인한 양측성 [[유두부종]](시신경유두부종)(Papilledema)이 초래된다.
 
 ### 3) 골대사 파괴 및 고칼슘혈증 악순환 네트워크
 ```
@@ -96,6 +104,14 @@ status: 완료
                                      ▼
                         [신석회증 및 신기능 장애 악순환]
 ```
+
+![[비타민A과잉_3_간소엽_디세공간_간성상세포_해부도.png|480]]
+> [그림 3: 간소엽(Hepatic lobule) 동양혈관(Sinusoid)과 디세 공간(Space of Disse) 해부 도해 — 간세포와 혈관내피세포 사이 디세 공간에 위치한 간성상세포(Stellate cell, Ito cell)가 체내 비타민 A의 80% 이상을 저장함 — 출처: Wikimedia Commons — File:Hepatic structure2.svg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Hepatic_structure2.svg
+
+![[비타민A과잉_4_간성상세포_활성화및간섬유화_기전도.png|500]]
+> [그림 4: 정상 간(좌, 휴지기 간성상세포 Quiescent HSCs)에서 간손상·레티노이드 과부하 시 활성화된 간성상세포(우, Activated HSCs)로 전환되어 디세 공간 내 콜라겐 섬유화를 일으키는 병태생리 도해 — 출처: Wikimedia Commons — File:Hepatic stellate cells.png (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Hepatic_stellate_cells.png
 
 ---
 
@@ -136,6 +152,10 @@ status: 완료
                  - 장골 단순 X-ray: 피질골막 과골증(Hyperostosis)
 ```
 
+![[비타민A과잉_5_중증_시신경유두부종_안저사진.png|420]]
+> [그림 5: 두개내압 상승(가성 뇌종양)에 동반된 우안 중증 시신경유두부종(Severe papilloedema) 안저 사진 — 시신경유두 경계 소실과 융기, 주변 망막 혈관 울혈 소견(비타민 A 과잉의 핵심 응급 레드플래그) — 출처: Wikimedia Commons — File:Fundal photograph showing severe papilloedema in the right eye.jpg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Fundal_photograph_showing_severe_papilloedema_in_the_right_eye.jpg
+
 ---
 
 ## 4. 감별 진단 매트릭스 (Differential Diagnosis)
@@ -143,9 +163,9 @@ status: 완료
 | 질환명 | 주 원인/병태생리 | 주요 임상 양상 | 혈청 검사 소견 | 감별 포인트 |
 | :--- | :--- | :--- | :--- | :--- |
 | **비타민 A 과잉** | 레티놀 과다 복용, RBP 포화 | 두통(뇌압상승), 구순염, 탈모, 골통 | **Retinyl ester >10%, Ca 상승, LFT 이상** | 보충제 과용력, 중단 시 가역적 호전 |
-| **[[카로틴혈증]](Carotenemia)** | 베타카로틴(식물성) 과다 섭취 | 손발바닥 황색 착색, 공막 침범 없음 | **Retinol 정상**, Beta-carotene 상승 | 간독성/뇌압상승/피부박탈 전혀 없음 |
+| [[카로틴혈증]](Carotenemia) | 베타카로틴(식물성) 과다 섭취 | 손발바닥 황색 착색, 공막 침범 없음 | **Retinol 정상**, Beta-carotene 상승 | 간독성/뇌압상승/피부박탈 전혀 없음 |
 | **특발성 두개내압 상승 (IIH)** | 비만 여성 호발, 뇌척수액 흡수장애 | 박동성 두통, 시신경부종, 이명 | 혈청 비타민 A 정상, 뇌압 상승 | 비타민 복용력 없음, 체중 감량·이뇨제 치료 |
-| **[[원발성 부갑상선기능항진증]]** | 부갑상선 선종, PTH 과다 | 고칼슘혈증, 요로결석, 골다공증 | **PTH 상승**, 비타민 A 정상 | 피부 건조/탈모 소견 드묾, PTH 축 감별 |
+| 원발성 [[부갑상선기능항진증]] | 부갑상선 선종, PTH 과다 | 고칼슘혈증, 요로결석, 골다공증 | **PTH 상승**, 비타민 A 정상 | 피부 건조/탈모 소견 드묾, PTH 축 감별 |
 | **약물 유발성 간손상 (DILI)** | 기타 약물(항생제, 진통제 등) 간독성 | 피로, 황달, 오심, 간효소치 급상승 | 비타민 A 정상, 간조직상 괴사 | 비타민 A 특유의 성상세포 지방침착 없음 |
 
 ---
@@ -208,6 +228,10 @@ status: 완료
   - 혈청 칼슘 농도 >12 mg/dL의 중증 고칼슘혈증 위기.
   - LFT상 황달(Total bilirubin >3 mg/dL) 및 프로트롬빈 시간(PT/INR) 연장 등 급성 간부전 징후.
 
+![[비타민A과잉_6_이소트레티노인_13시스레티노산_구조.png|400]]
+> [그림 6: 이소트레티노인(Isotretinoin, 13-cis-retinoic acid) 화학 구조식 — 중증 여드름 치료용 합성 레티노이드로, 비타민 A 보충제 병용 시 과잉 독성 위험과 강력한 임신기 최기형성을 유발함 — 출처: Wikimedia Commons — File:Isotretinoin structure.svg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Isotretinoin_structure.svg
+
 ---
 
 ## 7. 재활 운동 & 생활습관 티칭 가이드
@@ -237,6 +261,6 @@ status: 완료
 
 ## 9. 출처 및 학술 참고 문헌 (References)
 
-Cazzaniga G, Lietz G, Tiniakos DG. (2026). Histological manifestations of vitamin A toxicity in the liver. *Histopathology*. 89(4):510-520. PMID: 42656135.
+Cazzaniga G, Lietz G, Tiniakos DG. (2026). Histological manifestations of vitamin A toxicity in the liver. *Histopathology*. doi:10.1111/his.70271. PMID: 42656135.
 
 Pestalardo ML, Bevilacqua CS, Amante MF. (2025). Vitamin A toxicity and hepatic pathology: A comprehensive review. *World J Hepatol*. 17(8):107738. PMID: 40901583.

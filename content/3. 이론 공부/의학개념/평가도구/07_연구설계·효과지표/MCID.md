@@ -1,7 +1,7 @@
 ---
 title: MCID
 created: 2026-09-07
-updated: 2026-12-16
+updated: 2026-12-17
 tags:
   - 이론
   - 개념사전
@@ -43,6 +43,9 @@ category: 평가도구
 
 ## 2. 산출 방법론 및 관련 개념 비교
 
+![[MCID_앵커기반_ROC곡선_최적절단점_도출원리.png]]
+> [그림 1: 앵커 기반(Anchor-based) MCID 산출 시 외부 앵커(호전군 vs 비호전군) 분포에서 민감도(TPR)와 위양성률(FPR)의 균형으로 최적 절단점을 도출하는 ROC 곡선 원리 도해 — Wikimedia Commons (File:ROC curves.svg), CC BY-SA 3.0 (원문: https://commons.wikimedia.org/wiki/File:ROC_curves.svg)]
+
 MCID를 도출하는 연구 방법론은 크게 두 가지로 나뉜다:
 
 ```
@@ -80,6 +83,9 @@ MCID를 도출하는 연구 방법론은 크게 두 가지로 나뉜다:
 ---
 
 ## 4. 임상시험 실증 사례 분석
+
+![[MCID_군간차이_95신뢰구간_통계적유의성_해석도해.png]]
+> [그림 2: 두 중재군(Group A·B)의 개별 95% 신뢰구간과 군 간 차이(A−B) 95% 신뢰구간 비교를 통한 통계적 유의성 판정 및 효과크기(MCID 역치 대비) 해석 원리 도해 — Wikimedia Commons (File:Interpretation of overlapping CIs.png), CC0 (원문: https://commons.wikimedia.org/wiki/File:Interpretation_of_overlapping_CIs.png)]
 
 ### 4.1. 통계적 유의성을 획득했으나 MCID에 미달한 사례
 

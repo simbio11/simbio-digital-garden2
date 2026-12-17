@@ -85,3 +85,19 @@ category: 평가도구
 - **해석 포인트**: 같은 시험에서 통증(VAS)의 효과크기(ηp²=0.135)보다 기능(AKPS)의 효과크기가 더 컸다. 즉 환자가 느끼는 통증 변화는 작았지만 계단·쪼그림·뛰기 같은 과제 수행은 더 개선됐다. 진료실에서 "통증은 그대로인데 계단이 편해졌다"는 호소는 이 패턴과 맞는다.
 - **주의**: 6주 중재 직후 평가만 있어 유지 효과는 알 수 없다. 또한 실험군의 고관절·무릎 용량이 대조군의 절반이었으므로 점수 차이를 발 코어 단독 효과로 환산하면 안 된다.
 - 함께 보기: [[슬개대퇴 증후군]] · [[숏풋 운동]] · [[IKDC 주관적 슬관절 평가]]
+
+## 출처 및 참고문헌
+- Kujala UM, Jaakkola LH, Koskinen SK, et al. (1993). Scoring of patellofemoral disorders. *Arthroscopy*. 9(2):159-63. [PMID 8461073](https://pubmed.ncbi.nlm.nih.gov/8461073/)
+  - 대응 근거: Kujala 점수(Anterior Knee Pain Scale, AKPS) 13문항·0~100점 구조와 슬개대퇴 질환군 대 대조군 판별 타당도를 확립한 개발 원전.
+- Crossley KM, Bennell KL, Cowan SM, et al. (2004). Analysis of outcome measures for persons with patellofemoral pain: which are reliable and valid?. *Arch Phys Med Rehabil*. 85(5):815-22. [PMID 15129407](https://pubmed.ncbi.nlm.nih.gov/15129407/)
+  - 대응 근거: 슬개대퇴 통증 증후군(PFPS)에서 AKPS의 검사-재검사 신뢰도, 반응성 및 최소 중요 변화량(MCID 약 10점) 도출 원전.
+- Watson CJ, Propps M, Ratner J, et al. (2005). Reliability and responsiveness of the lower extremity functional scale and the anterior knee pain scale in patients with anterior knee pain. *J Orthop Sports Phys Ther*. 35(3):136-46. [PMID 15839307](https://pubmed.ncbi.nlm.nih.gov/15839307/)
+  - 대응 근거: 전방 무릎 통증 환자에서 AKPS와 LEFS의 신뢰도·반응성 비교 및 최소 감지 가능 변화(MDC 약 13점) 산출 근거.
+- Willy RW, Hoglund LT, Barton CJ, et al. (2019). Patellofemoral Pain. *J Orthop Sports Phys Ther*. 49(9):CPG1-CPG95. [PMID 31475628](https://pubmed.ncbi.nlm.nih.gov/31475628/)
+  - 대응 근거: JOSPT 2019 슬개대퇴 통증 임상진료지침 — AKPS(Kujala 점수)를 표준 기능 결과지표로 권고하고 NPRS·수행검사·고관절/슬관절 근력 평가 병행 제시.
+- Abdo N, Youssef EF, Ibrahim MM (2025). Efficacy of adding manual therapy to hip and knee exercises in patients with patellofemoral pain syndrome: a double-blinded randomized controlled clinical trial. *Sci Rep*. 15(1):32655. [PMID 40987761](https://pubmed.ncbi.nlm.nih.gov/40987761/)
+  - 대응 근거: PFPS 59명 4주 12회기 이중맹검 RCT에서 1차 기능 평가변수로 Kujala 점수를 적용한 임상 사례.
+- Takla MKN, Abdou Hegazy RGE (2026). Synergistic effect of dry needling and instrument-assisted soft tissue mobilization in patellofemoral pain syndrome: a randomized controlled trial. *J Man Manip Ther*. 34(4):335-344. [PMID 41431426](https://pubmed.ncbi.nlm.nih.gov/41431426/)
+  - 대응 근거: PFPS에서 건침·IASTM 병용 중재 효과를 VAS와 Kujala 점수로 평가한 RCT.
+- Xiao Y, Xiong Z (2026). Effects of foot core training combined with hip and knee strengthening on patients with patellofemoral pain: a randomized controlled trial. *BMC Musculoskelet Disord*. 27(1). [PMID 42063015](https://pubmed.ncbi.nlm.nih.gov/42063015/)
+  - 대응 근거: PFPS 40명 6주 RCT에서 발 코어 운동 추가 시 통증(VAS)보다 기능(AKPS) 효과크기가 더 크게 나타난 사례(2026-11-18 보충 연계).

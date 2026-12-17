@@ -1,7 +1,7 @@
 ---
 title: "비타민 a 결핍"
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-17
 status: 완료
 출처: MSD 매뉴얼 (전문가용), WHO 가이드라인
 분류: 질환
@@ -56,6 +56,14 @@ status: 완료
  - 암순응(Dark adaptation)     - 과각화 및 편평상피화생 억제
 ```
 
+![[비타민A결핍_1_레티놀_비타민A1_화학구조.png|400]]
+> [그림 1: 올트랜스 레티놀(All-trans-Retinol, 비타민 A1) 2D 화학 구조식 — 베타-이오논 고리와 폴리엔 측쇄로 구성되어 시각 전달 및 상피 분화에 필수적인 지용성 비타민 — 출처: Wikimedia Commons — File:All-trans-Retinol2.svg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:All-trans-Retinol2.svg
+
+![[비타민A결핍_2_망막시각회로_로돕신재생경로.png|480]]
+> [그림 2: 망막 간상세포 외절(Rod outer segment)과 망막색소상피(RPE) 간의 시각 회로(Visual cycle) — 11-cis-레티날과 로돕신의 광이성질화(all-trans-레티날) 및 LRAT·RPE65·11-cis RDH 효소를 통한 재생 경로 — 출처: Wikimedia Commons — File:Visual cycle.svg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Visual_cycle.svg
+
 ---
 
 ## 2. 병태생리 메커니즘 & 생체역학적 악순환 네트워크
@@ -94,6 +102,14 @@ status: 완료
 [각막 천공, 안구로(Phthisis bulbi), 영구 실명] ◄─────────────── [체내 비타민 A 급격 소모 악순환]
 ```
 
+![[비타민A결핍_3_광수용체_시각신호전달_연쇄기전.png|500]]
+> [그림 3: 망막 광수용체 시각 신호전달(Phototransduction) 5단계 활성화 연쇄 반응 — 빛에 의한 로돕신 활성화 → 트랜스듀신(G단백) → PDE 활성화 → cGMP 분해 → Na+/Ca2+ 통로 폐쇄 기전 — 출처: Wikimedia Commons — File:Phototransduction.png (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Phototransduction.png
+
+![[비타민A결핍_4_눈물막_3층구조_점액층_도해.png|450]]
+> [그림 4: 안구 표면 눈물막 3층 구조(점액층·수성층·기름층) 및 결막·각막·눈물샘 해부 도해 — 비타민 A 결핍 시 결막 술잔세포 소실로 점액층이 붕괴되어 안구건조증과 각막 손상으로 진행 — 출처: 질병관리청 국가건강정보포털 — 안구건조증 <그림 눈물막 및 눈물기관의 구성> (cntntsSn 6983, 공공누리)]
+출처: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6983
+
 ---
 
 ## 3. 임상 증상 & 이학적 검사(Physical Exam) 알고리즘
@@ -109,7 +125,7 @@ status: 완료
 - **XF (비타민 A 결핍성 안저, Xerophthalmic fundus)**: 안저에 산재된 황백색 반점.
 
 ### 2) 피부 및 전신 징후
-- **모낭각화증([[모공각화증]], Phrynoderma)**: 상완 외측, 대퇴부 전면에 모낭 주위 과각화성 구진 발생('두꺼비 피부' 양상).
+- 모낭각화증([[모공성 각화증]], Phrynoderma): 상완 외측, 대퇴부 전면에 모낭 주위 과각화성 구진 발생('두꺼비 피부' 양상).
 - **소아 발육 부전 및 감염 다발**: 감염병에 대한 저항력 상실로 중이염, 기관지염, 난치성 설사 빈발.
 
 ### 3) 진단적 검사 알고리즘
@@ -132,6 +148,14 @@ status: 완료
              - 정상치 대비 암순응 역치 상승 확인
 ```
 
+![[비타민A결핍_5_비토반점_결막각화_임상도해.png|380]]
+> [그림 5: 비타민 A 결핍성 안구건조증의 특징적 징후인 비토 반점(Bitot's spot) 임상 도해 — 각막 외측(이측) 구결막에 침착된 건조·거품 모양의 각화 상피 반점 — 출처: Wikimedia Commons — File:Bitot spot svg hariadhi.svg (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Bitot_spot_svg_hariadhi.svg
+
+![[비타민A결핍_6_양측성_각막혼탁_안구건조증_임상사진.png|480]]
+> [그림 6: 중증 비타민 A 결핍 환자에서 관찰되는 양측성 각막 혼탁(Corneal opacification) 임상 사진 — 상안검으로 보호되는 상부 각막은 상대적으로 보존되고 노출부 각막에 심한 혼탁 및 건조 변화가 동반됨 — 출처: Wikimedia Commons — File:Bilateral corneal opacifications with sparing of the superior corneas in the distribution of the upper eyelids.jpg (CC BY 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Bilateral_corneal_opacifications_with_sparing_of_the_superior_corneas_in_the_distribution_of_the_upper_eyelids.jpg
+
 ---
 
 ## 4. 감별 진단 매트릭스 (Differential Diagnosis)
@@ -139,7 +163,7 @@ status: 완료
 | 질환명 | 주 병태생리 | 안구 증상 특징 | 혈청 레티놀 수치 | 감별 포인트 |
 | :--- | :--- | :--- | :--- | :--- |
 | **비타민 A 결핍** | 레티놀 결핍, 상피 과각화 | 야맹증, 비토 반점, 각막연화증 | **<20 mcg/dL 현저 저하** | 영양불량/흡수장애 병력, 비타민 보충 시 급격 호전 |
-| **[[망막색소변성증]](RP)** | 망막 시세포 유전성 변성 | 진행성 야맹증, 구심성 시야 결손 | 정상 | 안저상 골소체(Bone spicule) 색소 침착, 비타민 무반응 |
+| [[망막색소변성증]](RP) | 망막 시세포 유전성 변성 | 진행성 야맹증, 구심성 시야 결손 | 정상 | 안저상 골소체(Bone spicule) 색소 침착, 비타민 무반응 |
 | **쇼그렌 증후군** | 자가면역성 외분비선 파괴 | 안구건조(KCS), 구강건조 | 정상 | 항SSA/SSB 양성, 비토 반점 없음, 인공눈물 및 면역억제제 |
 | **알레르기성 결막염** | IgE 매개 제1형 과민반응 | 소양감, 충혈, 유루증, 여포 비대 | 정상 | 가려움증 극심, 호산구 증가, 항히스타민제 반응 |
 | **감염성 각막염 (세균/진균)** | 병원체 감염에 의한 각막 침윤 | 급성 안통, 결막 충혈, 화농성 분비물 | 정상 | 단안성 발생 흔함, 배양검사 양성, 항균 치료 필수 |
@@ -233,6 +257,6 @@ status: 완료
 
 ## 9. 출처 및 학술 참고 문헌 (References)
 
-Abdel-Sayyed A, Bigam S, Alizada A. (2026). Prevalence, Ocular Manifestations, and Treatment Response in Post-Bariatric Vitamin A Deficiency: A Systematic Review and Meta-Analysis. *Am J Ophthalmol*. 267:150-162. PMID: 42785498.
+Abdel-Sayyed A, Bigam S, Alizada A, et al. (2026). Prevalence, Ocular Manifestations, and Treatment Response in Postbariatric Vitamin A Deficiency: A Systematic Review and Meta-Analysis. *Am J Ophthalmol*. 292:655-670. PMID: 42785498.
 
-Al-Dahmash SA, Al-Faky YH. (2022). Bilateral Corneal Melting in a Pediatric Patient with Severe Vitamin A Deficiency: A Case Report and Review of Literature. *Int Med Case Rep J*. 15:235-241. PMID: 35535176.
+Roheen ZUR, Saleh M, Mushkani TA. (2022). Bilateral Corneal Melting in a Pediatric Patient with Severe Vitamin A Deficiency: A Case Report and Review of Literature. *Int Med Case Rep J*. 15:235-238. PMID: 35535176.

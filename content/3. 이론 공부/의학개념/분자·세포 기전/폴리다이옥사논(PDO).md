@@ -65,3 +65,19 @@ category: 분자·세포 기전
 ## 📎 개념 학습 보충 (2026-12-09 논문 연계)
 - **만성 회전근개 질환에서의 인장력 유지 창 ([PMID: 41496087](https://pubmed.ncbi.nlm.nih.gov/41496087/))**: 29G×40 mm PDO 봉합사를 주 1회×8주 [[극상근]]·[[극하근]]·[[소원근]]·[[삼각근]]에 자입했을 때, 생체 내 약 6개월 잔존하며 **4주차까지 초기 인장력의 약 50%를 유지**하는 특성이 4주 시점 외측 외회전(ERs) 각도 조기 호전(ITT p=0.046)과 맞물렸다.
 - **임상 주의**: 4주 이후 콜라겐 리모델링과 근막 이완이 진행되는 시기에 회전근개 외회전 [[저항운동]]을 결합해야 하며, 시술 중 봉합사 피부 노출이나 감염 징후 시 즉시 발거해야 한다. → [[매선]] · [[회전근개 건병증]] · [[2026-12-09_재활운동의학_개념학습]]
+
+## 출처 및 참고문헌
+- Ray JA, Doddi N, Regula D, et al. (1981). Polydioxanone (PDS), a novel monofilament synthetic absorbable suture. *Surg Gynecol Obstet*. 153(4):497-507. [PMID 6792722](https://pubmed.ncbi.nlm.nih.gov/6792722/)
+  - 대응 근거: 폴리다이옥사논(poly(p-dioxanone)) 단사 합성 흡수성 봉합사의 화학 구조, 비효소적 가수분해 분해 기전, 인장강도 유지(수 주)·완전 흡수(약 6개월) 및 catgut 대비 낮은 조직 반응의 원전.
+- Kim J, Zheng Z, Kim H, et al. (2017). Investigation on the Cutaneous Change Induced by Face-Lifting Monodirectional Barbed Polydioxanone Thread. *Dermatol Surg*. 43(1):74-80. [PMID 27748691](https://pubmed.ncbi.nlm.nih.gov/27748691/)
+  - 대응 근거: PDO 실 매립 후 섬유아세포 활성, 근섬유아세포·신생 콜라겐 형성 및 저강도 이물반응의 조직학적 경과 규명.
+- Lee YJ, Han CH, Jeon JH, et al. (2025). Combination Treatment with Thread-Embedding Acupuncture and Electroacupuncture for Knee Osteoarthritis Patients with Postoperative Pain: A Randomized Controlled Feasibility Study. *J Pain Res*. 18:89-103. [PMID 39802413](https://pubmed.ncbi.nlm.nih.gov/39802413/)
+  - 대응 근거: 무릎 골관절염 수술 후 잔존 통증 12명 예비 RCT — 29G 30/60 mm PDO 매선 주 1회×4회 프로토콜, 통증 VAS 변화 및 안전성 결과.
+- Jang HJ, Han CH, Jeon JH, et al. (2024). Effectiveness and Safety of Polydioxanone Thread Embedding Acupuncture Compared with Acupuncture Treatment for Knee Osteoarthritis: a Protocol for a Pilot, Assessor-Blinded, Randomized Controlled Trial. *J Acupunct Meridian Stud*. 17(6):210-220. [PMID 39722644](https://pubmed.ncbi.nlm.nih.gov/39722644/)
+  - 대응 근거: 무릎 골관절염 대상 PDO 매선 대 일반 침 비교 예비 RCT의 실 규격·혈위·안전성 평가 프로토콜.
+- Goo B, Kim JH, Kim EJ, et al. (2022). Thread embedding acupuncture for herniated intervertebral disc of the lumbar spine: A multicenter, randomized, patient-assessor-blinded, controlled, parallel, clinical trial. *Complement Ther Clin Pract*. 46:101538. [PMID 35101704](https://pubmed.ncbi.nlm.nih.gov/35101704/)
+  - 대응 근거: 요추 추간판 탈출증 다기관 샴 대조 RCT — 29G 40/60 mm PDO 매선 협척혈 주 1회×8주 적용 및 실 제거 샴 대조 설계.
+- Zhao H, Liu Y, Yang C, et al. (2025). Efficacy and safety of acupoint catgut embedding for knee osteoarthritis: A systematic review and meta-analysis. *Medicine (Baltimore)*. 104(51):e46676. [PMID 41431000](https://pubmed.ncbi.nlm.nih.gov/41431000/)
+  - 대응 근거: 무릎 골관절염 혈위 매립 메타분석 — catgut(장선)과 합성 흡수사(PDO)의 재료·면역 반응 차이 및 근거 외삽 주의 기준.
+- Park YC, Chae S, Kim Y, et al. (2026). Effectiveness, safety, and cost-effectiveness of thread-embedding acupuncture treatment for chronic rotator cuff disease: A randomized, patient-assessor-blinded, controlled, clinical trial. *Medicine (Baltimore)*. 105(1):e46638. [PMID 41496087](https://pubmed.ncbi.nlm.nih.gov/41496087/)
+  - 대응 근거: 만성 회전근개 질환 29G×40 mm PDO 매선 8주 RCT — 4주차 초기 인장력 약 50% 유지 창과 외회전 각도 조기 호전 연계(2026-12-09 보충 연계).

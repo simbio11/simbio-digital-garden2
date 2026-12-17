@@ -1,7 +1,7 @@
 ---
 title: "비타민 D 결핍증"
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-17
 status: 완료
 출처: MSD 매뉴얼 (전문가용), StatPearls
 분류: 질환
@@ -62,13 +62,21 @@ status: 완료
    - 칼슘 30~40%, 인 80% 흡수               - 골 교체율 조절 및 기질 무기질화             - 인 배설 조절
 ```
 
+![[비타민D결핍증_1_비타민D_합성및활성화_경로도.png|450]]
+> [그림 1: 피부 자외선(Sunlight) 합성 및 식이 섭취를 통한 비타민 D가 간에서 25(OH)D(Calcidiol), 신장에서 활성형 1,25(OH)2D(Calcitriol)로 전환되어 장관 칼슘 흡수와 골 재형성을 촉진하는 경로 도해 — 출처: Wikimedia Commons — File:614 Synthesis of Vitamin D.jpg (OpenStax, CC BY 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:614_Synthesis_of_Vitamin_D.jpg
+
+![[비타민D결핍증_2_콜레칼시페롤_비타민D3_화학구조.png|360]]
+> [그림 2: 비타민 D3(콜레칼시페롤, Cholecalciferol) 2D 화학 구조식 — 피부 7-디하이드로콜레스테롤의 UVB 광전환으로 생성되는 세코스테로이드 전구체 — 출처: Wikimedia Commons — File:Cholecalciferol.svg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Cholecalciferol.svg
+
 ---
 
 ## 2. 병태생리 메커니즘 & 생체역학적 악순환 네트워크
 
 ### 1) 저칼슘혈증과 이차성 부갑상선기능항진증(Secondary Hyperparathyroidism)
 1. **장관 칼슘 흡수 격감**: 활성형 [[칼시트리올]] 농도가 떨어지면 소장 점막세포의 능동적 칼슘 흡수율이 평상시 30~40%에서 10~15% 수준으로 폭락한다.
-2. **이차성 [[부갑상선기능항진증]] 유발**: 혈중 이온화 [[칼슘]]이 미세하게 감소하면 부갑상선 칼슘감지수용체(CaSR)가 이를 즉각 감지하여 [[PTH]](부갑상선호르몬) 분비를 폭발적으로 자극한다.
+2. 이차성 [[부갑상선기능항진증]] 유발: 혈중 이온화 [[칼슘]]이 미세하게 감소하면 부갑상선 칼슘감지수용체(CaSR)가 이를 즉각 감지하여 [[PTH]](부갑상선호르몬) 분비를 폭발적으로 자극한다.
 3. **골 흡수 촉진 및 무기질화 결손**:
    - 상승한 PTH는 조골세포 표면의 RANKL 분비를 촉진하고 파골세포를 활성화하여 뼈로부터 칼슘을 강제로 용출시킨다.
    - 신장에서는 인산염(PO4) 배설을 촉진하여 저인산혈증(Hypophosphatemia)이 병발한다.
@@ -116,16 +124,24 @@ status: 완료
 - **근병증(Myopathy)**: 비타민 D 수용체(VDR)는 골격근 형질막 및 미토콘드리아에 고밀도로 분포한다. 결핍 시 근소포체로부터의 칼슘 방출 지연 및 Type II(속근) 섬유 위축이 발생하여 대퇴사두근, 장요근, 둔근 등 근위부 근력이 급격히 저하된다.
 - **자가면역 및 염증성 경로**: 비타민 D는 수지상세포의 항원 제시 능력을 억제하고 [[Treg]] 세포를 활성화하며 염증성 사이토카인(TNF-α, IL-6, IL-17) 분비를 하향 조절한다. 결핍 시 면역 관용이 붕괴되어 자가면역 질환([[류마티스 관절염]], [[다발성 경화증]]) 및 만성 염증성 질환의 유병률이 급증한다.
 
+![[비타민D결핍증_3_부갑상선호르몬_칼슘_비타민D_조절도.png|450]]
+> [그림 3: 부갑상선호르몬(PTH)과 활성형 1,25-디하이드록시비타민 D의 상호 조절 도해 — 저칼슘혈증 시 PTH 상승이 골 칼슘 동원, 신장 칼슘 재흡수 및 비타민 D 수산화를 자극하여 혈청 칼슘을 유지하는 기전 — 출처: Wikimedia Commons — File:Calcium regulation.png (Mikael Häggström, CC0)]
+출처: https://commons.wikimedia.org/wiki/File:Calcium_regulation.png
+
+![[비타민D결핍증_4_비타민D_VDR_RXR_작용기전및되먹임.png|500]]
+> [그림 4: 비타민 D 대사 효소(간 CYP2R1, 신장 CYP27B1, 불활성화 CYP24A1)와 PTH·FGF-23 되먹임 조절 및 표적 세포 핵 내 VDR-RXR 이량체·VDRE 전사 활성화 기전 도해 — 출처: Wikimedia Commons — File:Vitamin D mechanism of action.svg (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Vitamin_D_mechanism_of_action.svg
+
 ---
 
 ## 3. 임상 증상 & 이학적 검사(Physical Exam) 알고리즘
 
 ### 1) 임상 증상
-- **소아 ([[구루병]])**:
+- 소아 ([[구루병]]):
   - 두개골 연화([[두개로]], Craniotabes), 대천문 폐쇄 지연, 전두부 융기(Frontal bossing).
   - 늑연골 접합부 팽대([[구루병 염주]], Rachitic rosary), 비둘기 가슴(Pigeon chest), 해리슨 구(Harrison's groove).
   - 하지 체중 부하 시 내반슬([[오다리]], Genu varum) 또는 외반슬(Genu valgum), 손목·발목 골단 팽대.
-- **성인 ([[골연화증]] 및 골감소증)**:
+- 성인 ([[골연화증]] 및 골감소증):
   - 초기 무증상이거나 모호한 전신 피로감, 우울감.
   - 전신성 쑤시는 골통(특히 요추, 골반, 대퇴부, 늑골 부위 — 누르면 통증 악화).
   - 근위부 근력 약화: 의자에서 일어서기 힘듦, 계단 오르기 장애, 뒤뚱거리는 오리걸음([[Waddling gait]]).
@@ -155,6 +171,14 @@ status: 완료
              - 의자 기립 검사(30초 Chair Stand Test) 비정상
 ```
 
+![[비타민D결핍증_5_혈청칼시디올_농도별_골질환분류.png|360]]
+> [그림 5: 혈청 칼시디올[25(OH)D] 농도(ng/mL 및 nmol/L)에 따른 골질환 위험 구간 — <10 ng/mL(25 nmol/L)에서 구루병·골연화증, 10~32 ng/mL 구간에서 골다공증 위험 증가, 정상 역치 비교 도표 — 출처: Wikimedia Commons — File:VitaminD levels and bone diseases.svg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:VitaminD_levels_and_bone_diseases.svg
+
+![[비타민D결핍증_6_구루병_수근관절_방사선사진.png|450]]
+> [그림 6: 소아 비타민 D 결핍성 구루병(Rickets)의 양측 손·손목 단순 방사선 사진 — 원위 요골·척골 골간단의 전형적인 컵 모양 함몰(Cupping), 술 모양 해어짐(Fraying) 및 성장판 확장 소견 — 출처: Wikimedia Commons — File:RicketsXray.jpg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:RicketsXray.jpg
+
 ---
 
 ## 4. 감별 진단 매트릭스 (Differential Diagnosis)
@@ -162,10 +186,10 @@ status: 완료
 | 질환명 | 주 병태생리 | 혈청 Ca / P / ALP | 25(OH)D / PTH | 임상적 감별 핵심 |
 | :--- | :--- | :--- | :--- | :--- |
 | **비타민 D 결핍증** | 일조량/섭취 부족, 칼슘 흡수 장애 | Ca 정상~저하, P 저하, ALP 상승 | **25(OH)D <20 ng/mL, PTH 상승** | 광범위 골통, 근위부 근력 약화, 보충 후 호전 |
-| **[[원발성 부갑상선기능항진증]]** | 부갑상선 선종/증식, PTH 과다 | **Ca 현저 상승**, P 저하, ALP 상승 | 25(OH)D 정상, **PTH 비정상 상승** | 요로결석, 골다공증, 소화성 궤양, 고칼슘혈증 증상 |
-| **[[골다공증]] (Senile/Postmenopausal)** | 골교체 불균형(골량 감소, 무기질비율 정상) | **Ca 정상, P 정상, ALP 정상** | 25(OH)D 정상~저하, PTH 정상 | 골밀도 T-score ≤-2.5, 무증상 골소실, 압박골절 |
-| **[[만성 신부전]]성 신성 골이형성증** | 1α-수산화효소 결손, 인 배설 부전 | Ca 저하, **P 현저 상승**, ALP 상승 | 25(OH)D 정상~저하, **1,25(OH)2D 저하, PTH 극단적 상승** | Cr/BUN 상승, 고인산혈증 동반, 활성형 칼시트리올 투여 필수 |
-| **[[다발성 골수종]]** | 형질세포 신생물, 파골세포 활성화인자 분비 | **Ca 상승**, P 정상~상승, ALP 정상 | 25(OH)D 정상, PTH 억제 | M 단백, 빈혈, 신부전, X-ray상 펀치로 뚫은 듯한 용해성 병변 |
+| 원발성 [[부갑상선기능항진증]] | 부갑상선 선종/증식, PTH 과다 | **Ca 현저 상승**, P 저하, ALP 상승 | 25(OH)D 정상, **PTH 비정상 상승** | 요로결석, 골다공증, 소화성 궤양, 고칼슘혈증 증상 |
+| [[골다공증]] (Senile/Postmenopausal) | 골교체 불균형(골량 감소, 무기질비율 정상) | **Ca 정상, P 정상, ALP 정상** | 25(OH)D 정상~저하, PTH 정상 | 골밀도 T-score ≤-2.5, 무증상 골소실, 압박골절 |
+| [[만성 신장 질환]](만성 신부전)성 신성 골이형성증 | 1α-수산화효소 결손, 인 배설 부전 | Ca 저하, **P 현저 상승**, ALP 상승 | 25(OH)D 정상~저하, **1,25(OH)2D 저하, PTH 극단적 상승** | Cr/BUN 상승, 고인산혈증 동반, 활성형 칼시트리올 투여 필수 |
+| [[다발 골수종]] | 형질세포 신생물, 파골세포 활성화인자 분비 | **Ca 상승**, P 정상~상승, ALP 정상 | 25(OH)D 정상, PTH 억제 | M 단백, 빈혈, 신부전, X-ray상 펀치로 뚫은 듯한 용해성 병변 |
 
 ---
 
@@ -194,7 +218,7 @@ status: 완료
        ├─► [신양허수 (腎陽虛衰) / 골위 (骨痿)]
        │     - 증상: 허리·무릎 시림, 미만성 심부 골통, 하지 무력감, 오한
        │     - 대표 처방: [[우귀환]](右歸丸) 또는 [[녹용대보탕]](鹿茸大補湯) 가미
-       │     - 구성 약재: [[숙지황]], [[산약]], [[산수유]], [[녹용]], [[부자]], [[육계]], [[두충]], [[파고지]]
+       │     - 구성 약재: [[숙지황]], [[산약]], [[산수유]], [[녹용]], [[부자]], [[육계]], [[두충]], [[보골지]](파고지)
        │
        ├─► [비위허약 (脾胃虛弱) / 흡수부전]
        │     - 증상: 만성 소화불량, 식욕부진, 묽은 변, 사지 무력, 체중 감소
@@ -219,7 +243,7 @@ status: 완료
 - **흡수장애 및 순응도 불량 환자**:
   - 비타민 D 주사제(Cholecalciferol 100,000~200,000 IU 근육주사 3~6개월 간격) 고려.
 - **원인 질환별 특수 치료**:
-  - 만성 신부전(CKD 4-5단계) 환자는 신장 1α-수산화효소 결핍 상태이므로 단순 D3 대신 활성형 비타민 D 제제인 [[칼시트리올]](0.25~0.5 mcg/일) 또는 알라칼시톨을 투여해야 함.
+  - 만성 신부전(CKD 4-5단계) 환자는 신장 1α-수산화효소 결핍 상태이므로 단순 D3 대신 활성형 비타민 D 제제인 [[칼시트리올]](0.25~0.5 mcg/일) 또는 알파칼시돌(Alfacalcidol)을 투여해야 함.
 
 ### 2) 한양방 병용 가이드라인 & 상호작용
 - **칼슘 보충제 병용 시 주의**: 비타민 D 보충 시 고칼슘혈증 및 고칼슘뇨증 위험을 예방하기 위해 식이 칼슘 섭취량(일일 800~1,000 mg 목표)을 평가한 후 필요 최소량만 병용 처방한다.
@@ -273,6 +297,6 @@ status: 완료
 
 ## 9. 출처 및 학술 참고 문헌 (References)
 
-Tascini G, Peluso G, Berioli MG. (2026). Endocrine-Immune Crosstalk in Pediatric Autoimmune Diseases: A Systematic Review of the Role of Micronutrients, with Emphasis on Vitamin D. *Nutrients*. 18(19):4050. PMID: 42884601.
+Navoda A, Wimalawansa SJ. (2026). Endocrine-Immune Crosstalk in Pediatric Autoimmune Diseases: A Systematic Review of the Role of Micronutrients, with Emphasis on Vitamin D. *Nutrients*. 18(19):3148. PMID: 42884601.
 
-Smith R, Johnson T. (2026). The Role of Vitamin D in Plastic and Reconstructive Surgery: A Systematic Review of Human and Animal Studies. *Ann Plast Surg*. 97(5):520-530. PMID: 42611614.
+Nour AM, Boukind A, Izadi L, et al. (2026). The Role of Vitamin D in Plastic and Reconstructive Surgery: A Systematic Review of Human and Animal Studies. *Ann Plast Surg*. 97(5):604-618. PMID: 42611614.

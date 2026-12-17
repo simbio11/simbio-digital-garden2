@@ -1,7 +1,7 @@
 ---
 title: IL-6
 created: 2026-09-03
-updated: 2026-12-16
+updated: 2026-12-17
 tags:
   - 이론
   - 사이토카인
@@ -38,6 +38,9 @@ aliases:
 
 ## 1. 기본 생화학 정보 & 분자 구조식 (Biochemical Identity)
 
+![[IL6_단백질_3차원결정구조_PDB1ALU.jpg]]
+> [그림 1: 4-나선 다발(four-helix bundle) 구조를 이루는 인간 인터루킨-6(IL-6) 단백질의 3차원 리본 결정 구조 도해(PDB: 1ALU) — Wikimedia Commons (File:PDB 1alu EBI.jpg), Public Domain (원문: https://commons.wikimedia.org/wiki/File:PDB_1alu_EBI.jpg)]
+
 | 항목 | 상세 내용 |
 | :--- | :--- |
 | **분자 유형** | 184개 아미노산 단백질 사이토카인 — PubChem 소분자 CID 없음(기존 기재 CID 16132416은 무관한 분자로 확인돼 삭제) |
@@ -55,12 +58,18 @@ aliases:
 
 ## 3. 수용체 & 세포 내 신호전달 경로 (Receptors & Signaling Pathways)
 
+![[IL6_JAK_STAT3_신호전달경로_PIAS3조절.png]]
+> [그림 2: IL-6의 사이토카인 수용체 결합에 따른 JAK 활성화, STAT3 인산화·이량체화, 핵 내 전위 및 PIAS3에 의한 전사 억제 피드백을 나타낸 JAK-STAT3 신호전달 도해 — Wikimedia Commons (File:Jakstat pathway PIAS.svg), Public Domain (원문: https://commons.wikimedia.org/wiki/File:Jakstat_pathway_PIAS.svg)]
+
 * **수용체**: IL-6R(막결합형) + gp130 → JAK-STAT3 경로 활성화(주요 신호, PMID 25190079).
 * **트랜스시그널링(trans-signaling)**: 가용성 IL-6R(sIL-6R)을 통해 IL-6R을 발현하지 않는 세포에도 작용할 수 있다(PMID 25190079).
 
 ---
 
 ## 4. 주요 생리 활성 & 표적 장기 효능 (Physiological Actions)
+
+![[IL6_근육유래_대식세포_T세포_면역신호도해.jpg]]
+> [그림 3: 골격근에서 분비된 IL-6가 대식세포의 JAK-STAT3 경로(M1→M2 분화·IL-10 유도)와 T세포 면역 신호를 조절하는 근육-면역 상호작용 도해 — Wikimedia Commons (File:Interleukin Signaling Pathways in Macrophages and T Cells.png), CC BY 4.0 (원문: https://commons.wikimedia.org/wiki/File:Interleukin_Signaling_Pathways_in_Macrophages_and_T_Cells.png)]
 
 * **작용**: 급성기 단백질(CRP, 피브리노겐) 유도, 발열, B세포 분화·항체 생산, T세포(Th17) 분화, 조혈 촉진(PMID 25190079).
 * **근육-면역 연결**: 운동 중 근육이 분비한 IL-6는 항염성 사이토카인(IL-10 등) 유도·에너지 대사 조절(AMPK)에 기여한다 — 만성 염증에서의 과잉과 구분이 필요하다 → [[IL-10]]

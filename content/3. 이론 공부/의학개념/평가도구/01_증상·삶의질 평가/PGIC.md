@@ -66,3 +66,21 @@ category: 평가도구
 - **주의**: 후향적 총평이므로 기대 효과·치료 만족도에 영향받는다. 앞선 점수 변화와 방향이 어긋나면 이유를 문진으로 확인한다.
 - **관련 개념**: [[NDI]] · [[NPQ]] · [[EQ-5D-5L]] · [[MCID]] · [[경추 추간판 탈출증]]
 - 관련 리뷰: [[2026-11-06_신경계통증의학_심층리뷰]] 1번
+
+## 출처 및 참고문헌
+- Guy W (1976). *ECDEU Assessment Manual for Psychopharmacology* (Revised, DHEW Publication No. ADM 76-338). Rockville, MD: National Institute of Mental Health.
+  - 대응 근거: 7단계 전반적 인상 변화(CGI) 척도의 원전 매뉴얼 — PGIC 7수준 자기보고 구조의 기원.
+- Dworkin RH, Turk DC, Farrar JT, et al. (2005). Core outcome measures for chronic pain clinical trials: IMMPACT recommendations. *Pain*. 113(1-2):9-19. [PMID 15621359](https://pubmed.ncbi.nlm.nih.gov/15621359/)
+  - 대응 근거: IMMPACT 만성 통증 임상시험 핵심 결과지표 합의 — PGIC를 환자 전반적 개선 표준 7점 단일문항 도구로 권고하고 질환특이 PROM과 병행 보고 원칙 제시.
+- Dworkin RH, Turk DC, Wyrwich KW, et al. (2008). Interpreting the clinical importance of treatment outcomes in chronic pain clinical trials: IMMPACT recommendations. *J Pain*. 9(2):105-21. [PMID 18055266](https://pubmed.ncbi.nlm.nih.gov/18055266/)
+  - 대응 근거: IMMPACT 임상적 중요성 해석 지침 — '많이 좋아짐(much improved)' 이상을 임상적 중요 변화(반응자) 기준으로 정의하고 분포 기반 해석 권고.
+- Farrar JT, Young JP Jr, LaMoreaux L, et al. (2001). Clinical importance of changes in chronic pain intensity measured on an 11-point numerical pain rating scale. *Pain*. 94(2):149-158. [PMID 11690728](https://pubmed.ncbi.nlm.nih.gov/11690728/)
+  - 대응 근거: 만성 통증 11점 NRS의 최소 중요 변화량(MCID)을 산출할 때 PGIC('많이 좋아짐' 이상)를 외부 앵커(anchor) 기준으로 확립한 대표 연구.
+- Rampakakis E, Ste-Marie PA, Sampalis JS, et al. (2015). Real-life assessment of the validity of patient global impression of change in fibromyalgia. *RMD Open*. 1(1):e000146. [PMID 26535150](https://pubmed.ncbi.nlm.nih.gov/26535150/)
+  - 대응 근거: 섬유근통 실제 임상 코호트에서 PGIC의 구성·반응 타당도와 반응자 분류 근거 검증.
+- Lee J, Cho JH, Kim KW, et al. (2021). Chuna Manual Therapy vs Usual Care for Patients With Nonspecific Chronic Neck Pain: A Randomized Clinical Trial. *JAMA Netw Open*. 4(7):e2113757. [PMID 34259850](https://pubmed.ncbi.nlm.nih.gov/34259850/)
+  - 대응 근거: 만성 경부통 추나 RCT에서 1년 시점 PGIC(2.5 vs 3.4)를 2차 장기 유지 지표로 적용한 사례.
+- Chen L, Liu Q, Pei L, et al. (2026). Effect of Electroacupuncture on Postherpetic Neuralgia: A Randomized Clinical Trial. *JAMA Neurol*. 83(7):667-676. [PMID 42189557](https://pubmed.ncbi.nlm.nih.gov/42189557/)
+  - 대응 근거: 대상포진후신경통 전침 RCT에서 1차 통증 NRS와 별개로 PGIC·통증 간섭·정서 지표가 군간 차이를 보인 사례(2026-10-16 보충 연계).
+- Lee SW, Ahn YJ, Kim S, et al. (2025). Pragmatic Randomized Controlled Trial of Pharmacopuncture Therapy for Cervical Disc Herniation: A Pilot Study. *J Pain Res*. 18:3689-3707. [PMID 40726764](https://pubmed.ncbi.nlm.nih.gov/40726764/)
+  - 대응 근거: 경추 추간판 탈출증 실용적 약침 RCT에서 NRS·VAS 변화와 환자 체감 총평(PGIC)을 교차 확인한 사례(2026-11-06 보충 연계).
