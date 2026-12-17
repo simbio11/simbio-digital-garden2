@@ -61,3 +61,19 @@ category: 평가도구
 ---
 ## 📎 개념 학습 보충 (2026-12-15 논문 연계)
 - **침습적 [[레이저침]] 파일럿 RCT 반응률 해리 사례 (PLOS ONE 2026, [PMID: 42475306](https://pubmed.ncbi.nlm.nih.gov/42475306/))**: 방문 13(종료 1주) 시점 연속형 지표(안정·활동 VAS, [[WOMAC]] 총점)는 모두 유의하고 [[MCID]]를 충족했으나, 이분형 [[OMERACT-OARSI 반응률]]은 대조 26.67%(4/15) vs 650 nm 53.33%(8/15) vs 830 nm 60.00%(9/15)로 군당 15명 소표본 검정력 한계 때문에 통계적 비유의(χ² p=0.1534)였다. 소규모 파일럿 RCT에서 연속형 지표와 이분형 반응률의 검정력 차이를 보여 주는 사례다. → [[퇴행성 슬관절염]] · [[레이저침]] · [[2026-12-15_근골격계-사지말초_개념학습]]
+
+## 출처 및 참고문헌
+- Dougados M, Leclaire P, van der Heijde D, et al. (2000). Response criteria for clinical trials on osteoarthritis of the knee and hip: a report of the Osteoarthritis Research Society International Standing Committee for Clinical Trials response criteria initiative. *Osteoarthritis Cartilage*. 8(6):395-403. [PMID 11069723](https://pubmed.ncbi.nlm.nih.gov/11069723/)
+  - 대응 근거: 약물·투여경로·관절부위별로 상이한 절단값을 적용했던 최초 OARSI 골관절염 반응자 기준 원전.
+- Pham T, Van Der Heijde D, Lassere M, et al. (2003). Outcome variables for osteoarthritis clinical trials: The OMERACT-OARSI set of responder criteria. *J Rheumatol*. 30(7):1648-54. [PMID 12858473](https://pubmed.ncbi.nlm.nih.gov/12858473/)
+  - 대응 근거: OMERACT-OARSI 합동 위원회가 단순화 단일 반응자 기준(고반응·중등도 반응 2단계)을 도출·합의한 보고.
+- Pham T, van der Heijde D, Altman RD, et al. (2004). OMERACT-OARSI initiative: Osteoarthritis Research Society International set of responder criteria for osteoarthritis clinical trials revisited. *Osteoarthritis Cartilage*. 12(5):389-99. [PMID 15094138](https://pubmed.ncbi.nlm.nih.gov/15094138/)
+  - 대응 근거: 도출 14시험(1,886명)·검증 15시험(8,164명) 데이터베이스를 통해 0~100 정규화 척도 기반 단일 컷오프(고반응 ≥50%+≥20점 / 중등도 ≥20%+≥10점 2영역 이상)를 확립한 핵심 원전.
+- Tubach F, Ravaud P, Baron G, et al. (2005). Evaluation of clinically relevant changes in patient reported outcomes in knee and hip osteoarthritis: the minimal clinically important improvement. *Ann Rheum Dis*. 64(1):29-33. [PMID 15208174](https://pubmed.ncbi.nlm.nih.gov/15208174/)
+  - 대응 근거: 무릎·고관절 골관절염에서 연속형 PROM의 최소 임상 중요 개선(MCII/MCID) 개념과 이진 반응자 기준 간 구분 근거.
+- Smith TO, Hawker GA, Hunter DJ, et al. (2019). The OMERACT-OARSI Core Domain Set for Measurement in Clinical Trials of Hip and/or Knee Osteoarthritis. *J Rheumatol*. 46(8):981-989. [PMID 30647185](https://pubmed.ncbi.nlm.nih.gov/30647185/)
+  - 대응 근거: 고관절·무릎 골관절염 임상시험의 핵심 평가 영역(통증·신체기능·환자 전반 평가·삶의 질)을 최신화한 OMERACT-OARSI 합의.
+- Holden MA, Nicholls E, Abdali Z, et al. (2026). Provision of knee bracing for knee osteoarthritis (PROP OA): multicentre, parallel group, superiority, statistician blinded, randomised controlled trial. *BMJ*. 392:e086005. [PMID 41587822](https://pubmed.ncbi.nlm.nih.gov/41587822/)
+  - 대응 근거: 무릎 골관절염 466명 RCT에서 연속형 1차 지표(KOOS-5 MCID 미달)와 이분형 OMERACT-OARSI 반응률(48% vs 33%, OR 4.28)의 해석 차이를 보여준 사례.
+- Jang R, Yang C, Kim JH, et al. (2026). Efficacy and safety of invasive laser acupuncture (650 and 830 nm) on knee osteoarthritis: A pilot randomized clinical trial. *PLoS One*. 21(7):e0353654. [PMID 42475306](https://pubmed.ncbi.nlm.nih.gov/42475306/)
+  - 대응 근거: 소규모 파일럿 RCT에서 연속형 VAS·WOMAC 지표는 유의하나 이분형 OMERACT-OARSI 반응률은 검정력 한계로 비유의였던 해리 사례(2026-12-15 보충 연계).

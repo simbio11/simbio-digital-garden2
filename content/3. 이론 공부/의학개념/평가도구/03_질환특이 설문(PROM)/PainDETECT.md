@@ -78,3 +78,30 @@ category: 평가도구
 - [[프레가발린]] · [[가바펜틴]] · [[아미트립틸린]] · [[둘록세틴]]
 - [[요추 후관절 증후군]] · [[요추 추간판 탈출증]] · [[당뇨병성 말초신경병증]]
 - 관련 리뷰: [[2026-11-06_신경계통증의학_심층리뷰]] 2번
+
+---
+## 📎 개념 학습 보충 (2026-11-11 논문 연계)
+
+**논문**: Feasibility, Safety, and Effectiveness of Ultrasound-Guided Acupotomy Treatment for Degenerative Cervical Radiculopathy: A Pilot Randomized Controlled Trial. J Pain Res 2026;19:622843. [PMID 42621598](https://pubmed.ncbi.nlm.nih.gov/42621598/)
+
+- **이 논문에서의 역할**: [[painDETECT]]가 경추 신경근병증에서 **신경병성 통증 성분의 변화**를 읽는 2차 지표로 쓰였다. 도침군은 모든 시점에서 painDETECT가 유의하게 개선됐다.
+- **읽기 포인트**: 이 결과는 도침이 신경병성 통증 성분까지 줄였음을 **시사**한다. 다만 painDETECT는 선별 도구이고 신경병성 통증의 확진 도구가 아니다. 점수 하락이 신경 기능 회복을 뜻하지는 않으며, 통증 강도 하락에 따른 이차적 변화일 수 있다.
+- **진료실 활용**: 경추 방사통에서 painDETECT를 초진에 한 번 시행해 신경병성 성분이 큰 환자를 표시해 두면, 도침·약침 같은 침습 중재와 가바펜티노이드 계열 약물의 우선순위를 정하기 쉽다. 재측정은 4주 간격이 실용적이다.
+- **주의**: 4주 회상 기간 도구이므로 2주 간격 반복 측정은 해석이 흐려진다. 한국어판 절단값은 모집단에 따라 달라 [[MCID]]처럼 고정값으로 쓰지 않는다.
+- **관련 개념**: [[경추 신경근병증]] · [[신경병증성 통증]] · [[NDI]] · [[도침]]
+
+## 출처 및 참고문헌
+- Freynhagen R, Baron R, Gockel U, Tölle TR (2006). painDETECT: a new screening questionnaire to identify neuropathic components in patients with back pain. *Curr Med Res Opin*. 22(10):1911-20. [PMID 17022849](https://pubmed.ncbi.nlm.nih.gov/17022849/)
+  - 대응 근거: 9문항(감각 7·시간경과 1·방사 1) 구조와 총점 0~38점 및 절단값(≤12 침해수용성, 13~18 불확실, ≥19 신경병증성 성분 가능)을 확립한 개발·검증 원전.
+- Freynhagen R, Tölle TR, Gockel U, Baron R (2016). The painDETECT project - far more than a screening tool on neuropathic pain. *Curr Med Res Opin*. 32(6):1033-57. [PMID 26907456](https://pubmed.ncbi.nlm.nih.gov/26907456/)
+  - 대응 근거: 10년간의 임상·역학 적용을 종합해 통증 성상 프로파일링 활용과 자가보고 선별 도구의 한계를 정리한 리뷰.
+- Finnerup NB, Haroutounian S, Kamerman P, et al. (2016). Neuropathic pain: an updated grading system for research and clinical practice. *Pain*. 157(8):1599-1606. [PMID 27115670](https://pubmed.ncbi.nlm.nih.gov/27115670/)
+  - 대응 근거: NeuPSIG 신경병증성 통증 개정 진단 등급 체계 — 설문 점수는 선별 단계이며 병력·신경학적 검사·확진 검사와 결합해 판단해야 하는 원칙의 근거.
+- Sung JK, Choi JH, Jeong J, et al. (2017). Korean Version of the painDETECT Questionnaire: A Study for Cultural Adaptation and Validation. *Pain Pract*. 17(4):494-504. [PMID 27400761](https://pubmed.ncbi.nlm.nih.gov/27400761/)
+  - 대응 근거: 한국어판 painDETECT 설문의 문화적 적응과 신뢰도·타당도 검증 연구.
+- Chang X, Yao S, Yang Z, et al. (2025). Defining the Minimal Clinically Important Difference of the PainDETECT Questionnaire: Implications for Personalized Pain Management After Total Knee Arthroplasty. *J Arthroplasty*. 40(12):3169-3175. [PMID 40541850](https://pubmed.ncbi.nlm.nih.gov/40541850/)
+  - 대응 근거: 인공슬관절 치환술 환자 모집단에서 PainDETECT MCID를 산출한 연구 — 특정 모집단의 절단값·MCID를 다른 질환군에 그대로 옮기지 않는 원칙의 근거.
+- Nedelka T, Katolicky J, Nedelka J, et al. (2025). Efficacy of high-energy, focused ESWT in treatment of lumbar facet joint pain: a randomized sham-controlled trial. *Int J Surg*. 111(7):4177-4186. [PMID 40391994](https://pubmed.ncbi.nlm.nih.gov/40391994/)
+  - 대응 근거: 요추 후관절 통증 ESWT 시험에서 2차 결과지표로 PainDETECT를 적용해 18.3±2.4에서 10.2±1.9로 호전된 임상 사례.
+- Cho S, An S, Lee T, et al. (2026). Feasibility, Safety, and Effectiveness of Ultrasound-Guided Acupotomy Treatment for Degenerative Cervical Radiculopathy: A Pilot Randomized Controlled Trial. *J Pain Res*. 19:622843. [PMID 42621598](https://pubmed.ncbi.nlm.nih.gov/42621598/)
+  - 대응 근거: 경추 신경근병증 초음파 유도 도침 파일럿 RCT에서 신경병증성 통증 성상 변화를 2차 지표(painDETECT)로 평가한 사례(2026-11-11 보충 연계).
