@@ -1,7 +1,7 @@
 ---
 title: FIQR
 created: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-18
 aliases:
   - FIQR
   - Revised Fibromyalgia Impact Questionnaire
@@ -82,3 +82,12 @@ category: 평가도구
 
 - Stokes R, et al. (2026). Adjunctive D-cycloserine to intermittent theta-burst transcranial magnetic stimulation in fibromyalgia: a randomized placebo-controlled trial. *Neuropsychopharmacology*. 51(12):2740-2749. [PubMed PMID: 42162266](https://pubmed.ncbi.nlm.nih.gov/42162266/) | [DOI: 10.1038/s41386-026-02441-y](https://doi.org/10.1038/s41386-026-02441-y)
   - `[연구 요약]` 중등도 이상(FIQR >41) 섬유근육통 환자에서 FIQR을 일차 평가변수로 사용해 4주 iTBS 및 D-시클로세린 병용 효과를 검증한 무작위 대조 시험.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-18 논문 연계)
+
+- **FM-TIPS 60일차 군간 변화 (PMID 41893844)**: 기저 평균 FIQR 57.4±17.4점인 [[섬유근육통]] 384명에서 물리치료+[[TENS]]군은 60일차에 물리치료 단독군 대비 **FIQR −4.1점(95% CI −7.0 to −1.1, p=0.009)** 유의하게 개선됐다. 통계적으로 유의하나 통상 개인 수준 [[MCID]](8점)보다는 작은 평균 변화이므로, 단일 지표보다 [[움직임 유발 통증]](−1.2점)·[[PGIC]](72% vs 51%)와 함께 해석한다.
+- 관련: [[섬유근육통]] · [[TENS]] · [[움직임 유발 통증]] · [[PGIC]] · [[MCID]] · [[간이통증척도(BPI)]] · [[2026-12-18_신경계통증의학_심층리뷰]] 3번
+- 출처: Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
+  - [연구 요약] 활동 중 TENS 추가가 60일차 FIQR을 군간 −4.1점 유의하게 감소시킨 섬유근육통 군집 RCT.

@@ -1,7 +1,7 @@
 ---
 title: PGIC
 created: 2026-10-07
-updated: 2026-10-07
+updated: 2026-12-18
 tags:
   - 이론
   - 개념사전
@@ -84,3 +84,12 @@ category: 평가도구
   - 대응 근거: 대상포진후신경통 전침 RCT에서 1차 통증 NRS와 별개로 PGIC·통증 간섭·정서 지표가 군간 차이를 보인 사례(2026-10-16 보충 연계).
 - Lee SW, Ahn YJ, Kim S, et al. (2025). Pragmatic Randomized Controlled Trial of Pharmacopuncture Therapy for Cervical Disc Herniation: A Pilot Study. *J Pain Res*. 18:3689-3707. [PMID 40726764](https://pubmed.ncbi.nlm.nih.gov/40726764/)
   - 대응 근거: 경추 추간판 탈출증 실용적 약침 RCT에서 NRS·VAS 변화와 환자 체감 총평(PGIC)을 교차 확인한 사례(2026-11-06 보충 연계).
+
+---
+
+## 📎 개념 학습 보충 (2026-12-18 논문 연계)
+
+- **FM-TIPS 60일차 전반적 호전 비율 (PMID 41893844)**: [[섬유근육통]] 384명에서 60일차 PGIC 호전 보고율은 PT+[[TENS]]군 **72%(120명)** vs PT 단독군 **51%(86명)**(χ²=16.7, p=0.001)로 유의하게 높았으며, 180일 설문(n=268)에서도 **81%(217명)가 도움됨**으로 응답했다. [[움직임 유발 통증]] 및 [[FIQR]] 개선과 환자 체감 호전이 일치한 사례다.
+- 관련: [[섬유근육통]] · [[TENS]] · [[FIQR]] · [[움직임 유발 통증]] · [[MCID]] · [[2026-12-18_신경계통증의학_심층리뷰]] 3번
+- 출처: Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
+  - [연구 요약] 섬유근육통 TENS 병용군에서 60일 PGIC 호전율 72%(대조군 51%)를 보고한 실용적 군집 RCT.

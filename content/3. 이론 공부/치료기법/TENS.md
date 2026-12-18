@@ -1,7 +1,7 @@
 ---
 title: TENS
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-18
 tags:
   - 이론
   - 치료기법
@@ -78,3 +78,14 @@ tags:
 6. Ünal E, et al. (2026). Effects of Transcutaneous Electrical Nerve Stimulation on Pain and Menstrual Symptoms in Primary Dysmenorrhea: A Placebo-Controlled Study. *J Midwifery Womens Health*. 71(5):769-777. PMID: 42252834
 
 7. Emam MA, et al. (2025). Effect of gaze direction recognition task on pain, rom and functional activities in cervicogenic headache patients. *BMC Neurol*. 25(1):427. PMID: 41094397
+
+---
+
+## 📎 개념 학습 보충 (2026-12-18 논문 연계)
+
+- **FM-TIPS 섬유근육통 표준 프로토콜 및 최소 유효 용량 (PMID 41893844)**: 4×6인치 나비형 전극을 **상부 등·하부 등**에 부착하고 **비대칭 이상성 파형, 변조 주파수 2–125 Hz, 펄스폭 100–180 µs, '강하지만 편안한 강도'**로 설정한다. **활동 중 하루 총 2시간(1회 ≥30분)** 착용하며, 프로토콜상 **최소 유효 용량(MED)은 월 ≥8회 및 월 누적 ≥1,600분**(약 하루 50분 이상)이다.
+- **용량-반응 및 안전성**: 60일까지 MED를 유지한 군이 첫 30일만 유지하거나 미달한 군보다 통증 감소가 가장 컸다(F(3,328)=9.05, p=0.001). 2–125 Hz 변조파는 단일 주파수 반복에 따른 진통 내성(tolerance)을 줄인다. SAE는 0건이며 경미 이상반응은 자극 시 통증 7.5%, 피부 자극 6.7%, 가려움 6.1%, 불안 4.2%, 오심 1.1%였다.
+- **한의 연계**: 배수혈(상·하부 등 [[척추기립근]]부) 2/100~125 Hz 소밀파 [[전침]]으로 진료실에서 진통을 체감시킨 뒤, 가정용 TENS를 걷기·근력운동 중 동시 착용하도록 지도한다.
+- 관련: [[섬유근육통]] · [[움직임 유발 통증]] · [[관문조절설]] · [[하행성 통증억제계]] · [[전침]] · [[군집 무작위배정 임상시험]] · [[2026-12-18_신경계통증의학_심층리뷰]] 3번
+- 출처: Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
+  - [연구 요약] 섬유근육통 384명에서 상·하부 등 2–125 Hz 변조파 TENS의 최소 유효 용량(월 1,600분)과 용량-반응 관계를 입증한 군집 RCT.

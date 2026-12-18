@@ -1,7 +1,7 @@
 ---
 title: MCID
 created: 2026-09-07
-updated: 2026-12-17
+updated: 2026-12-18
 tags:
   - 이론
   - 개념사전
@@ -205,3 +205,18 @@ MCID를 도출하는 연구 방법론은 크게 두 가지로 나뉜다:
 - **논문에서의 역할**: [[전방십자인대 재건술]] 후 시각 피드백 [[평형훈련]] RCT(*BMC Musculoskeletal Disorders* 2026, [PMID: 41998557](https://pubmed.ncbi.nlm.nih.gov/41998557/))에서 실험군의 [[IKDC 주관적 슬관절 평가]]는 **+10.53점(p=0.009) 상승해 MCID(9점)를 충족**했으나, **[[시각아날로그척도(VAS)]] 감소(−1.18점, p=0.019)는 MCID(1.5점)에 미달**해 통계적 유의성과 임상적 체감의 차이를 명확히 보여주었다.
 - **임상 주의**: p<0.05만 보고 통증 개선을 과대해석하지 말고, 항상 MCID 임계치 충족 여부와 기능 점수([[IKDC 주관적 슬관절 평가]]·[[하지 대칭성 지수(LSI)]])를 함께 대조한다.
 - **연관 개념**: [[IKDC 주관적 슬관절 평가]] · [[시각아날로그척도(VAS)]] · [[전방십자인대 재건술]] · [[하지 대칭성 지수(LSI)]] · [[2026-12-16_재활운동의학_개념학습]]
+
+---
+
+## 📎 개념 학습 보충 (2026-12-18 논문 연계)
+
+- **2026-12-18 세 편 통합 MCID 기준 비교**:
+  - 논문 1 — [[간이통증척도(BPI)]] 간섭 (PMID 42961520): IMMPACT 기준 **≥1점 감소**를 MCID로 적용. [[항암치료 유발 말초신경병증]] 대면 [[이혈 압박]](mAPA)이 1~4주 전 시점 OR 3.29~4.28로 충족률을 높였다.
+  - 논문 2 — [[BCTQ]]·[[시각아날로그척도(VAS)]] 상대 MCID (PMID 42206562, 2026-09-15 재확인·심화): 1개월 5점 Likert 앵커 ROC 기반 상대 MCID는 **BCTQs 0.36(≥36% 감소, AUC D5W 0.91 vs CS 0.75)**, **BCTQf 0.20**, **VAS 0.57(D5W)/0.50(CS)**이었다.
+  - 논문 3 — [[움직임 유발 통증]](MEP) (PMID 41893844): 0~10점 척도 **MCID 1.1점**. FM-TIPS에서 PT+[[TENS]] 군간 차 −1.2점이 이를 충족했다(반면 [[FIQR]] 군간 차 −4.1점은 개인 수준 MCID 8점 미만).
+- 관련: [[간이통증척도(BPI)]] · [[BCTQ]] · [[시각아날로그척도(VAS)]] · [[움직임 유발 통증]] · [[FIQR]] · [[PGIC]] · [[NNT]] · [[2026-12-18_신경계통증의학_심층리뷰]]
+- 출처:
+  - Lukkahatai N, Jiang Y, Zhang J, et al. (2026). Auricular point acupressure for chemotherapy-induced peripheral neuropathy: a randomized controlled trial. *Support Care Cancer*. 34(11):1175. [PubMed PMID: 42961520](https://pubmed.ncbi.nlm.nih.gov/42961520/) | [DOI: 10.1007/s00520-026-11373-8](https://doi.org/10.1007/s00520-026-11373-8)
+  - Omejec G, Tumpaj VP, Dolinar G, et al. (2026). Efficacy of Perineural Dextrose Versus Corticosteroid Injection for Carpal Tunnel Syndrome: A Randomized, Double-Blind Clinical Trial. *Muscle Nerve*. 74(2):374-382. [PubMed PMID: 42206562](https://pubmed.ncbi.nlm.nih.gov/42206562/) | [DOI: 10.1002/mus.70292](https://doi.org/10.1002/mus.70292)
+  - Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
+  - [연구 요약] 절대 변화(BPI 간섭 ≥1점, MEP 1.1점)와 앵커 기반 상대 변화(BCTQs 0.36, BCTQf 0.20) MCID를 비교 적용한 2026년 3편의 RCT.

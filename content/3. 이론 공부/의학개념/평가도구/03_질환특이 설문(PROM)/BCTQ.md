@@ -1,7 +1,7 @@
 ---
 title: BCTQ
 created: 2026-09-08
-updated: 2026-11-15
+updated: 2026-12-18
 tags:
   - 이론
   - 개념사전
@@ -68,3 +68,12 @@ category: 평가도구
    - **핵심 요약**: 수근관 증후군 신경주위 주사 후 보스턴 손목터널 설문 개선율이 3개월 정점(약 50%) 후 12개월에 25~29%로 감쇠함을 추적 관찰한 이중맹검 무작위 대조시험이다.
 3. Arman S, et al. (2024). The effects of virtual reality-mediated tendon and nerve gliding exercises in the conservative management of carpal tunnel syndrome: a double-blind randomized placebo controlled trial. *Eur J Phys Rehabil Med*. 60(3):458-469. [PMID: 38551521](https://pubmed.ncbi.nlm.nih.gov/38551521/)
    - **핵심 요약**: 수근관 증후군 건·신경 활주운동 8주 시험에서 야간 통증 강도와 진동감각은 개선됐으나 보스턴 손목터널 설문 군간 차이는 나타나지 않아 도구 민감도 해석에 주의를 준 무작위 대조시험이다.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-18 논문 연계)
+
+- **재확인·심화 — 2026-09-15 동일 논문(PMID 42206562) 상대 MCID·시점별 충족률**: 1개월 5점 Likert('완전 무증상') 앵커 ROC 분석으로 산출한 상대 [[MCID]]는 **BCTQs 0.36(기저 대비 ≥36% 감소; AUC D5W 0.91 vs CS 0.75)**, **BCTQf 0.20(≥20% 감소)**이었다. BCTQs 충족률(1/3/6/12개월)은 D5W 50/50/41/29% vs CS 50/47/30/25%, BCTQf 충족률은 D5W 54/39/39/29% vs CS 46/50/27/27%로 전 시점 동등했다.
+- 관련: [[MCID]] · [[수근관 증후군]] · [[시각아날로그척도(VAS)]] · [[2026-12-18_신경계통증의학_심층리뷰]] 2번 · [[2026-09-15_근골격계-사지말초_개념학습]]
+- 출처: Omejec G, Tumpaj VP, Dolinar G, et al. (2026). Efficacy of Perineural Dextrose Versus Corticosteroid Injection for Carpal Tunnel Syndrome: A Randomized, Double-Blind Clinical Trial. *Muscle Nerve*. 74(2):374-382. [PubMed PMID: 42206562](https://pubmed.ncbi.nlm.nih.gov/42206562/) | [DOI: 10.1002/mus.70292](https://doi.org/10.1002/mus.70292)
+  - [연구 요약] 앵커 기반 ROC로 BCTQs 상대 MCID 0.36·BCTQf 0.20을 도출하고 1·3·6·12개월 충족률을 보고한 CTS RCT.
