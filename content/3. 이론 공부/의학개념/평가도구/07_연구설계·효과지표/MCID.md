@@ -1,7 +1,7 @@
 ---
 title: MCID
 created: 2026-09-07
-updated: 2026-12-18
+updated: 2026-12-21
 tags:
   - 이론
   - 개념사전
@@ -220,3 +220,12 @@ MCID를 도출하는 연구 방법론은 크게 두 가지로 나뉜다:
   - Omejec G, Tumpaj VP, Dolinar G, et al. (2026). Efficacy of Perineural Dextrose Versus Corticosteroid Injection for Carpal Tunnel Syndrome: A Randomized, Double-Blind Clinical Trial. *Muscle Nerve*. 74(2):374-382. [PubMed PMID: 42206562](https://pubmed.ncbi.nlm.nih.gov/42206562/) | [DOI: 10.1002/mus.70292](https://doi.org/10.1002/mus.70292)
   - Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
   - [연구 요약] 절대 변화(BPI 간섭 ≥1점, MEP 1.1점)와 앵커 기반 상대 변화(BCTQs 0.36, BCTQf 0.20) MCID를 비교 적용한 2026년 3편의 RCT.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-21 논문 연계)
+> 원문: [[2026-12-21_근골격계-척추관절_심층리뷰]] 1·3번 · [[2026-12-21_근골격계-척추관절_개념학습]] (PMID 41176728, PMID 41983638)
+
+- **통계적 유의성 vs MCID 해석 사례(논문 1, PMID 41176728)**: 퇴행성 [[척추전방전위증]] 다국적 RCT에서 모커리 통합치료군은 표준 비수술치료(active comparator) 대비 102주 요통(−10.27 mm, P=0.02)·하지통(−11.91 mm, P=0.01)이 유의하게 우월했으나, 군간 평균 차이는 프로토콜 사전 설정 MCID(25 mm) 및 만성 요통 통상 MCID(15~20 mm)에는 단독 미달해 '완전 압도'가 아닌 '안전하고 유의한 비수술 대안'으로 정직하게 해석해야 한다.
+- **MCID 반응자 비율과 NNT(논문 3, PMID 41983638)**: MOVE-OK [[퇴행성 슬관절염]] 교차 RCT에서 [[KOOS]] MCID(≥10점) 도달률은 [[메틸프레드니솔론]] 19.7% vs [[리도카인]] 15.3%([[NNT]] 23, P=0.10)에 그쳐 임상적으로 의미 있는 추가 진통이 없음을 명확히 보여주었다.
+- **연관 개념**: [[시각아날로그척도(VAS)]] · [[KOOS]] · [[NNT]] · [[ODI]] · [[척추전방전위증]]
