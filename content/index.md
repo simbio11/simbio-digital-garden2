@@ -28,9 +28,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,812</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">214,591</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+146</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,815</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">214,683</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+149</span></div>
 <div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,957</span></div>
 </div>
 <!-- SC:STATS:END -->
@@ -55,7 +55,7 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="313"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 313</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1418" data-folders="51" data-tags="729"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1418 · 📁 51 · 🏷️ 729</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2772" data-folders="168" data-tags="1636"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2772 · 📁 168 · 🏷️ 1636</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="654" data-folders="130" data-tags="172"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 654 · 📁 130 · 🏷️ 172</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="657" data-folders="131" data-tags="172"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 657 · 📁 131 · 🏷️ 172</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1183" data-folders="54" data-tags="486"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1183 · 📁 54 · 🏷️ 486</span></span></span><span class="sc-go">→</span></a>
 </div>
 <!-- SC:GRID:END -->
@@ -65,14 +65,14 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
+- [[개원 리서치-2026-12-22|개원 리서치-2026-12-22]]<span class="sc-recent-d">2026-12-22</span>
+- [[주식 브리핑-2026-12-22|주식 브리핑-2026-12-22]]<span class="sc-recent-d">2026-12-22</span>
+- [[4주차_주식·매크로_주간_요약|4주차 주식·매크로 주간 요약]]<span class="sc-recent-d">2026-12-22</span>
 - [[손실 회피|손실 회피]]<span class="sc-recent-d">2026-12-21</span>
 - [[관절위치감각(JPS)|관절위치감각(JPS)]]<span class="sc-recent-d">2026-12-21</span>
 - [[등속성 근력검사|등속성 근력검사]]<span class="sc-recent-d">2026-12-21</span>
 - [[발목-상완지수(ABI)|발목-상완지수(ABI)]]<span class="sc-recent-d">2026-12-21</span>
 - [[요인설계와 교차설계|요인설계와 교차설계]]<span class="sc-recent-d">2026-12-21</span>
-- [[2026-12-21_근골격계-척추관절_개념학습|2026-12-21_근골격계-척추관절_개념학습]]<span class="sc-recent-d">2026-12-21</span>
-- [[2026-12-21_근골격계-척추관절_심층리뷰|근골격계-척추관절 심층리뷰]]<span class="sc-recent-d">2026-12-21</span>
-- [[부동산 브리핑-2026-12-21|서울 동남권 4구 가격 지도 · 송파구 딥다이브 · 월요일 재무설계(LTV·DSR·25억 캡·상환방식 3종)]]<span class="sc-recent-d">2026-12-21</span>
 
 </div>
 <!-- SC:RECENT:END -->
