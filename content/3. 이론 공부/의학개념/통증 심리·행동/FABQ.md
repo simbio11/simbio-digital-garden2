@@ -65,3 +65,17 @@ category: 통증 심리·행동
 ---
 ## 📎 개념 학습 보충 (2026-12-09 논문 연계)
 - **[[통증신경과학 교육]] + [[저항운동]] 병행 파일럿 RCT ([PMID: 43028683](https://pubmed.ncbi.nlm.nih.gov/43028683/))**: 만성 [[근골격계 통증]] 성인(요통 66.7~81.3%)에서 8주 저항운동에 온라인 PNE 4회를 추가한 군이 운동 단독군 대비 **FABQ 총점 감소량(중앙값 2 vs −0.50, p=0.047, r=0.36)**에서 유의하게 우월했다. [[TSK-11]]과 함께 병용해 공포회피 신념의 인지·행동 양측 변화를 추적하는 데 유용하다. → [[운동공포]] · [[2026-12-09_재활운동의학_개념학습]]
+
+## 출처 및 참고문헌
+- Waddell G, Newton M, Henderson I, et al. (1993). A Fear-Avoidance Beliefs Questionnaire (FABQ) and the role of fear-avoidance beliefs in chronic low back pain and disability. *Pain*. 52(2):157-168. [PMID 8455963](https://pubmed.ncbi.nlm.nih.gov/8455963/)
+  - 대응 근거: FABQ 16문항(0~6점) 및 업무(FABQ-W, 7문항 0~42점)·신체활동(FABQ-PA, 4문항 0~24점) 두 하위척도 구조와 장애 연관성 개발 원전.
+- Vlaeyen JWS, Linton SJ (2000). Fear-avoidance and its consequences in chronic musculoskeletal pain: a state of the art. *Pain*. 85(3):317-332. [PMID 10781906](https://pubmed.ncbi.nlm.nih.gov/10781906/)
+  - 대응 근거: 만성 근골격계 통증에서 두려움-회피 모델(통증 파국화→운동공포→회피→불사용·장애)의 이론적 기전과 단계적 노출 개입 근거.
+- Wertli MM, Rasmussen-Barr E, Weiser S, et al. (2014). The role of fear avoidance beliefs as a prognostic factor for outcome in patients with nonspecific low back pain: a systematic review. *Spine J*. 14(5):816-36.e4. [PMID 24412032](https://pubmed.ncbi.nlm.nih.gov/24412032/)
+  - 대응 근거: 비특이 요통 환자에서 높은 두려움-회피 신념(특히 FABQ-W)이 업무 복귀 지연과 장기 장애를 예측하는 예후 인자임을 입증한 체계적 문헌고찰.
+- Peng MS, Wang R, Wang YZ, et al. (2022). Efficacy of Therapeutic Aquatic Exercise vs Physical Therapy Modalities for Patients With Chronic Low Back Pain: A Randomized Clinical Trial. *JAMA Netw Open*. 5(1):e2142069. [PMID 34994794](https://pubmed.ncbi.nlm.nih.gov/34994794/)
+  - 대응 근거: 만성 요통 수중운동 RCT에서 12개월 추적 시 FABQ-PA의 장기 개선을 확인한 임상 근거.
+- Shu X, Yang C, Guo S, et al. (2026). Efficacy of Combining Capacitive-Resistive Electric Transfer Therapy With Therapeutic Exercise for Chronic Nonspecific Neck Pain: A Randomized Controlled Trial. *Pain Res Manag*. 2026(1). [PMID 43114888](https://pubmed.ncbi.nlm.nih.gov/43114888/)
+  - 대응 근거: 만성 비특이 경부통에서 CRET 및 안정화 운동 6주 후 FABQ 감소를 보고한 RCT(2026-12-07 보충 연계).
+- Reguera-Arzúa R, Mollinedo-Cardalda I, Monge-Pereira E, et al. (2026). Effectiveness of Pain Neuroscience Education and Therapeutic Exercise in Adults with Musculoskeletal Pain: A Randomized Controlled Experimental Pilot Study. *Healthcare (Basel)*. 14(21). [PMID 43028683](https://pubmed.ncbi.nlm.nih.gov/43028683/)
+  - 대응 근거: 저항운동에 통증신경과학 교육(PNE)을 병행할 때 FABQ 총점이 운동 단독 대비 유의하게 더 감소한 파일럿 RCT(2026-12-09 보충 연계).

@@ -87,3 +87,17 @@ category: 평가도구
 
 - **고령 슬관절염 환자의 안전한 1RM 추정(Brzycki 공식)**: 50~75세 [[퇴행성 슬관절염]] 100명 RCT에서 직접 1RM 측정의 관절 과부하 위험을 피하기 위해 7~10 RM 검사 후 **Brzycki 공식(`추정 1RM = 중량 / [1.0278 − 0.0278 × 반복수]`)**으로 1RM을 산출하고, 4주마다 재측정해 [[혈류제한 운동]] 부하를 **추정 1RM의 30%**로 정밀 유지했다.
 - **연관 개념**: [[혈류제한 운동]] · [[저항운동]] · [[등속성 근력검사]] · [[퇴행성 슬관절염]]
+
+## 출처 및 참고문헌
+- American College of Sports Medicine (2009). American College of Sports Medicine position stand. Progression models in resistance training for healthy adults. *Med Sci Sports Exerc*. 41(3):687-708. [PMID 19204579](https://pubmed.ncbi.nlm.nih.gov/19204579/)
+  - 대응 근거: 저항운동 처방 강도(%1RM 구간: 근지구력·초보자 60~70%, 근비대 70~80%, 최대근력 ≥85%) 및 2~10% 점진적 증량 규칙의 표준 기준.
+- Grgic J, Lazinica B, Schoenfeld BJ, Pedisic Z (2020). Test-Retest Reliability of the One-Repetition Maximum (1RM) Strength Assessment: a Systematic Review. *Sports Med Open*. 6(1):31. [PMID 32681399](https://pubmed.ncbi.nlm.nih.gov/32681399/)
+  - 대응 근거: 성인·고령자 및 다양한 운동 종목에서 1RM 측정의 높은 검사-재검사 신뢰도와 친숙화(학습 효과) 고려 필요성 정리.
+- Reynolds JM, Gordon TJ, Robergs RA (2006). Prediction of one repetition maximum strength from multiple repetition maximum testing and anthropometry. *J Strength Cond Res*. 20(3):584-92. [PMID 16937972](https://pubmed.ncbi.nlm.nih.gov/16937972/)
+  - 대응 근거: 5~10RM 아최대 반복 검사를 통한 추정 1RM 산출(Brzycki 등 예측식)의 정확도와 고위험군 대체 적용 근거.
+- Benali M, Biersteker EJM, van den Helder J, et al. (2026). Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity. *J Cachexia Sarcopenia Muscle*. 17(6). [PMID 43095819](https://pubmed.ncbi.nlm.nih.gov/43095819/)
+  - 대응 근거: 노쇠 고령자 머신 기반 1RM 측정·4주/8주 재측정 및 12주 레그프레스 1RM 향상(+25 kg) 임상 실증.
+- Reguera-Arzúa R, Mollinedo-Cardalda I, Monge-Pereira E, et al. (2026). Effectiveness of Pain Neuroscience Education and Therapeutic Exercise in Adults with Musculoskeletal Pain: A Randomized Controlled Experimental Pilot Study. *Healthcare (Basel)*. 14(21). [PMID 43028683](https://pubmed.ncbi.nlm.nih.gov/43028683/)
+  - 대응 근거: 만성 근골격계 통증 성인에서 부하-속도 프로파일 기반 추정 1RM(70~80%) 처방의 안전성과 근력 개선 사례.
+- Li Y, Fu S, Zhang D, et al. (2025). Effect of low-intensity resistance training at different levels of blood flow restriction on pain, proprioception and muscle strength in patients with knee osteoarthritis: a randomized controlled trial. *BMC Musculoskelet Disord*. 26(1):769. [PMID 40781308](https://pubmed.ncbi.nlm.nih.gov/40781308/)
+  - 대응 근거: 고령 퇴행성 슬관절염 환자에서 7~10RM 및 Brzycki 공식 기반 추정 1RM(30% BFR 부하) 4주 주기 재측정 프로토콜.

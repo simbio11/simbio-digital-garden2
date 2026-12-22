@@ -84,3 +84,17 @@ graph LR
 ## 5. 함께 보기
 
 - [[산화 스트레스]] · [[ROS]] · [[지질과산화]] · [[미토파지]] · [[후근신경절]] · [[황기계지오물탕]] · [[옥살리플라틴]] · [[항암치료 유발 말초신경병증]] · [[IL-1β]] · [[MCP-1]] · [[2026-12-03_통합의학약리학_개념학습]]
+
+## 6. 출처 및 참고문헌
+- McCord JM, Fridovich I (1969). Superoxide dismutase. An enzymic function for erythrocuprein (hemocuprein). *J Biol Chem*. 244(22):6049-55. [PMID 5389100](https://pubmed.ncbi.nlm.nih.gov/5389100/)
+  - 대응 근거: 초과산화물 음이온($\text{O}_2^{\bullet-}$)의 불균등화 반응을 촉매하는 SOD 효소 기능을 최초로 규명한 원전.
+- Fukai T, Ushio-Fukai M (2011). Superoxide dismutases: role in redox signaling, vascular function, and diseases. *Antioxid Redox Signal*. 15(6):1583-606. [PMID 21473702](https://pubmed.ncbi.nlm.nih.gov/21473702/)
+  - 대응 근거: SOD1(Cu/Zn-세포질)·SOD2(Mn-미토콘드리아 기질)·SOD3(Cu/Zn-세포외액) 3종 동위효소의 구획별 분포, 산화질소(NO) 보호 및 산화환원 신호 조절 종설.
+- Wang Y, Branicky R, Noë A, Hekimi S (2018). Superoxide dismutases: Dual roles in controlling ROS damage and regulating ROS signaling. *J Cell Biol*. 217(6):1915-1928. [PMID 29669742](https://pubmed.ncbi.nlm.nih.gov/29669742/)
+  - 대응 근거: 활성산소 손상 억제(지질과산화·미토콘드리아 보호)와 생리적 ROS 신호 전달의 이중 역할을 정리한 세포생물학 종설.
+- Salama M, Barnes D, Georghiou A, et al. (2025). Anti-oxidative stress therapies prevent severe chemotherapy-induced peripheral neuropathy in colorectal cancer patients treated with oxaliplatin: a systematic review and meta-analysis. *Front Oncol*. 15:1642552. [PMID 41001014](https://pubmed.ncbi.nlm.nih.gov/41001014/)
+  - 대응 근거: 옥살리플라틴 유발 말초신경병증(OIPN) 병태생리에서 산화 스트레스 축과 항산화 중재의 예방 효과를 평가한 메타분석.
+- Sun X, Fang Y, Yang X, et al. (2026). Neuroprotection and prevention of oxaliplatin-induced neuropathy with Huangqi Guizhi Wuwu Decoction: a 12-center randomized, double-blind trial with mechanistic validation. *Phytomedicine*. 159:158539. [PMID 42435525](https://pubmed.ncbi.nlm.nih.gov/42435525/)
+  - 대응 근거: 대장암 XELOX 항암 환자 12기관 이중눈가림 RCT에서 황기계지오물탕의 혈청 MDA·염증성 사이토카인 억제 및 SOD 활성 보존 기전 검증.
+- Yamazaki K, Kato T, Yamada T, et al. (2026). PROSPER: a phase III trial of lecithinized superoxide dismutase to prevent oxaliplatin-induced peripheral neuropathy in patients with colorectal cancer. *ESMO Gastrointest Oncol*. 13(Pt B):100353. [PMID 42583153](https://pubmed.ncbi.nlm.nih.gov/42583153/)
+  - 대응 근거: 레시틴화 SOD(PC-SOD) 외인성 제제의 옥살리플라틴 말초신경병증 예방 효과를 검증한 3상 임상시험(PROSPER).

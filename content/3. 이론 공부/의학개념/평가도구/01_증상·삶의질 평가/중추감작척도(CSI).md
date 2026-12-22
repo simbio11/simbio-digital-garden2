@@ -70,3 +70,19 @@ category: 평가도구
 - **이번 논문에서의 역할**: [[섬유근육통]] 환자의 4주 [[간헐적 세타버스트 자극(iTBS)]] 치료 전후 [[중추 감작]] 부담 변화를 추적하는 핵심 이차 평가도구로 활용되어 4주 시점 큰 감소 효과($d=1.54$)를 확인했다.
 - **임상 핵심 추가**: 전신 통증·기능 지표인 [[FIQR]] 및 정량적 기계 역치인 [[압통역치(PPT)]]와 함께 추적하면 주관적 과민감과 통각 역치 변화를 입체적으로 대조할 수 있다.
 - **함께 보기**: [[FIQR]] · [[압통역치(PPT)]] · [[중추 감작]] · [[섬유근육통]] · [[2026-12-11_신경계통증의학_개념학습]]
+
+## 출처 및 참고문헌
+- Mayer TG, Neblett R, Cohen H, et al. (2012). The development and psychometric validation of the central sensitization inventory. *Pain Pract*. 12(4):276-85. [PMID 21951710](https://pubmed.ncbi.nlm.nih.gov/21951710/)
+  - 대응 근거: CSI Part A(25문항, 0~100점) 및 Part B(중추감작증후군 동반 진단 체크)의 구조 개발과 초기 심리측정 타당화 원전.
+- Neblett R, Cohen H, Choi Y, et al. (2013). The Central Sensitization Inventory (CSI): establishing clinically significant values for identifying central sensitivity syndromes in an outpatient chronic pain sample. *J Pain*. 14(5):438-45. [PMID 23490634](https://pubmed.ncbi.nlm.nih.gov/23490634/)
+  - 대응 근거: 외래 만성 통증 환자에서 중추감작증후군 선별을 위한 40점 절단값(cutoff)을 확립한 연구.
+- Neblett R, Hartzell MM, Mayer TG, et al. (2017). Establishing Clinically Relevant Severity Levels for the Central Sensitization Inventory. *Pain Pract*. 17(2):166-175. [PMID 26989894](https://pubmed.ncbi.nlm.nih.gov/26989894/)
+  - 대응 근거: 5단계 중증도 구간(0~29 무증상, 30~39 경도, 40~49 중등도, 50~59 중증, 60~100 극심)과 동반 진단·우울·장애·수면 장애 연관성 제시.
+- Scerbo T, Colasurdo J, Dunn S, et al. (2018). Measurement Properties of the Central Sensitization Inventory: A Systematic Review. *Pain Pract*. 18(4):544-554. [PMID 28851012](https://pubmed.ncbi.nlm.nih.gov/28851012/)
+  - 대응 근거: CSI의 신뢰도·타당도 및 심리·정서 지표와의 높은 상관관계(진단 도구가 아닌 선별 도구로서의 한계)를 종합한 체계적 문헌고찰.
+- Kim MS, Koh IJ, Kim CK, et al. (2020). Cross-cultural adaptation and validation of the Korean version of the Central Sensitization Inventory in patients undergoing total knee arthroplasty for knee osteoarthritis. *PLoS One*. 15(12):e0242912. [PMID 33259513](https://pubmed.ncbi.nlm.nih.gov/33259513/)
+  - 대응 근거: 한국어판 중추감작척도(CSI-K)의 교차문화 적응과 신뢰도·타당도 검증 연구.
+- Malfliet A, Kregel J, Coppieters I, et al. (2018). Effect of Pain Neuroscience Education Combined With Cognition-Targeted Motor Control Training on Chronic Spinal Pain: A Randomized Clinical Trial. *JAMA Neurol*. 75(7):808-817. [PMID 29710099](https://pubmed.ncbi.nlm.nih.gov/29710099/)
+  - 대응 근거: 만성 척추 통증 삼중 눈가림 RCT에서 통증신경과학 교육+인지표적 운동조절 훈련 후 6·12개월 CSI 감소 효과 입증.
+- DeMayo MM, Sharifi V, Chen L, et al. (2026). Adjunctive D-cycloserine to intermittent theta-burst transcranial magnetic stimulation in fibromyalgia: a randomized placebo-controlled trial. *Neuropsychopharmacology*. 51(12):2740-2749. [PMID 42162266](https://pubmed.ncbi.nlm.nih.gov/42162266/)
+  - 대응 근거: 섬유근육통 4주 iTBS 임상시험에서 중추 감작 부담 추적 이차 평가도구로 CSI를 적용한 근거(2026-12-11 보충 연계).

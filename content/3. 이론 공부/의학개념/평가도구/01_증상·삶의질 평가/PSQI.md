@@ -64,3 +64,17 @@ category: 평가도구
 ## 📎 개념 학습 보충 (2026-12-14 논문 연계)
 - **연계 논문**: 비특이 만성 [[경부 긴장성 통증]] 45명 3군 RCT (*Rev Assoc Med Bras* 2026;72(2):e20250942, [PMID: 42018838](https://pubmed.ncbi.nlm.nih.gov/42018838/)) · [[2026-12-14_근골격계-척추관절_심층리뷰]] 2번
 - **수치 및 임상 의의**: 4주 후 [[PSQI]](0~21)는 [[근에너지기법]]군 7.73→5.33(−2.40점, p<0.001), 라벤더 [[아로마테라피]]군 8.60→4.53(−4.07점, [[MCID]] 2.5~2.7점 초과 및 정상 기준 5점 미만 도달)으로 개선된 반면 대조군은 5.40→8.86으로 악화했다. 만성 경부통의 근긴장 해소와 자율신경 안정이 야간 통증 각성을 줄여 수면 질 회복으로 직결됨을 시사한다(단, 기저 불균형 p=0.025 감안).
+
+## 출처 및 참고문헌
+- Buysse DJ, Reynolds CF 3rd, Monk TH, et al. (1989). The Pittsburgh Sleep Quality Index: a new instrument for psychiatric practice and research. *Psychiatry Res*. 28(2):193-213. [PMID 2748771](https://pubmed.ncbi.nlm.nih.gov/2748771/)
+  - 대응 근거: PSQI 19문항·7개 성분(0~21점) 구조, 지난 1개월 회고 기간, 5점 초과(poor sleeper) 절단값 및 신뢰도·타당도 개발 원전.
+- Mollayeva T, Thurairajah P, Burton K, et al. (2016). The Pittsburgh sleep quality index as a screening tool for sleep dysfunction in clinical and non-clinical samples: A systematic review and meta-analysis. *Sleep Med Rev*. 25:52-73. [PMID 26163057](https://pubmed.ncbi.nlm.nih.gov/26163057/)
+  - 대응 근거: 임상·비임상 집단에서 PSQI의 심리측정 특성, 절단값 변동성 및 수면다원검사(PSG)와의 역할 차이를 종합한 체계적 문헌고찰·메타분석.
+- Sohn SI, Kim DH, Lee MY, Cho YW (2012). The reliability and validity of the Korean version of the Pittsburgh Sleep Quality Index. *Sleep Breath*. 16(3):803-12. [PMID 21901299](https://pubmed.ncbi.nlm.nih.gov/21901299/)
+  - 대응 근거: 한국어판 PSQI(PSQI-K)의 신뢰도·타당도 및 국내 임상 적용 검증 연구.
+- Peng MS, Wang R, Wang YZ, et al. (2022). Efficacy of Therapeutic Aquatic Exercise vs Physical Therapy Modalities for Patients With Chronic Low Back Pain: A Randomized Clinical Trial. *JAMA Netw Open*. 5(1):e2142069. [PMID 34994794](https://pubmed.ncbi.nlm.nih.gov/34994794/)
+  - 대응 근거: 만성 요통 수중운동 RCT에서 12개월 추적 2차 결과지표로 PSQI를 적용해 장기 수면의 질 개선을 평가한 근거.
+- Wang HX, Yu XT, Hu J, et al. (2025). Electroacupuncture for hot flashes in early menopause: A randomized sham-controlled trial. *J Integr Med*. 23(5):519-527. [PMID 40846522](https://pubmed.ncbi.nlm.nih.gov/40846522/)
+  - 대응 근거: 폐경 초기 전침 샴 대조 RCT에서 6주·12주 PSQI 개선이 확인된 한의 임상 연계 사례.
+- Aytar A, Gülşen M, Özen S, et al. (2026). The impact of muscle energy technique and aromatherapy on pain, disability, and sleep quality in office workers with nonspecific neck pain: randomized controlled study. *Rev Assoc Med Bras (1992)*. 72(2):e20250942. [PMID 42018838](https://pubmed.ncbi.nlm.nih.gov/42018838/)
+  - 대응 근거: 만성 비특이 경부통 3군 RCT에서 근에너지기법·아로마테라피 후 PSQI 변화 및 MCID 초과 개선 사례.

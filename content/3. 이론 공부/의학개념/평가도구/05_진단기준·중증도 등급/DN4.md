@@ -1,7 +1,7 @@
 ---
 title: DN4
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-22
 aliases:
   - DN4
   - Douleur Neuropathique 4
@@ -76,3 +76,10 @@ category: 평가도구
 
 1. Sloan G, Alam U, Selvarajah D, Tesfaye S, et al. Comparison of amitriptyline supplemented with pregabalin, pregabalin supplemented with amitriptyline, and duloxetine supplemented with pregabalin for the treatment of diabetic peripheral neuropathic pain (OPTION-DM): a multicentre, double-blind, randomised crossover trial. *Lancet*. 2022;400(10353):680-690. [PubMed PMID: 36007534](https://pubmed.ncbi.nlm.nih.gov/36007534/) | [DOI: 10.1016/S0140-6736(22)01472-6](https://doi.org/10.1016/S0140-6736(22)01472-6)
    * `[연구 요약]` [[당뇨병성 말초신경병증]] 통증 환자 130명을 DN4 ≥4점 기준으로 선별해 [[아미트립틸린]]·[[프레가발린]]·[[둘록세틴]] 3개 경로를 교차 비교한 랜드마크 RCT다.
+
+---
+## 📎 개념 학습 보충 (2026-12-22 논문 연계)
+
+- **원본 리뷰**: [[2026-12-22_근골격계-사지말초_심층리뷰]] · [[2026-12-22_근골격계-사지말초_개념학습]]
+- **근거 논문**: Healthcare (Basel) (2026, [PubMed PMID: 42651324](https://pubmed.ncbi.nlm.nih.gov/42651324/)) — 경증~중등도 [[수근관 증후군]] 40명 RCT.
+- **추적 활용**: 선별 도구인 [[DN4]]를 3개월 추적 지표로 함께 평가한 결과, 연속점수(US 5.25→3.70 vs SWD 5.50→3.90, η²p=0.512)와 신경병증성 통증 양성(≥4점) 분율(US p=0.011 · SWD p=0.006)이 양 군 모두 유의하게 감소해 저림·작열감 호전을 반영했다.

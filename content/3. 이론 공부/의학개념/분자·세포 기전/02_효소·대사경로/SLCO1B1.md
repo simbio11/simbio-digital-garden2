@@ -69,3 +69,17 @@ category: 분자·세포 기전
 
 ## 함께 보기
 - [[스타틴]] · [[스타틴 유발 근병증]] · [[노시보 효과]] · [[코엔자임 Q10]] · [[P-당단백(P-gp)]] · [[CYP3A4]] · [[심바스타틴]] · [[아토르바스타틴]] · [[로수바스타틴]] · [[에제티미브]] · [[PCSK9]] · [[한약-양약 상호작용]] · [[이상지질혈증]] · [[2026-11-12_통합의학약리학_심층리뷰]]
+
+## 출처 및 참고문헌
+- SEARCH Collaborative Group, Link E, Parish S, et al. (2008). SLCO1B1 variants and statin-induced myopathy--a genomewide study. *N Engl J Med*. 359(8):789-99. [PMID 18650507](https://pubmed.ncbi.nlm.nih.gov/18650507/)
+  - 대응 근거: SLCO1B1 c.521T>C(rs4149056, p.Val174Ala) 변이와 고용량 심바스타틴 유발 근병증 위험 증가의 전장유전체 연관성 원전.
+- Cooper-DeHoff RM, Niemi M, Ramsey LB, et al. (2022). The Clinical Pharmacogenetics Implementation Consortium Guideline for SLCO1B1, ABCG2, and CYP2C9 genotypes and Statin-Associated Musculoskeletal Symptoms. *Clin Pharmacol Ther*. 111(5):1007-1021. [PMID 35152405](https://pubmed.ncbi.nlm.nih.gov/35152405/)
+  - 대응 근거: SLCO1B1 유전형에 따른 스타틴별(심바스타틴·아토르바스타틴·로수바스타틴·프라바스타틴·피타바스타틴) 의존도와 감량·대체 처방 CPIC 국제 임상지침.
+- Turongkaravee S, Jittikoon J, Lukkunaprasit T, et al. (2021). A systematic review and meta-analysis of genotype-based and individualized data analysis of SLCO1B1 gene and statin-induced myopathy. *Pharmacogenomics J*. 21(3):296-307. [PMID 33608664](https://pubmed.ncbi.nlm.nih.gov/33608664/)
+  - 대응 근거: SLCO1B1 유전형 기반·개별화 분석에서 스타틴 종류별 근병증 위험 차이를 재평가한 체계적 문헌고찰·메타분석.
+- Xiang Q, Chen SQ, Ma LY, et al. (2018). Association between SLCO1B1 T521C polymorphism and risk of statin-induced myopathy: a meta-analysis. *Pharmacogenomics J*. 18(6):721-729. [PMID 30250148](https://pubmed.ncbi.nlm.nih.gov/30250148/)
+  - 대응 근거: T521C(rs4149056) 다형성과 스타틴 유발 근병증 위험(심바스타틴 중심) 메타분석.
+- Aebi PS, Villoz F, Bührer J, et al. (2025). Safety outcomes of statin vs non-statin lipid-lowering interventions in patients with prior statin-associated muscle symptoms: A systematic review and meta-analysis. *PLoS One*. 20(12):e0338575. [PMID 41379822](https://pubmed.ncbi.nlm.nih.gov/41379822/)
+  - 대응 근거: SAMS 병력자 재투여 시 위약 대비 근육 증상 발생률(OR 1.19) 평가 — 유전형 단독 예측의 한계와 재투여 안전성 근거.
+- Oni-Orisan A, Yee SW, Haldar T, et al. (2026). An Update to the Clinical Pharmacogenetics Implementation Consortium (CPIC) SLCO1B1 Allele Functionality Table Leveraging Evidence from Participants of Predominantly Sub-Saharan African Ancestry. *Clin Pharmacol Ther*. 119(5):1133-1135. [PMID 41321195](https://pubmed.ncbi.nlm.nih.gov/41321195/)
+  - 대응 근거: 아프리카계 인구 실사용 근거를 반영한 CPIC SLCO1B1 대립유전자 기능표 개정(동료심사 학술지 정식 등재판).

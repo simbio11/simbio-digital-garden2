@@ -1,7 +1,7 @@
 ---
 title: BCTQ
 created: 2026-09-08
-updated: 2026-12-18
+updated: 2026-12-22
 tags:
   - 이론
   - 개념사전
@@ -77,3 +77,10 @@ category: 평가도구
 - 관련: [[MCID]] · [[수근관 증후군]] · [[시각아날로그척도(VAS)]] · [[2026-12-18_신경계통증의학_심층리뷰]] 2번 · [[2026-09-15_근골격계-사지말초_개념학습]]
 - 출처: Omejec G, Tumpaj VP, Dolinar G, et al. (2026). Efficacy of Perineural Dextrose Versus Corticosteroid Injection for Carpal Tunnel Syndrome: A Randomized, Double-Blind Clinical Trial. *Muscle Nerve*. 74(2):374-382. [PubMed PMID: 42206562](https://pubmed.ncbi.nlm.nih.gov/42206562/) | [DOI: 10.1002/mus.70292](https://doi.org/10.1002/mus.70292)
   - [연구 요약] 앵커 기반 ROC로 BCTQs 상대 MCID 0.36·BCTQf 0.20을 도출하고 1·3·6·12개월 충족률을 보고한 CTS RCT.
+
+---
+## 📎 개념 학습 보충 (2026-12-22 논문 연계)
+
+- **원본 리뷰**: [[2026-12-22_근골격계-사지말초_심층리뷰]] · [[2026-12-22_근골격계-사지말초_개념학습]]
+- **근거 논문**: Healthcare (Basel) (2026, [PubMed PMID: 42651324](https://pubmed.ncbi.nlm.nih.gov/42651324/)) — 경증~중등도 [[수근관 증후군]] 40명 RCT.
+- **추적 수치 및 보정 해석**: 3개월 시점 증상 심각도(US 30.40→20.25 vs SWD 34.80→23.95, η²p=0.745)·기능(18.95→13.90 vs 23.20→18.10, η²p=0.605)·총점(49.35→34.15 vs 58.00→42.05, η²p=0.729) 모두 유의 호전(p<0.001). 미보정 비교에서는 기능 점수가 US군에 유리해 보였으나 기저 중증도 불균형(p=0.024)을 보정한 ANCOVA에서 군간 차이가 완전 소실(p=0.463~0.956)되어 기저 보정의 중요성을 보여주었다.

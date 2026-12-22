@@ -1,7 +1,7 @@
 ---
 title: PGIC
 created: 2026-10-07
-updated: 2026-12-18
+updated: 2026-12-22
 tags:
   - 이론
   - 개념사전
@@ -93,3 +93,10 @@ category: 평가도구
 - 관련: [[섬유근육통]] · [[TENS]] · [[FIQR]] · [[움직임 유발 통증]] · [[MCID]] · [[2026-12-18_신경계통증의학_심층리뷰]] 3번
 - 출처: Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
   - [연구 요약] 섬유근육통 TENS 병용군에서 60일 PGIC 호전율 72%(대조군 51%)를 보고한 실용적 군집 RCT.
+
+---
+## 📎 개념 학습 보충 (2026-12-22 논문 연계)
+
+- **원본 리뷰**: [[2026-12-22_근골격계-사지말초_심층리뷰]] · [[2026-12-22_근골격계-사지말초_개념학습]]
+- **근거 논문**: Journal of Pain Research (2026, [PubMed PMID: 43146320](https://pubmed.ncbi.nlm.nih.gov/43146320/)) — [[외측상과염]] 초음파 유도 [[도침]] vs [[치료적 초음파]] 파일럿 RCT(n=40).
+- **추적 수치**: PGIC '약간 호전 이상' 비율이 4주 시점 도침군 **100%(19/19)** vs 초음파군 **75.0%(15/20)**(p=0.0004), 11주 시점 **94.7%(18/19)** vs **80.0%(16/20)**(p=0.0001)로 주관적 전반 개선에서 뚜렷한 우위를 보였다.
