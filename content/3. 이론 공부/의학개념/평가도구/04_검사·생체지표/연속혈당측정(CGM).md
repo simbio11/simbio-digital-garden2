@@ -74,3 +74,17 @@ category: 평가도구
 - 진료실 운용 — 2주 단기 착용 → 패턴 확인(식후 1~2시간 스파이크 폭, 야간 저혈당, 새벽 상승이 새벽현상인지 소모기 현상인지) → 처방 조정 → 3개월 후 재착용. 한약(탕약·환제의 전분 부형제·감미 성분) 복용 전후 구간을 표시해 비교하면 처방 조정 근거가 된다.
 - 주의 — "CGM을 쓰면 약을 줄인다"는 이 시험의 일차 결과가 아니다. 감량은 저혈당 위험과 노쇠 정도를 함께 보며 별도로 판단한다. 센서 비용·급여 여부는 환자별로 확인한다.
 - 관련 — [[시간범위(TIR)]] · [[HbA1c]] · [[저혈당]] · [[제2형 당뇨병]] · [[글리클라지드]]
+
+## 출처 및 참고문헌
+- Danne T, Nimri R, Battelino T, et al. (2017). International Consensus on Use of Continuous Glucose Monitoring. *Diabetes Care*. 40(12):1631-1640. [PMID 29162583](https://pubmed.ncbi.nlm.nih.gov/29162583/)
+  - 대응 근거: rtCGM·isCGM 기기 구분, 표준 외래혈당프로필(AGP) 보고서 구성 및 임상 적용 원칙을 정립한 국제 합의문.
+- Battelino T, Danne T, Bergenstal RM, et al. (2019). Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range. *Diabetes Care*. 42(8):1593-1603. [PMID 31177185](https://pubmed.ncbi.nlm.nih.gov/31177185/)
+  - 대응 근거: CGM 판독의 핵심 목표 지표(TIR·TBR·TAR·CV), 14일·70% 이상 데이터 조건 및 고령·고위험군 완화 목표 기준.
+- Riddlesworth TD, Beck RW, Gal RL, et al. (2018). Optimal Sampling Duration for Continuous Glucose Monitoring to Determine Long-Term Glycemic Control. *Diabetes Technol Ther*. 20(4):314-316. [PMID 29565197](https://pubmed.ncbi.nlm.nih.gov/29565197/)
+  - 대응 근거: 장기 혈당 조절 양상을 대표하기 위해 최소 14일간의 CGM 측정 기간이 필요함을 입증한 분석 연구.
+- Heinemann L, Schoemaker M, Schmelzeisen-Redecker G, et al. (2020). Benefits and Limitations of MARD as a Performance Parameter for Continuous Glucose Monitoring in the Interstitial Space. *J Diabetes Sci Technol*. 14(1):135-150. [PMID 31216870](https://pubmed.ncbi.nlm.nih.gov/31216870/)
+  - 대응 근거: 간질액 포도당 측정 정확도 지표(MARD)의 해석 기준, 혈액-간질액 생리적 지연(lag) 및 임상 판독 한계 정리.
+- Martens T, Beck RW, Bailey R, et al. (2021). Effect of Continuous Glucose Monitoring on Glycemic Control in Patients With Type 2 Diabetes Treated With Basal Insulin: A Randomized Clinical Trial. *JAMA*. 325(22):2262-2272. [PMID 34077499](https://pubmed.ncbi.nlm.nih.gov/34077499/)
+  - 대응 근거: 기저 인슐린 치료 제2형 당뇨병 환자에서 실시간 CGM이 자가혈당측정 대비 HbA1c·TIR을 유의하게 개선함을 보인 MOBILE RCT.
+- Oser TK, Martens T, Ruedy KJ, et al. (2026). Continuous Glucose Monitoring in Non-Insulin-Treated Type 2 Diabetes. *N Engl J Med*. 395(17):1717-1727. [PMID 42878622](https://pubmed.ncbi.nlm.nih.gov/42878622/)
+  - 대응 근거: 인슐린 비사용 제2형 당뇨병 283명 다기관 RCT에서 26주 실시간 CGM의 HbA1c −0.9%p·TIR +21%p 개선 및 저혈당 안전성 입증.

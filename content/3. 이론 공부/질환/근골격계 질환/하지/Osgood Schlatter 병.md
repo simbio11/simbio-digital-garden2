@@ -1,7 +1,7 @@
 ---
 title: Osgood Schlatter 병
 created: 2026-09-15
-updated: 2026-10-24
+updated: 2026-12-24
 tags:
   - 이론
   - 질환
@@ -71,6 +71,9 @@ aliases:
 - **타 부위 견열 골단염과의 비교**:
   - 발뒤꿈치 종골 결절에 아킬레스건의 견인력으로 발생하는 세버병([[종골 골단염]], Sever's disease), 제5중족골 기저부에 단비골근건 견인력으로 발생하는 이셀린병(Iselin's disease), 슬개골 하극에 발생하는 [[신딩-라센-요한슨 병]](SLJ)과 병태생리적으로 동일한 범주의 '소아청소년 과사용 견열 골단염'입니다.
 
+![[오스굿슐라터병_01_경골조면_골단분절화_모식도_측면X선.png|450]]
+> [그림 1: 오스굿-슐라터병의 경골 조면 부착부 염증·분리 골편 병태 모식도(좌) 및 경골 조면 분절화·전방 연부조직 종창을 보이는 슬관절 측면 단순 방사선 영상(우) — 출처: Osgood-Schlatter Disease: Appearance, Diagnosis and Treatment: A Narrative Review. Healthcare (Basel) 2022;10(6):1011, Fig. 1. PMC9222654 / PMID 35742062 (CC BY 4.0)]
+
 ### 1.2 골 성장 속도와 근건 연부조직 신장 속도의 불일치
 청소년 급성장기(Adolescent growth spurt)에는 신체 분절 간 성장 속도의 심각한 시간차(Mismatch)가 발생합니다:
 
@@ -81,6 +84,9 @@ aliases:
    - 이로 인해 관절이 정지해 있는 안정 상태에서도 경골 조면에는 정상치의 2~3배에 달하는 정적 견인 장력이 지속적으로 가해집니다.
 
 ### 1.3 신전 기전(Extensor Mechanism)의 해부학과 지레 작용
+
+![[오스굿슐라터병_02_슬관절_신전기전_대퇴사두근_슬개건_해부도판.png|360]]
+> [그림 2: 대퇴사두근(Quadriceps femoris)–슬개골(Patella)–슬개건(Ligamentum patellae)–경골(Tibia)로 이어지는 슬관절 신전기전 외측 해부 도판 — 출처: Wikimedia Commons — File:Gray351.png (Gray's Anatomy, Public domain)]
 - **대퇴사두근 복합체**: [[대퇴직근]](Rectus femoris), 외측광근(Vastus lateralis), [[내측광근]](Vastus medialis), 중간광근(Vastus intermedius)의 4개 근육이 슬개골 상극에 모여 대퇴사두건을 형성합니다.
 - **슬개골과 슬개건**: 슬개골은 대퇴 활차구를 활주하는 종자골(Sesamoid bone)로 작용하여 신전 지레의 모멘트 암을 확장하며, 슬개골 하극에서 시작된 슬개건(Patellar tendon)은 약 5~6cm 주행하여 경골 조면에 견고히 부착됩니다.
 - **힘의 집중(Stress Concentration)**:
@@ -141,6 +147,9 @@ aliases:
 - 환자의 약 **5~10%**에서 성인이 된 이후에도 0.5~1.5cm 크기의 **분리된 소골편(Unfused ossicle / Free ossicle)**이 잔존합니다.
 - 이 소골편은 슬개건 심층 및 경골 전방 피질골 사이에서 지속적으로 마찰을 일으키며 만성 슬개하 점액낭염, 슬개건 후면 건병증, 그리고 바닥에 무릎을 꿇을 때 찌릿한 불응성 접촉통을 유발합니다.
 
+![[오스굿슐라터병_03_성인기_잔존_경골조면_유리소골편_측면X선.jpg|450]]
+> [그림 3: 성인기 불응성 오스굿-슐라터병 3증례(A~C)의 슬관절 측면 X선 영상에서 경골 조면 전방에 분리 잔존한 유리 소골편 소견 — 출처: Arthroscopic management of refractory Osgood-Schlatter disease — a case series and surgical technique. J Surg Case Rep 2025, Fig. 1. PMC12708057 / PMID 41415482 (CC BY 4.0)]
+
 ### 2.4 생체역학적 악순환 네트워크 다이어그램
 오스굿-슐라터병의 진행 및 만성화 메커니즘을 나타낸 정밀 다이어그램입니다:
 
@@ -164,6 +173,9 @@ flowchart TD
     I --> L["골편 미유합 잔존<br>성인기 유리 소골편(Ossicle) 형성"]
 ```
 
+![[오스굿슐라터병_04_소아슬관절_시상면MRI_슬개건_지레계측.jpg|360]]
+> [그림 4: 소아 오스굿-슐라터병 환아의 슬관절 시상면 MRI 상 슬개건 길이(a)·슬개골 길이(b) 계측(Insall-Salvati 지수) 및 미성숙 경골 조면 부착부 영상 — 출처: The association between patellar malalignment and Osgood-Schlatter disease in children. Front Pediatr 2026;14:1753322, Fig. 4. PMC13021672 / PMID 41908536 (CC BY 4.0)]
+
 ---
 
 ## 3. 🔍 임상 증상 & 이학적 검사 알고리즘
@@ -176,6 +188,9 @@ flowchart TD
    - 달리기, 전력 질주 후 급정지, 점프 후 착지, 계단 오르내리기, 쪼그려 앉기 등 대퇴사두근이 수축할 때 무릎 아래가 쪼개지는 듯한 통증이 발생합니다.
 3. **직접적인 바닥 접촉통 (Kneeling Pain)**:
    - 방바닥에 무릎을 꿇거나 무릎을 꿇고 엎드리는 자세를 취할 때 돌출된 경골 결절이 바닥에 직접 닿으며 찌릿한 격통을 호소합니다.
+
+![[오스굿슐라터병_05_청소년_경골조면_국소골융기_임상사진.jpg|420]]
+> [그림 5: 청소년 오스굿-슐라터병 환아의 슬개골 하방 경골 조면 부위 국소 골융기 및 전방 돌출 소견을 보여주는 측면 임상 사진 — 출처: Wikimedia Commons — File:Osgood-Schlatter disease 1.jpg (CC BY-SA 4.0)]
 
 ### 3.2 단계별 임상 병기 분류
 
@@ -411,6 +426,9 @@ flowchart TD
    - 주의: 통증이 유발되는 과도한 반동 스트레칭은 금물.
 3. **3단계: 점진적 편심성 스쿼트 (Eccentric Squats)**:
    - 슬개건과 경골 조면의 인장 내구력을 복원하기 위해 벽에 등을 대고 천천히 3~5초에 걸쳐 내려가는 슬로우 하프 스쿼트 적용.
+
+![[오스굿슐라터병_06_고관절슬관절_수동가동_대퇴직근이완_재활실사.jpg|450]]
+> [그림 6: 오스굿-슐라터병 환아의 대퇴직근 경직 완화를 위한 4단계(각 2.5분) 고관절·슬관절 수동 가동 재활 운동 프로토콜 실사 — 출처: Ten Minutes of Passive Hip and Knee Joint Movement Reduces Stiffness Due to Osgood-Schlatter Disease in the Rectus Femoris. Arthrosc Sports Med Rehabil 2026;8:e70041, Fig. 4. PMC13399633 / PMID 42500153 (CC BY 4.0)]
 
 ### 7.2 슬개건 스트랩 (Cho-pat Strap) 및 키네시오 테이핑 가이드
 - **슬개건 스트랩 (Cho-pat Strap) 착용 원리**:

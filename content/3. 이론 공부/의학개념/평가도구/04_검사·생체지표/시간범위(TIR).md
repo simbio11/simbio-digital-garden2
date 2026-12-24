@@ -74,3 +74,17 @@ category: 평가도구
 - 저혈당 지표 — 54 mg/dL 미만 시간 −0.17%p(95% CI −0.27~−0.11, 비열등 p<0.001), 70 mg/dL 미만 −0.20%p(비열등 p<0.001, 우월 p=0.004). TIR을 올리면서 저혈당 시간을 늘리지 않은 것이 이 시험의 안전성 논지다.
 - 해석 — TIR은 평균이 같은 두 환자를 구분한다. HbA1c 7.2%라도 변동폭이 큰 환자와 안정된 환자는 합병증·저혈당 위험이 다르다. 고령·[[허약]] 환자에서는 목표를 완화해 70~180 구간 비율보다 54 mg/dL 미만 0%를 우선한다.
 - 관련 — [[연속혈당측정(CGM)]] · [[HbA1c]] · [[저혈당]] · [[제2형 당뇨병]]
+
+## 출처 및 참고문헌
+- Battelino T, Danne T, Bergenstal RM, et al. (2019). Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range. *Diabetes Care*. 42(8):1593-1603. [PMID 31177185](https://pubmed.ncbi.nlm.nih.gov/31177185/)
+  - 대응 근거: TIR(70~180 mg/dL >70%)·TBR(<70 <4%, <54 <1%)·TAR(>180 <25%, >250 <5%)·CV(<36%), 14일·70% 데이터 조건, 고위험·고령 및 임신 목표치 국제 합의 기준.
+- Bergenstal RM, Beck RW, Close KL, et al. (2018). Glucose Management Indicator (GMI): A New Term for Estimating A1C From Continuous Glucose Monitoring. *Diabetes Care*. 41(11):2275-2280. [PMID 30224348](https://pubmed.ncbi.nlm.nih.gov/30224348/)
+  - 대응 근거: CGM 평균 혈당에서 산출하는 혈당관리지표(GMI) 정의 및 검사실 HbA1c와의 괴리 해석 기준.
+- Beck RW, Bergenstal RM, Riddlesworth TD, et al. (2019). Validation of Time in Range as an Outcome Measure for Diabetes Clinical Trials. *Diabetes Care*. 42(3):400-405. [PMID 30352896](https://pubmed.ncbi.nlm.nih.gov/30352896/)
+  - 대응 근거: TIR이 당뇨병성 미세혈관 합병증(망막병증·미세알부민뇨) 위험과 강력히 연관된 임상 결과 지표임을 검증.
+- Klonoff DC, Wang J, Rodbard D, et al. (2023). A Glycemia Risk Index (GRI) of Hypoglycemia and Hyperglycemia for Continuous Glucose Monitoring Validated by Clinician Ratings. *J Diabetes Sci Technol*. 17(5):1226-1242. [PMID 35348391](https://pubmed.ncbi.nlm.nih.gov/35348391/)
+  - 대응 근거: 저혈당과 고혈당 위험을 단일 복합 점수로 통합하는 혈당위험지수(GRI) 개발 및 임상의 타당도 검증.
+- Sugimoto T, Omura T, Araki A, et al. (2026). Long-term effects of a multidomain intervention on cognitive function and metabolic control in older adults with type 2 diabetes and mild cognitive impairment: A 42-month follow-up of the J-MIND-Diabetes study. *Diabetes Obes Metab*. 28(3):2350-2361. [PMID 41508766](https://pubmed.ncbi.nlm.nih.gov/41508766/)
+  - 대응 근거: 42개월 추적에서 HbA1c 군간차 없이 %TIR이 +16.23%p 개선되어 HbA1c 단독 평가의 한계를 보완한 사례.
+- Oser TK, Martens T, Ruedy KJ, et al. (2026). Continuous Glucose Monitoring in Non-Insulin-Treated Type 2 Diabetes. *N Engl J Med*. 395(17):1717-1727. [PMID 42878622](https://pubmed.ncbi.nlm.nih.gov/42878622/)
+  - 대응 근거: 인슐린 비사용 제2형 당뇨병 26주 실시간 CGM RCT에서 저혈당 증가 없이 TIR +21%p·HbA1c −0.9%p 동시 개선 입증.
