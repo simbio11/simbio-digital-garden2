@@ -71,3 +71,15 @@ category: 평가도구
 
 - [[우울장애]] · [[GAD-7]] · [[불면지수]] · [[불면증]] · [[범불안장애]] · [[가미소요산]] · [[귀비탕]] · [[황련아교탕]] · [[인지행동치료]] · [[바이오피드백]] · [[세로토닌]] · [[BDNF]] · [[시상하부-뇌하수체-부신축]] · [[MCID]] · [[대기자 대조군]] · [[군집 무작위배정 임상시험]]
 - [[2026-12-24_통합의학약리학_심층리뷰]] · [[2026-12-24_통합의학약리학_개념학습]]
+
+## 6. 출처 및 참고문헌
+- Kroenke K, Spitzer RL, Williams JB (2001). The PHQ-9: validity of a brief depression severity measure. *J Gen Intern Med*. 16(9):606-13. [PMID 11556941](https://pubmed.ncbi.nlm.nih.gov/11556941/)
+  - 대응 근거: 9문항·0~3점 채점, 0~27점 중증도 구분과 절단점 10점(민감도 88%·특이도 88%)을 제시한 원 개발·검증 연구.
+- Levis B, Benedetti A, Thombs BD (2019). Accuracy of Patient Health Questionnaire-9 (PHQ-9) for screening to detect major depression: individual participant data meta-analysis. *BMJ*. 365:l1476. [PMID 30967483](https://pubmed.ncbi.nlm.nih.gov/30967483/)
+  - 대응 근거: 58편·17,357명 개인참여자데이터 메타분석에서 절단점 10 이상이 반구조화 면담 기준 민감도 0.88·특이도 0.85로 결합 정확도 최대.
+- Manea L, Gilbody S, McMillan D (2012). Optimal cut-off score for diagnosing depression with the Patient Health Questionnaire (PHQ-9): a meta-analysis. *CMAJ*. 184(3):E191-6. [PMID 22184363](https://pubmed.ncbi.nlm.nih.gov/22184363/)
+  - 대응 근거: 18편 검증연구(n=7,180)에서 절단점 8~11 구간의 진단 성능 차이가 크지 않음을 보고.
+- Löwe B, Kroenke K, Herzog W, Gräfe K (2004). Measuring depression outcome with a brief self-report instrument: sensitivity to change of the Patient Health Questionnaire (PHQ-9). *J Affect Disord*. 81(1):61-6. [PMID 15183601](https://pubmed.ncbi.nlm.nih.gov/15183601/)
+  - 대응 근거: 변화 점수가 호전·불변·악화 군을 유의하게 구분(ES −1.33 / −0.21 / +0.47)해 반응·관해 추적의 민감도를 입증.
+- Yu DJ, Tang HT, Fang H, et al. (2026). Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial. *JAMA Netw Open*. 9(12):e2649482. [PMID 43203478](https://pubmed.ncbi.nlm.nih.gov/43203478/) | [DOI: 10.1001/jamanetworkopen.2026.49482](https://doi.org/10.1001/jamanetworkopen.2026.49482)
+  - 대응 근거: 일차의료 3단계 한약 군집 RCT에서 PHQ-9 구간(5~9점→10~19점→미반응)을 단계 배정 기준으로 사용하고 9번 ≥1점·≥20점은 제외.

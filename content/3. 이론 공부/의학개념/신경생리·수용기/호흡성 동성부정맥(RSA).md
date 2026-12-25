@@ -67,3 +67,15 @@ graph LR
 
 - [[바이오피드백]] · [[심박변이도]] · [[압반사]] · [[자율신경계]] · [[부교감신경]] · [[교감신경]] · [[10. 미주신경]] · [[고립로핵]] · [[횡격막]] · [[코르티솔]] · [[시상하부-뇌하수체-부신축]] · [[불면증]] · [[범불안장애]] · [[가미소요산]] · [[귀비탕]]
 - [[2026-12-24_통합의학약리학_심층리뷰]] · [[2026-12-24_통합의학약리학_개념학습]]
+
+## 6. 출처 및 참고문헌
+- Lehrer PM, Gevirtz R (2014). Heart rate variability biofeedback: how and why does it work? *Front Psychol*. 5:756. [PMID 25101026](https://pubmed.ncbi.nlm.nih.gov/25101026/)
+  - 대응 근거: HRV 바이오피드백의 작동 기전을 압반사 민감도 강화와 미주신경 구심성-전전두피질 경로로 정리.
+- Fisher LR, Lehrer PM (2022). A Method for More Accurate Determination of Resonance Frequency of the Cardiovascular System, and Evaluation of a Program to Perform It. *Appl Psychophysiol Biofeedback*. 47(1):17-26. [PMID 34655366](https://pubmed.ncbi.nlm.nih.gov/34655366/)
+  - 대응 근거: 개인별 심혈관 공명 주파수(분당 약 4.5~7회)를 측정하는 방법과 수행 프로그램 검증.
+- Shaffer F, Meehan ZM (2020). A Practical Guide to Resonance Frequency Assessment for Heart Rate Variability Biofeedback. *Front Neurosci*. 14:570400. [PMID 33117119](https://pubmed.ncbi.nlm.nih.gov/33117119/)
+  - 대응 근거: 공명 주파수 모델의 근거, 여러 호흡수 비교 평가법, 재검사 신뢰도와 최소 측정 구간.
+- Grossman P, Taylor EW (2007). Toward understanding respiratory sinus arrhythmia: relations to cardiac vagal tone, evolution and biobehavioral functions. *Biol Psychol*. 74(2):263-85. [PMID 17081672](https://pubmed.ncbi.nlm.nih.gov/17081672/)
+  - 대응 근거: RSA를 미주신경 긴장도의 직접 지표로 해석할 때의 한계(호흡 파라미터 교란, 개인 간 연관성 약함, 활동·β-아드레날린 영향).
+- Ye X, Liang R, Liu R (2026). Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials. *J Med Internet Res*. 28:e92098. [PMID 43159712](https://pubmed.ncbi.nlm.nih.gov/43159712/) | [DOI: 10.2196/92098](https://doi.org/10.2196/92098)
+  - 대응 근거: 근로자 21편 RCT(n=1,212) 메타분석에서 스트레스·우울·불안·호흡수 감소와 HRV·코르티솔의 불확정성을 보고.

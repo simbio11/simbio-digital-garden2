@@ -60,3 +60,15 @@ category: 평가도구
 - **해석 규칙**: 서로 다른 도구의 점수를 직접 비교하지 않는다. 같은 도구의 시점 간 변화와, 도구 간 방향 일치(교차 확인)만 본다.
 - **관련 개념**: [[NDI]] · [[PGIC]] · [[EQ-5D-5L]] · [[경추 추간판 탈출증]] · [[MCID]]
 - 관련 리뷰: [[2026-11-06_신경계통증의학_심층리뷰]] 1번
+
+## 출처 및 참고문헌
+- Leak AM, Cooper J, Dyer S, Williams KA, Turner-Stokes L, Frank AO (1994). The Northwick Park Neck Pain Questionnaire, devised to measure neck pain and disability. *Br J Rheumatol*. 33(5):469-74. [PMID 8173853](https://pubmed.ncbi.nlm.nih.gov/8173853/) | [DOI: 10.1093/rheumatology/33.5.469](https://doi.org/10.1093/rheumatology/33.5.469)
+  - 대응 근거: 9문항·5수준·백분율 환산 구조와 신뢰도·반응성을 보고한 원 논문.
+- Sim J, Jordan K, Lewis M, et al. (2006). Sensitivity to change and internal consistency of the Northwick Park Neck Pain Questionnaire and derivation of a minimal clinically important difference. *Clin J Pain*. 22(9):820-6. [PMID 17057565](https://pubmed.ncbi.nlm.nih.gov/17057565/)
+  - 대응 근거: 내적일관성(α=0.79)·반응성과 MCID(기저 대비 25% 감소 + 환자 총평 'better' 이상)를 도출.
+- Lee J, Cho JH, Kim KW, et al. (2021). Chuna Manual Therapy vs Usual Care for Patients With Nonspecific Chronic Neck Pain: A Randomized Clinical Trial. *JAMA Netw Open*. 4(7):e2113757. [PMID 34259850](https://pubmed.ncbi.nlm.nih.gov/34259850/)
+  - 대응 근거: 만성 경부통 추나 RCT에서 5주·1년 시점 NPQ가 통상진료보다 우위.
+- Lee SW, Ahn YJ, Kim S, et al. (2025). Pragmatic Randomized Controlled Trial of Pharmacopuncture Therapy for Cervical Disc Herniation: A Pilot Study. *J Pain Res*. 18:3689-3707. [PMID 40726764](https://pubmed.ncbi.nlm.nih.gov/40726764/)
+  - 대응 근거: 약침 시험에서 NPQ가 NDI·EQ-5D-5L·SF-12와 함께 2차 결과로 사용.
+- Vernon H, Mior S (1991). The Neck Disability Index: a study of reliability and validity. *J Manipulative Physiol Ther*. 14(7):409-15. [PMID 1834753](https://pubmed.ncbi.nlm.nih.gov/1834753/)
+  - 대응 근거: 10문항 경부특이 PROM인 NDI의 신뢰도·타당도 원 논문.

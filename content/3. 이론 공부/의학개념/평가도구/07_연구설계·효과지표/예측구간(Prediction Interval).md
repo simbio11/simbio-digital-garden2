@@ -64,3 +64,13 @@ category: 평가도구
 
 - [[이질성(I²)]] · [[SMD(표준화 평균차)]] · [[GRADE 근거수준]] · [[메타회귀분석]] · [[발표편향]] · [[네트워크 메타분석]] · [[MCID]] · [[NNT]] · [[ITT 분석]] · [[바이오피드백]] · [[심박변이도]] · [[코르티솔]] · [[만성 통증]] · [[침]] · [[추나]]
 - [[2026-12-24_통합의학약리학_심층리뷰]] · [[2026-12-24_통합의학약리학_개념학습]]
+
+## 6. 출처 및 참고문헌
+- Higgins JP, Thompson SG, Spiegelhalter DJ (2009). A re-evaluation of random-effects meta-analysis. *J R Stat Soc Ser A Stat Soc*. 172(1):137-159. [PMID 19381330](https://pubmed.ncbi.nlm.nih.gov/19381330/)
+  - 대응 근거: 랜덤효과 메타분석에서 예측구간의 정의와 해석(향후 연구에서 기대되는 효과의 분포)을 제시.
+- IntHout J, Ioannidis JP, Borm GF (2014). The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method. *BMC Med Res Methodol*. 14:25. [PMID 24548571](https://pubmed.ncbi.nlm.nih.gov/24548571/)
+  - 대응 근거: HKSJ 방법이 제1종 오류를 줄이고 소수 연구에서 DL 방법보다 우수함을 시뮬레이션으로 입증.
+- Nagashima K, Noma H, Furukawa TA (2019). Prediction intervals for random-effects meta-analysis: A confidence distribution approach. *Stat Methods Med Res*. 28(6):1689-1702. [PMID 29745296](https://pubmed.ncbi.nlm.nih.gov/29745296/)
+  - 대응 근거: 연구 수가 적을 때 부트스트랩·신뢰분포 기반 예측구간 방법을 제안.
+- Ye X, Liang R, Liu R (2026). Effects of Biofeedback Interventions on Psychological, Physiological, and Pain-Related Outcomes in Employees: Systematic Review and Meta-Analysis of Randomized Controlled Trials. *J Med Internet Res*. 28:e92098. [PMID 43159712](https://pubmed.ncbi.nlm.nih.gov/43159712/) | [DOI: 10.2196/92098](https://doi.org/10.2196/92098)
+  - 대응 근거: HKSJ 조정 95% CI와 Nagashima 95% PI를 적용한 사례로, 스트레스·우울·불안은 PI가 0을 배제하고 통증·HRV·코르티솔은 불확정.

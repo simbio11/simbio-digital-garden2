@@ -70,3 +70,15 @@ category: 평가도구
 
 - [[범불안장애]] · [[PHQ-9]] · [[불면지수]] · [[불면증]] · [[우울장애]] · [[가미소요산]] · [[귀비탕]] · [[황련아교탕]] · [[인지행동치료]] · [[바이오피드백]] · [[심박변이도]] · [[자율신경계]] · [[시상하부-뇌하수체-부신축]] · [[MCID]] · [[대기자 대조군]] · [[군집 무작위배정 임상시험]]
 - [[2026-12-24_통합의학약리학_심층리뷰]] · [[2026-12-24_통합의학약리학_개념학습]]
+
+## 6. 출처 및 참고문헌
+- Spitzer RL, Kroenke K, Williams JB, Löwe B (2006). A brief measure for assessing generalized anxiety disorder: the GAD-7. *Arch Intern Med*. 166(10):1092-7. [PMID 16717171](https://pubmed.ncbi.nlm.nih.gov/16717171/)
+  - 대응 근거: 7문항 구성과 총점 구간, 절단점 10점에서 민감도 89%·특이도 82%를 보고한 원 개발·검증 연구.
+- Löwe B, Decker O, Müller S, et al. (2008). Validation and standardization of the Generalized Anxiety Disorder Screener (GAD-7) in the general population. *Med Care*. 46(3):266-74. [PMID 18388841](https://pubmed.ncbi.nlm.nih.gov/18388841/)
+  - 대응 근거: 독일 일반인구 5,030명에서 단일요인 구조·내적일관성(α=0.89)·규준값을 확인.
+- Kroenke K, Spitzer RL, Williams JB, Monahan PO, Löwe B (2007). Anxiety disorders in primary care: prevalence, impairment, comorbidity, and detection. *Ann Intern Med*. 146(5):317-25. [PMID 17339617](https://pubmed.ncbi.nlm.nih.gov/17339617/)
+  - 대응 근거: 일차의료 965명에서 GAD-7의 선별 성능과 불안장애 유병·기능손상·동반질환을 보고.
+- Toussaint A, Hüsing P, Gumz A, et al. (2020). Sensitivity to change and minimal clinically important difference of the 7-item Generalized Anxiety Disorder Questionnaire (GAD-7). *J Affect Disord*. 265:395-401. [PMID 32090765](https://pubmed.ncbi.nlm.nih.gov/32090765/)
+  - 대응 근거: GAD-7의 변화 민감도와 MCID 4점을 산출.
+- Yu DJ, Tang HT, Fang H, et al. (2026). Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial. *JAMA Netw Open*. 9(12):e2649482. [PMID 43203478](https://pubmed.ncbi.nlm.nih.gov/43203478/) | [DOI: 10.1001/jamanetworkopen.2026.49482](https://doi.org/10.1001/jamanetworkopen.2026.49482)
+  - 대응 근거: 3단계 한약 군집 RCT에서 GAD-7 구간(5~9점→10~14점→미반응)을 단계 배정 기준으로 사용.
