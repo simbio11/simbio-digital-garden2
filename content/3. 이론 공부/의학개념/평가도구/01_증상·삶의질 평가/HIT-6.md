@@ -1,7 +1,7 @@
 ---
 title: HIT-6
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-25
 tags:
   - 이론
   - 개념사전
@@ -67,3 +67,11 @@ category: 평가도구
    - **핵심 요약**: 무조짐 편두통 120명에서 4주 실제침이 샴침 대비 HIT-6 점수를 유의하게 개선하고 휴지기 뇌 연결성으로 반응을 예측한 무작위 대조시험이다.
 2. Liu L, et al. (2024). Acupuncture plus topiramate placebo versus topiramate plus sham acupuncture for the preventive treatment of chronic migraine: A single-blind, double-dummy, randomized controlled trial. *Cephalalgia*. 44(6). [PMID: 38860524](https://pubmed.ncbi.nlm.nih.gov/38860524/)
    - **핵심 요약**: 만성 편두통에서 침 치료가 토피라메이트 대비 2차 지표인 HIT-6, MIDAS 및 삶의 질을 일관되게 개선한 이중더미 무작위 대조시험이다.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-25 논문 연계)
+
+- **원본 리뷰**: [[2026-12-25_신경계통증의학_심층리뷰]] · [[2026-12-25_신경계통증의학_개념학습]]
+- **만성 편두통 SPG 보툴리눔 톡신 RCT 이차지표 (Wergeland T 등, *JAMA Neurology* 2026, PMID 43156265)**:
+  - 치료 저항성 만성 [[편두통]] 170명 사중눈가림 RCT에서 [[접형구개신경절]] [[보툴리눔 톡신 A]] 50 U 주사는 위약 대비 **HIT-6 군간 차이 −0.5점(P=.43)**에 그쳐 두통 일상 영향 개선이 없음을 재확인했다.

@@ -1,7 +1,7 @@
 ---
 title: SNAP-25
 created: 2026-11-20
-updated: 2026-11-20
+updated: 2026-12-25
 tags:
   - 이론
   - 개념사전
@@ -91,3 +91,11 @@ category: 분자·세포 기전
    [연구 요약] SNAP-25 절단만으로 설명되지 않는 BoNT/A의 효과(감각신경 조절·수용체 수송 변화 등)를 검토했다. 통증 적응의 기전 해석에 필요한 시각을 제공한다.
 5. Attal N, et al. Safety and efficacy of repeated injections of botulinum toxin A in peripheral neuropathic pain (BOTNEP): a randomised, double-blind, placebo-controlled trial. *Lancet Neurol*. 2016. [PMID: 26947719](https://pubmed.ncbi.nlm.nih.gov/26947719/)
    [연구 요약] 말초 [[신경병증성 통증]]에서 BoNT/A 반복 주입의 효능·안전성을 검증한 무작위 대조 시험. 혈청 [[Substance P]]·[[CGRP]]은 군간 차이가 없었다.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-25 논문 연계)
+
+- **원본 리뷰**: [[2026-12-25_신경계통증의학_심층리뷰]] · [[2026-12-25_신경계통증의학_개념학습]]
+- **표적 결합(Target Engagement)과 임상 효능의 괴리 (Wergeland T 등, *JAMA Neurology* 2026, PMID 43156265)**:
+  - [[접형구개신경절]]에 주사한 [[보툴리눔 톡신 A]]가 신경말단 [[SNAP-25]] 절단을 통해 [[아세틸콜린]]·[[CGRP]]·[[Substance P]] 분비를 부분 억제함으로써 1–8주간 눈물·코막힘 등 두개 자율신경증상(CAS) 동반 두통일수는 유의하게 줄였으나(P=.001~.002), 만성 [[편두통]] 전체 두통일수 감소(P=.30)로는 이어지지 않았다.

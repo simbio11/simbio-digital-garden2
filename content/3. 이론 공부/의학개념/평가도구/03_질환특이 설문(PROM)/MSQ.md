@@ -1,7 +1,7 @@
 ---
 title: MSQ
 created: 2026-09-18
-updated: 2026-11-15
+updated: 2026-12-25
 tags:
   - 이론
   - 개념사전
@@ -85,3 +85,11 @@ category: 평가도구
    - **핵심 요약**: 무조짐 편두통 환자 120명 대상 침 치료 무작위 임상시험에서 역할제한·역할예방·정서기능 전 영역의 유의한 개선과 연결체 기반 예측모델링과의 독립성을 보고한 근거.
 2. Aksoy-Can A, et al. (2025). The effect of acupressure on pain, menstrual symptoms, and comfort in adolescents with primary dysmenorrhea: a single-blind randomized controlled trial. *BMC Complement Med Ther*. 25(1):221. [PMID: 40605053](https://pubmed.ncbi.nlm.nih.gov/40605053/)
    - **핵심 요약**: 청소년 원발성 월경곤란증 지압 무작위 대조시험에서 동명의 약어를 쓰는 월경증상 질문지가 이차 결과로 사용된 사례로서, 편두통 특이 삶의 질 도구와의 엄격한 분리 기준을 제시한 문헌.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-25 논문 연계)
+
+- **원본 리뷰**: [[2026-12-25_신경계통증의학_심층리뷰]] · [[2026-12-25_신경계통증의학_개념학습]]
+- **만성 편두통 SPG 보툴리눔 톡신 RCT 이차지표 (Wergeland T 등, *JAMA Neurology* 2026, PMID 43156265)**:
+  - 치료 저항성 만성 [[편두통]] 170명 사중눈가림 RCT에서 [[접형구개신경절]] [[보툴리눔 톡신 A]] 주사는 위약 대비 **MSQ 군간 차이 −0.4점(P=.87)**으로 편두통 특이 삶의 질 개선 효과가 없었다.

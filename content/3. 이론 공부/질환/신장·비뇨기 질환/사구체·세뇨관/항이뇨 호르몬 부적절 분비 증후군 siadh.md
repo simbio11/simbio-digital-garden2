@@ -13,7 +13,7 @@ tags:
   - 전해질이상
 title: 항이뇨 호르몬 부적절 분비 증후군 siadh (SIADH)
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-12-25
 ---
 
 # 항이뇨 호르몬 부적절 분비 증후군 siadh (SIADH)
@@ -45,6 +45,10 @@ updated: 2026-10-17
 
 정상 생리 상태에서는 혈청 삼투압이 감소하면 시상하부의 삼투수용체가 이를 감지하여 뇌하수체 후엽에서의 ADH 분비를 억제함으로써 묽은 소변을 다량 배출한다. 그러나 SIADH에서는 저삼투압 상태임에도 불구하고 ADH가 억제되지 않고 지속적으로 분비되어 신장 원위세뇨관 및 집합관에서 수분을 과도하게 재흡수한다.
 
+![[SIADH_01_뇌하수체_시상면_해부도.jpg|450]]
+> [그림 1: 항이뇨 호르몬(ADH) 분비 중추인 뇌하수체(Pituitary gland)와 뇌교·연수·소뇌 시상면 해부 도해 (NIH SEER) — 출처: Wikimedia Commons — File:Illu pituitary pineal glands.jpg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Illu_pituitary_pineal_glands.jpg
+
 ---
 
 ## 2. 병태생리 및 바소프레신 과분비 기전
@@ -71,6 +75,18 @@ updated: 2026-10-17
 수분이 세포 내로 이동 → 뇌부종           신장 나트륨 배설 촉진 (소변 Na > 30)
                                         (부종은 발생하지 않음: Euvolemia 유지)
 ```
+
+![[SIADH_02_아르기닌바소프레신_3D분자구조.png|400]]
+> [그림 2: 항이뇨 호르몬인 아르기닌 바소프레신(Arginine Vasopressin, AVP/ADH) 펩타이드의 3차원 공간채움 분자 모델 — 출처: Wikimedia Commons — File:Arginine vasopressin3d.png (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Arginine_vasopressin3d.png
+
+![[SIADH_03_집합관_AVPR2_AQP2_수분재흡수기전.png|420]]
+> [그림 3: 신장 집합관 주세포의 AVP–AVPR2–Gαs–cAMP–PKA 신호전달 및 아쿠아포린-2(AQP2) 정단막 삽입·수분 재흡수 기전 모식도 — 출처: Wikimedia Commons — File:Jcmm12422-fig-0003-m.webp (CC BY 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Jcmm12422-fig-0003-m.webp
+
+![[SIADH_04_아쿠아포린_수분채널_3D구조.png|400]]
+> [그림 4: 신세뇨관 세포막에서 자유수분 이동을 매개하는 아쿠아포린(Aquaporin) 막관통 채널의 측면 3D 리본 구조 — 출처: Wikimedia Commons — File:Aquaporin-Sideview.png (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Aquaporin-Sideview.png
 
 ---
 
@@ -125,6 +141,10 @@ updated: 2026-10-17
 ### 3) 약물 요법 (만성/불응성)
 - **바소프레신 V2 수용체 길항제(Vaptans)**: 톨밥탄(Tolvaptan) 등은 수분 배설(Aquaresis)을 유도하여 나트륨 수치를 상승시킴. 단, 간독성 모니터링 필요.
 
+![[SIADH_05_톨밥탄_화학구조식.png|320]]
+> [그림 5: PubChem Tolvaptan 2D 화학 분자 구조식 (CID: 216237) — SIADH에서 신장 집합관 V2 수용체를 선택적 차단해 자유수분 배설을 촉진하는 바프탄(Vaptan) 약물 — 출처: PubChem — Tolvaptan (CID 216237, Public domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/216237
+
 ---
 
 ## 7. 한의학적 변증 시치 및 수습 정체 해소
@@ -141,7 +161,7 @@ updated: 2026-10-17
 | **담탁몽규(痰濁蒙竅)형** | 기면, 혼몽, 착란, 언어장애, 경련, 설태백후니, 맥활 | 척담개규 성뇌안신 | 도담탕 가감, 척담탕 |
 
 ### 2) 침구 치료
-- **주요 혈위**: [[수분]](CV9), [[관원]](CV4), [[음릉천]](SP9), [[족삼리]](ST36), [[백회]](GV20), [[신수]](BL23) 취혈을 통해 삼초(三焦)의 기화 작용을 돕고 두경부 수습 정체를 개선한다.
+- **주요 혈위**: [[수분]](CV9), [[관원(CV4)|관원]], [[음릉천(SP9)|음릉천]], [[족삼리(ST36)|족삼리]], [[백회(GV20)|백회]], [[신수(BL23)|신수]] 취혈을 통해 삼초(三焦)의 기화 작용을 돕고 두경부 수습 정체를 개선한다.
 
 ---
 
@@ -152,10 +172,14 @@ updated: 2026-10-17
   - 교정 속도는 **첫 24시간 동안 최대 8~10 mEq/L, 48시간 동안 최대 18 mEq/L를 초과하지 않아야 한다**.
 - **과교정 발생 시 응급 처치**: 나트륨 상승 속도가 과도할 경우 즉시 5% 포도당 수액(D5W) 투여 또는 데스모프레신(dDAVP)을 주입하여 강제로 수분을 재보류시켜야 한다.
 
+![[SIADH_06_삼투성탈수초증후군_중심교뇌수초용해_MRI.jpg|450]]
+> [그림 6: SIADH 저나트륨혈증 과속 교정 시 발생하는 삼투성 탈수초 증후군(중심교뇌수초용해증, CPM/ODS) 뇌 시상면 T2 강조 MRI(화살표: 교뇌 고신호 탈수초 병변) — 출처: Wikimedia Commons — File:Centralpontinemyelinolysis.JPG (CC0)]
+출처: https://commons.wikimedia.org/wiki/File:Centralpontinemyelinolysis.JPG
+
 ---
 
 ## 9. 참고 문헌
 
-- - Hanada-Angulo RM, Young-Tabusso F (2026). Non-alcoholic Wernicke encephalopathy following pancreaticoduodenectomy (Whipple procedure): a case report and review of the literature.. *Int J Surg Case Rep*. 138(10):4523-4526. PMID: 42857404.
+- Hanada-Angulo RM, Young-Tabusso F (2026). Non-alcoholic Wernicke encephalopathy following pancreaticoduodenectomy (Whipple procedure): a case report and review of the literature. *Int J Surg Case Rep*. 138(10):4523-4526. PMID: 42857404.
 
-- - Morena D et al. (2026). Serotonergic Toxicity and Hyponatremia Associated with Antidepressant Therapy: The Pivotal Role of SIADH.. *Clin Drug Investig*. PMID: 42829418.
+- Morena D et al. (2026). Serotonergic Toxicity and Hyponatremia Associated with Antidepressant Therapy: The Pivotal Role of SIADH. *Clin Drug Investig*. PMID: 42829418.

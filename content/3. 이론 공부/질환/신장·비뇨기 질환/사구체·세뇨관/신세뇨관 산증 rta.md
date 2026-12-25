@@ -13,7 +13,7 @@ tags:
   - 한의임상
 title: 신세뇨관 산증 rta (Renal Tubular Acidosis)
 created: 2026-10-17
-updated: 2026-10-17
+updated: 2026-12-25
 ---
 
 # 신세뇨관 산증 rta (Renal Tubular Acidosis)
@@ -21,7 +21,7 @@ updated: 2026-10-17
 > **핵심 요약**
 > - **정의**: 사구체여과율(GFR)이 비교적 잘 유지됨에도 불구하고, 신장 세뇨관의 수소이온(H+) 배설 장애 또는 중탄산염(HCO3-) 재흡수 장애로 인해 발생하는 정상 음이온 간극 대사성 산증(Normal Anion Gap Metabolic Acidosis) 증후군이다.
 > - **4대 주요 아형**: 원위부 수소 분비 장애인 1형(원위형, Distal RTA), 근위부 중탄산염 재흡수 장애인 2형(근위형, Proximal RTA), [[알도스테론]] 결핍 및 저항성에 기인한 4형(고칼륨혈증형, Hyperkalemic RTA)으로 대별된다(3형은 극희귀 복합형).
-> - **주요 임상 특징**: 1형에서는 재발성 [[신결석]](Nephrolithiasis)과 신석회증(Nephrocalcinosis), [[골연화증]], 저칼륨혈증이 빈발하며, 4형에서는 당뇨병성 신병증 환자에서 고칼륨혈증이 주도한다.
+> - **주요 임상 특징**: 1형에서는 재발성 [[신결석증|신결석]](Nephrolithiasis)과 신석회증(Nephrocalcinosis), [[골연화증]], 저칼륨혈증이 빈발하며, 4형에서는 당뇨병성 신병증 환자에서 고칼륨혈증이 주도한다.
 > - **한의 통합 치료**: 비신양허(脾腎兩虛), 신음부족(腎陰不足), 하초습열(下焦濕熱), 어혈조락(瘀血阻絡) 변증 체계 하에 알칼리 보충 요법(중탄산나트륨, 구연산칼륨)과 병용하여 [[육미지황탕]], [[진무탕]], [[오령산]], [[보중익기탕]]을 투여한다.
 
 ---
@@ -43,9 +43,13 @@ updated: 2026-10-17
 
 신세뇨관 산증(Renal Tubular Acidosis, RTA)은 신부전이 없거나 경미한 상태에서 신세뇨관의 산-염기 조절 기능이 선택적으로 파괴되어 전신 혈액이 산성화(혈청 HCO3- 저하, 고염소혈증성 대사성 산증)되는 대사 질환이다.
 
-신장은 매일 사구체에서 여과된 약 4,500 mEq의 중탄산염을 근위세뇨관에서 거의 전량(85~90%) 재흡수하고, 신진대사 과정에서 생성된 비휘발성 산(수소이온)을 원위세뇨관과 집합관의 사이세포(Intercalated Cells)를 통해 소변으로 배출한다. 이 세뇨관 운반체들의 유전적 변이, 자가면역 질환([[쇼그렌 증후군]], [[전신홍반루푸스]]), 골수종, 약물 독성 등이 RTA를 촉발한다.
+신장은 매일 사구체에서 여과된 약 4,500 mEq의 중탄산염을 근위세뇨관에서 거의 전량(85~90%) 재흡수하고, 신진대사 과정에서 생성된 비휘발성 산(수소이온)을 원위세뇨관과 집합관의 사이세포(Intercalated Cells)를 통해 소변으로 배출한다. 이 세뇨관 운반체들의 유전적 변이, 자가면역 질환([[쇼그렌 증후군]], [[전신성 홍반루푸스|전신홍반루푸스]]), 골수종, 약물 독성 등이 RTA를 촉발한다.
 
 ---
+
+![[신세뇨관산증_01_네프론_재흡수분비지도.jpg|360]]
+> [그림 1: 네프론 분절별 전해질·산염기 수송 지도: 근위세뇨관(HCO3- 재흡수, 제2형 RTA 부위)과 원위세뇨관·집합관(H+·K+·NH4+ 분비, 제1·4형 RTA 부위) — 출처: Wikimedia Commons — File:2618 Nephron Secretion Reabsorption.jpg (CC BY 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:2618_Nephron_Secretion_Reabsorption.jpg
 
 ## 2. 병태생리 및 세뇨관 아형별 기전
 
@@ -71,15 +75,23 @@ RTA는 손상된 세뇨관 부위와 수송 단백질의 결함에 따라 뚜렷
 
 ---
 
+![[신세뇨관산증_02_근위세뇨관_중탄산염재흡수.png|460]]
+> [그림 2: 근위세뇨관 상피세포의 Na+/H+ 교환체 및 탄산탈수효소를 통한 중탄산염(HCO3-) 재흡수 기전(제2형 근위 RTA 장애 부위) — 출처: Wikimedia Commons — File:Complex proximal tubule with acid base.svg (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Complex_proximal_tubule_with_acid_base.svg
+
 ## 3. 임상 양상 및 아형별 특징 비교
 
 | 세부 아형 | 손상 부위 및 주 병인 | 혈청 칼륨 (K+) | 극단 산증 시 소변 pH | 전형적 합병증 |
 | :--- | :--- | :--- | :--- | :--- |
-| **제1형 (원위형)** | 집합관 수소이온 분비 펌프 결함 | **저칼륨혈증** | **> 5.5 (항상 알칼리뇨)** | [[신결석]], 신석회증, [[구루병]]/[[골연화증]] |
+| **제1형 (원위형)** | 집합관 수소이온 분비 펌프 결함 | **저칼륨혈증** | **> 5.5 (항상 알칼리뇨)** | [[신결석증]], 신석회증, [[구루병]]/[[골연화증]] |
 | **제2형 (근위형)** | 근위세뇨관 HCO3- 재흡수 역치 감소 | **저칼륨혈증** | < 5.5 (산성화 가능) | 판코니 증후군, 골감소증, 성장 지연 |
 | **제4형 (고칼륨형)** | [[알도스테론]] 결핍 또는 저항성 | **고칼륨혈증** | < 5.5 (산성화 가능) | 당뇨병성 신병증 동반, 부정맥 위험 |
 
 ---
+
+![[신세뇨관산증_03_신수질석회증_초음파.jpg|480]]
+> [그림 3: 제1형 원위 신세뇨관 산증(dRTA)의 대표 합병증인 양측 신수질 석회증(Medullary Nephrocalcinosis) 초음파 소견(신피라미드 고에코 침착) — 출처: Wikimedia Commons — File:Ultrasound showing medullary nephrocalcinosis of bilateral kidneys.png (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Ultrasound_showing_medullary_nephrocalcinosis_of_bilateral_kidneys.png
 
 ## 4. 진단 평가 및 소변 음이온 간극(UAG) 감별
 
@@ -92,6 +104,10 @@ $$ UAG = [Na+] + [K+] - [Cl-]$$
 
 ---
 
+![[신세뇨관산증_04_신석회증_복부X선.jpg|420]]
+> [그림 4: 제1형 신세뇨관 산증 등에서 관찰되는 양측 신수질 다발성 석회화(신석회증, Nephrocalcinosis) 단순 복부 X선 소견 — 출처: Wikimedia Commons — File:Nephrocalcinosis.jpg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:Nephrocalcinosis.jpg
+
 ## 5. 양방 치료 및 알칼리·전해질 교정 전략
 
 ### 1) 알칼리 보충 요법
@@ -99,10 +115,18 @@ $$ UAG = [Na+] + [K+] - [Cl-]$$
 - **2형 RTA**: 투여한 HCO3-가 세뇨관에서 계속 새어 나가므로 대량의 알칼리(10~15 mEq/kg/day)와 함께 저칼륨혈증 악화를 막기 위해 칼륨을 병용 투여한다.
 
 ### 2) 제4형 RTA 치료
-- 칼륨 제한 식이, 루프 이뇨제([[후로세미드]]) 투여로 칼륨 배설 촉진.
+- 칼륨 제한 식이, 루프 이뇨제([[푸로세미드]]) 투여로 칼륨 배설 촉진.
 - 필요시 합성 무기질코르티코이드인 플루드로코르티손(Fludrocortisone)을 투여한다.
 
 ---
+
+![[신세뇨관산증_05_구연산칼륨_구조식.png|320]]
+> [그림 5: 제1형 원위 신세뇨관 산증에서 대사성 산증 교정, 칼륨 보충 및 신결석·신석회증 예방에 1차 사용되는 구연산칼륨(Potassium citrate) 2D 화학 구조식 (CID: 2735208) — 출처: PubChem — Potassium citrate 2D Structure (CID: 2735208) (Public Domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/2735208
+
+![[신세뇨관산증_06_플루드로코르티손_구조식.png|320]]
+> [그림 6: 저알도스테론증에 의한 제4형 고칼륨성 신세뇨관 산증 치료에 쓰이는 플루드로코르티손(Fludrocortisone) 2D 화학 구조식 (CID: 31378) — 출처: PubChem — Fludrocortisone 2D Structure (CID: 31378) (Public Domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/31378
 
 ## 6. 한의학적 변증 및 복합 치료 프로토콜
 
