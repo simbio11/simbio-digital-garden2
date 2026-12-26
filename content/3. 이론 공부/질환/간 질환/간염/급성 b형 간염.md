@@ -12,7 +12,7 @@ tags:
   - 간질환
 title: 급성 b형 간염 (Acute Hepatitis B)
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-26
 ---
 
 # 급성 b형 간염 (Acute Hepatitis B)
@@ -26,6 +26,14 @@ updated: 2026-10-17
 ---
 
 ## 1. 기본 정보 및 정의
+
+![[급성B형간염_1_국내HBsAg양성률추이_KDCA.jpg|450]]
+> [그림 1: ① 역학 추이 — 1982~2023년 국내 B형간염 표면항원(HBsAg) 양성률 감소 추이 그래프(국민건강영양조사, Acute Hepatitis B) — 출처: 질병관리청 국가건강정보포털 — B형간염 (cntntsSn 6672) (공공누리)]
+출처: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6672
+
+![[급성B형간염_1_HBV바이러스_전자현미경.jpg|450]]
+> [그림 2: ① 원인체 현미경 소견 — B형 간염 바이러스(HBV) 입자와 표면항원 응집체의 투과전자현미경(TEM, 100nm 스케일) 사진 — 출처: Wikimedia Commons — File:Hepatitis B virus 1.jpg (CC BY 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:Hepatitis_B_virus_1.jpg
 
 ### 1.1 정의 및 감염 역학
 급성 B형 간염은 과거 HBV에 노출된 적이 없는 개체에서 HBV 바이러스에 감염되어 발생하는 급성 질환이다.
@@ -50,6 +58,14 @@ updated: 2026-10-17
 
 ## 2. 원인 및 병태생리
 
+![[급성B형간염_2_HBV유전체구조_모식도.png|450]]
+> [그림 3: ② 병태생리·유전체 — B형 간염 바이러스(HBV)의 부분 이중가닥 원형 DNA 유전체와 4개 중첩 ORF(PreS1/S2/S, Core/PreC, P, X) 구조 모식도 — 출처: Wikimedia Commons — File:HBV Genome.svg (CC BY-SA 3.0)]
+출처: https://commons.wikimedia.org/wiki/File:HBV_Genome.svg
+
+![[급성B형간염_2_HBV세포복제주기_도해.jpg|450]]
+> [그림 4: ② 병태생리·복제주기 — 간세포 내 B형 간염 바이러스(HBV)의 침입, 핵 내 cccDNA 형성, 전사·역전사 및 조립·방출 복제 주기 도해 — 출처: Wikimedia Commons — File:Hbv cycle.jpg (CC BY 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Hbv_cycle.jpg
+
 ### 2.1 면역 매개성 간 손상 메커니즘
 - HBV는 간세포 내에서 복제되지만 바이러스 자체가 세포를 직접 죽이지 않는 비세포병변성(Non-cytopathic) 바이러스이다.
 - 간세포막에 발현된 바이러스 펩타이드를 MHC Class I 분자가 제시하면, 활성화된 CD8+ 세포독성 T림프구(CTL)가 퍼포린/그랜자임 경로 및 Fas 리간드를 통해 감염 간세포를 파괴한다.
@@ -63,9 +79,13 @@ updated: 2026-10-17
 - **잠복기**: 평균 60~90일 (1~6개월).
 - **전구 증상**: 무력감, 심한 피로, 오심, 구토, 식욕 부진, 근육통, 미열, 혈청병 유사 증상(두드러기, 관절통).
 - **황달기**: 소변 색깔이 콜라색/홍차색으로 짙어짐, 눈 흰자위 및 피부의 [[황달]], 우상복부 압통, 간비대, 피부 소양감.
-- **전격성 간염(Fulminant Hepatitis) 경고 징후**: 황달이 급속도로 짙어지며 간 크기가 위축되고, 지남력 상실이나 수면 역전([[간성 뇌병증]]) 및 [[반상출혈|출혈 경향]]이 나타나는 경우 즉각 응급 전원 필요.
+- **전격성 간염(Fulminant Hepatitis) 경고 징후**: 황달이 급속도로 짙어지며 간 크기가 위축되고, 지남력 상실이나 수면 역전([[간성 뇌병증]]) 및 출혈 경향이 나타나는 경우 즉각 응급 전원 필요.
 
 ### 3.2 혈청학적 감별 진단 표
+
+![[급성B형간염_3_급성B형간염_혈청표지자경과.jpg|450]]
+> [그림 5: ③ 진단·혈청학적 경과 — 급성 B형 간염의 잠복기·급성기·창문기(Window period)·회복기에 따른 HBsAg, HBeAg, IgM anti-HBc, anti-HBs 혈청 표지자 변동 그래프 — 출처: Wikimedia Commons — File:Hepatitis B serology.jpg (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:Hepatitis_B_serology.jpg
 | 지표 | 급성 B형 간염 | 만성 B형 간염의 급성 악화 | 과거 감염 후 회복 | 백신 접종자 |
 | :--- | :--- | :--- | :--- | :--- |
 | **HBsAg** | **양성 (+)** | **양성 (+)** | 음성 (-) | 음성 (-) |
@@ -82,6 +102,10 @@ updated: 2026-10-17
 - 90% 이상의 성인 환자는 대증 요법(충분한 안정, 고열량 영양 섭취, 수액)만으로 자연 치유되므로 일상적인 항바이러스제 투여는 권장되지 않는다.
 
 ### 4.2 항바이러스제 적응증 (전격성 또는 중증 급성 간염)
+
+![[급성B형간염_4_테노포비르_화학구조식.png|320]]
+> [그림 6: ④ 약물 치료 — 중증·전격성 급성 B형 간염에서 사용하는 경구 항바이러스제 테노포비르(Tenofovir) 2D 화학 분자 구조식 — 출처: PubChem — Tenofovir (CID: 464205) (Public domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/464205
 - **적응증**:
   - 간성 뇌병증이 동반된 전격성 간염 환자.
   - 응고장애가 심한 경우 (INR >= 1.5).
@@ -133,12 +157,12 @@ updated: 2026-10-17
 - [[간부전]]: 급성 B형 간염의 치명적 전격성 진행 형태.
 - [[황달]]: 급성 간세포 손상에 따른 전형적 담즙정체 증상.
 - [[간 섬유증]]: 지속적인 간세포 손상에 따른 섬유화 진행.
-- [[간경변증]]: 만성 B형 간염의 최종 비가역적 합병증.
+- [[간경화|간경변증]]: 만성 B형 간염의 최종 비가역적 합병증.
 
 ---
 
 ## 9. 📚 출처 및 현대 학술 연구
 
-- Dao DT et al. (2026). Co-infection With Leptospirosis During Acute Hepatitis B Serologic Recovery: A Case Report.. *Cureus*. 18(8):e114805. PMID: 42761991.
+- Dao DT et al. (2026). Co-infection With Leptospirosis During Acute Hepatitis B Serologic Recovery: A Case Report. *Cureus*. 18(8):e114805. PMID: 42761991.
 
-- Trinh Duc L et al. (2026). Secondary spontaneous pneumothorax due to extensive pulmonary tuberculosis in a patient with acute hepatitis B flare: clinical challenges and therapeutic decision making-a case report.. *Ther Adv Infect Dis*. 13:20499361261452939. PMID: 42311323.
+- Trinh Duc L et al. (2026). Secondary spontaneous pneumothorax due to extensive pulmonary tuberculosis in a patient with acute hepatitis B flare: clinical challenges and therapeutic decision making-a case report. *Ther Adv Infect Dis*. 13:20499361261452939. PMID: 42311323.

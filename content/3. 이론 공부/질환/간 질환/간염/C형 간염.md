@@ -13,13 +13,13 @@ tags:
   - 간질환
 title: C형 간염 (Hepatitis C)
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-26
 ---
 
 # C형 간염 (Hepatitis C)
 
 > **핵심 요약**
-> - **C형 간염(Hepatitis C)**은 C형 간염 바이러스(HCV, 플라비바이러스과 단일가닥 RNA 바이러스) 감염에 의해 발생하는 간 질환으로, 감염자의 약 70~85%가 무증상 상태에서 만성화되어 수십 년에 걸쳐 [[간 섬유증]], [[간경변증]], [[간세포 암종]](HCC)으로 서서히 진행하는 침묵의 간질환이다.
+> - **C형 간염(Hepatitis C)**은 C형 간염 바이러스(HCV, 플라비바이러스과 단일가닥 RNA 바이러스) 감염에 의해 발생하는 간 질환으로, 감염자의 약 70~85%가 무증상 상태에서 만성화되어 수십 년에 걸쳐 [[간 섬유증]], [[간경화|간경변증]], [[간세포 암종]](HCC)으로 서서히 진행하는 침묵의 간질환이다.
 > - **병태생리 및 면역 회피 기전**은 바이러스의 높은 유전적 변이율(준종, Quasispecies)과 NS3/4A 단백분해효소를 통한 숙주 선천면역(인터페론 신호전달) 억제로 면역계를 회피하며, 간세포 자체의 파괴보다는 세포독성 T림프구(CTL)에 의한 만성 면역 매개성 염증이 지속적 조직 손상을 유발한다.
 > - **진단 및 선별**은 항-HCV 항체 선별 검사(Anti-HCV) 양성 시 즉시 혈중 HCV RNA 정량 검사(RT-PCR)를 시행하여 활동성 감염을 확진하며, 간섬유화스캔으로 간 섬유화 병기를 평가한다.
 > - **치료 프로토콜 및 한의학적 관리**는 범유전자형 직접작용 항바이러스제(DAA: 소포스부비르/벨파타스비르, 글레카프레비르/피브렌타스비르) 8~12주 경구 투여로 95~99%의 완치율(SVR12, 치료 종료 12주 후 바이러스 미검출)을 달성하며, 한의학에서는 습열중저(濕熱中阻), 간울비허(肝鬱脾虛), 어혈조락(瘀血阻絡)으로 변증하여 [[인진호탕]], [[소시호탕]], [[생간건비탕]]을 투여하여 간기능 개선 및 DAA 치료 후 간조직 재생을 보조한다.
@@ -35,11 +35,10 @@ updated: 2026-10-17
 
 C형 간염은 1989년 처음 발견된 RNA 바이러스인 HCV 감염에 의한 질환이다.
 - **전파 경로**: 비경구적 경로(혈액 매개 감염)로 전파된다. 오염된 주사기 공동 사용, 불법 문신/피어싱/침술, 과거 수혈(1992년 선별검사 도입 전), 드물게 성접촉 및 주산기 수직 감염.
-- **자연 경과**: 성인 급성 감염자의 70~85%가 만성화되며, 만성 감염자의 20~30%가 20~30년에 걸쳐 [[간경변증]]으로 진행하고, 간경변 환자에서 연간 1~4%의 비율로 [[간세포 암종]]이 발생한다. 백신은 아직 개발되지 않았으나 치료제(DAA)로 완치가 가능하다.
+- **자연 경과**: 성인 급성 감염자의 70~85%가 만성화되며, 만성 감염자의 20~30%가 20~30년에 걸쳐 [[간경화|간경변증]]으로 진행하고, 간경변 환자에서 연간 1~4%의 비율로 [[간세포 암종]]이 발생한다. 백신은 아직 개발되지 않았으나 치료제(DAA)로 완치가 가능하다.
 
 ![[C형간염_02_간섬유화_중등도_조직병리.jpg|450]]
 > [그림 2: 만성 간염에서 중등도 간 섬유화(가교 섬유화) 및 문맥로 염증 침윤을 보이는 간 조직 H&E 병리 소견 — 출처: Wikimedia Commons (File:Histopathology of moderate fibrosis.jpg)]
-
 
 ```
 [C형 간염의 자연 경과 및 바이러스 박멸(SVR) 경로]
@@ -53,7 +52,7 @@ HCV 바이러스 혈액 노출 감염 ──> 급성 C형 간염 (70~80% 무증�
                                             만성 [[간 섬유증]] (F1 ──> F3)
                                                         │
                                                         ▼
-                                            [[간경변증]] (F4) ──> 비대상성 합병증 ([[복수]], [[황달]])
+                                            [[간경화|간경변증]] (F4) ──> 비대상성 합병증 ([[복수]], [[황달]])
                                                         │
                                                         ▼
                                             [[간세포 암종]] (HCC) 발생 위험
@@ -80,7 +79,6 @@ HCV 바이러스 혈액 노출 감염 ──> 급성 C형 간염 (70~80% 무증�
 ![[C형간염_04_HCV_복제생활사_도해.jpg|450]]
 > [그림 4: 간세포 내 HCV 복제 생활사 도식 — 부착(Attachment)·세포내이입(Endocytosis)·탈외피(Uncoating)·단백번역(Translation)·복제(Replication)·조립 및 방출(Release) — 출처: Wikimedia Commons (File:RNA Signal Transduction.jpg)]
 
-
 ### 2.2 간외 발현 (Extrahepatic Manifestations)
 HCV는 간세포뿐 아니라 B림프구 등 면역세포에도 결합하여 전신 면역복합체 질환을 유발한다:
 - 한랭글로불린혈증(Mixed cryoglobulinemia) 및 혈관염, 자반증.
@@ -92,13 +90,17 @@ HCV는 간세포뿐 아니라 B림프구 등 면역세포에도 결합하여 전
 ## 3. 임상 증상 및 진단 평가
 
 ### 3.1 임상 증상
+
+![[C형간염_3_급성만성경과_혈청표지자그래프_KDCA.jpg|450]]
+> [그림 5: C형 간염 바이러스(HCV) 감염 후 급성기 및 만성화 경과에 따른 HCV RNA·항-HCV 항체·ALT 수치 변화 그래프 — 출처: 질병관리청 국가건강정보포털 — C형간염 (cntntsSn 5309) (공공누리)]
+출처: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=5309
 - 대부분의 만성 C형 간염 환자는 **완전 무증상**이며 간기능 수치(AST/ALT)가 정상 범위에 머무는 경우도 흔하다.
 - 피로감, 우상복부 불쾌감, 관절통 등 비특이적 증상이 간헐적으로 나타나며, 간경변 진행 시에야 거미혈관종, 황달, 복수가 발현된다.
 
 ### 3.2 단계별 진단 알고리즘
 
 ![[C형간염_05_HCV_ELISA_항체선별검사.jpg|350]]
-> [그림 5: 항-HCV 항체 1차 선별 검사에 사용되는 96-well ELISA 플레이트(발색 반응) — 출처: Wikimedia Commons (File:Hepatitis C virus ELISA Test.jpg)]
+> [그림 6: 항-HCV 항체 1차 선별 검사에 사용되는 96-well ELISA 플레이트(발색 반응) — 출처: Wikimedia Commons (File:Hepatitis C virus ELISA Test.jpg)]
 
 1. **1차 선별: 항-HCV 항체 검사 (Anti-HCV Ab)**:
    - 과거 감염 또는 현재 감염 여부를 반영(선별용).
@@ -122,7 +124,7 @@ HCV는 간세포뿐 아니라 B림프구 등 면역세포에도 결합하여 전
 
 ### 4.2 완치 판정: SVR12 (Sustained Virologic Response)
 - DAA 치료 종료 12주 후 혈중 HCV RNA가 검출되지 않으면 **임상적 완치(Cure)**로 판정한다.
-- 단, 이미 진행된 섬유화(F3)나 [[간경변증]](F4)이 있던 환자는 바이러스가 박멸된 후에도 [[간세포 암종]] 발생 위험이 남아있으므로 정기적인 복부 초음파 감시 검사를 평생 유지해야 한다.
+- 단, 이미 진행된 섬유화(F3)나 [[간경화|간경변증]](F4)이 있던 환자는 바이러스가 박멸된 후에도 [[간세포 암종]] 발생 위험이 남아있으므로 정기적인 복부 초음파 감시 검사를 평생 유지해야 한다.
 
 ---
 
@@ -157,7 +159,7 @@ HCV는 간세포뿐 아니라 B림프구 등 면역세포에도 결합하여 전
 ## 7. 예후 및 합병증
 
 - 현대 DAA 치료 도입으로 환자의 95% 이상에서 부작용 없이 완치가 가능하며, 간 관련 사망률 및 간이식 필요성이 80% 이상 감소하였다.
-- 치료를 받지 않고 방치할 경우 [[간경변증]], [[간부전]], [[간세포 암종]]으로 진행하여 치명적인 예후를 초래한다.
+- 치료를 받지 않고 방치할 경우 [[간경화|간경변증]], [[간부전]], [[간세포 암종]]으로 진행하여 치명적인 예후를 초래한다.
 
 ---
 
@@ -165,13 +167,13 @@ HCV는 간세포뿐 아니라 B림프구 등 면역세포에도 결합하여 전
 
 - [[B형 간염]]: 혈액 매개로 전파되는 또 다른 주요 만성 바이러스 간염.
 - [[간 섬유증]]: C형 간염의 지속에 따른 만성 병리학적 변화.
-- [[간경변증]]: 만성 C형 간염의 종말 단계 합병증.
+- [[간경화|간경변증]]: 만성 C형 간염의 종말 단계 합병증.
 - [[간세포 암종]]: C형 간염 바이러스가 유발하는 원발성 간암.
 
 ---
 
 ## 9. 📚 출처 및 현대 학술 연구
 
-- Whitten C et al. (2026). Evaluating the hepatitis C care cascade in Newfoundland and Labrador: Progress toward elimination.. *Can Liver J*. 9(3):444-449. PMID: 42872287.
+- Whitten C et al. (2026). Evaluating the hepatitis C care cascade in Newfoundland and Labrador: Progress toward elimination. *Can Liver J*. 9(3):444-449. PMID: 42872287.
 
-- Gay L et al. (2026). Low-level of mitochondrial DNA alterations during direct-acting antiviral treatment in leukocytes of people who inject drugs living with HCV.. *Microbiol Spectr*. :e0194626. PMID: 42852927.
+- Gay L et al. (2026). Low-level of mitochondrial DNA alterations during direct-acting antiviral treatment in leukocytes of people who inject drugs living with HCV. *Microbiol Spectr*. :e0194626. PMID: 42852927.

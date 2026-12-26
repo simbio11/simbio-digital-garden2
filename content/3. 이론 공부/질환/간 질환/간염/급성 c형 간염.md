@@ -12,7 +12,7 @@ tags:
   - 간질환
 title: 급성 c형 간염 (Acute Hepatitis C)
 created: 2026-09-25
-updated: 2026-10-17
+updated: 2026-12-26
 ---
 
 # 급성 c형 간염 (Acute Hepatitis C)
@@ -27,10 +27,14 @@ updated: 2026-10-17
 
 ## 1. 기본 정보 및 정의
 
+![[급성C형간염_1_HCV유전체_구조비구조단백.png|450]]
+> [그림 1: ① 원인체·유전체 구조 — C형 간염 바이러스(HCV)의 9,600 nt 단일가닥 RNA 유전체와 구조단백(C, E1, E2) 및 DAA 표적 비구조단백(NS3/4A, NS5A, NS5B) 배열 도해 — 출처: Wikimedia Commons — File:HCV genome.png (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:HCV_genome.png
+
 ### 1.1 정의 및 특징
 급성 C형 간염은 HCV 감염 후 6개월 미만의 기간을 정의한다.
 - **역학 및 전파 경로**: 오염된 주사기 공동 사용(정맥주사 약물 남용자), 침습적 의료/미용 시술(비위생적 문신, 피어싱, 무면허 침술), 의료진의 주삿바늘 찔림 사고(Needlestick injury, 감염률 약 1.8%), 동성 간 무방비 성접촉.
-- **임상적 위험성**: 무증상 잠복으로 인해 진단되지 않고 방치되기 쉬우며, 이로 인해 본인도 모르는 사이에 타인에게 바이러스를 전파하고 장기적으로 [[간경변증]] 및 [[간세포 암종]]으로 진행하는 만성 간질환의 시발점이 된다.
+- **임상적 위험성**: 무증상 잠복으로 인해 진단되지 않고 방치되기 쉬우며, 이로 인해 본인도 모르는 사이에 타인에게 바이러스를 전파하고 장기적으로 [[간경화|간경변증]] 및 [[간세포 암종]]으로 진행하는 만성 간질환의 시발점이 된다.
 
 ```
 [급성 C형 간염의 혈청학적 창문기와 진단 경로]
@@ -48,13 +52,25 @@ HCV 바이러스 오염 혈액 노출 (Day 0)
         ├───────────────────────────────────────┐
         ▼ (15~25%)                              ▼ (75~85%)
 [자연 소실 (Spontaneous clearance)]     [만성화 (Chronic Hepatitis C)]
-- 젊은 여성, IL28B/IFNL4 CC 유전자형     - 만성 간염 ──> [[간 섬유증]] ──> [[간경변증]]
+- 젊은 여성, IL28B/IFNL4 CC 유전자형     - 만성 간염 ──> [[간 섬유증]] ──> [[간경화|간경변증]]
 - 황달 동반 급성 간염 환자에서 호발      - **진단 즉시 DAA 8주 치료로 만성화 차단**
 ```
 
 ---
 
 ## 2. 원인 및 병태생리
+
+![[급성C형간염_2_HCV복제주기_간세포과정.png|450]]
+> [그림 2: ② 병태생리·복제주기 — C형 간염 바이러스(HCV)의 간세포 부착·세포내이입, 세포질 내 +RNA/-RNA 복제, 소포체 단백질 합성 및 방출 과정 도해 — 출처: Wikimedia Commons — File:HepC replication.png (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:HepC_replication.png
+
+![[급성C형간염_2_HCV_IRES_RNA이차구조.png|450]]
+> [그림 3: ② 병태생리·번역 개시 — C형 간염 바이러스(HCV) 5-말단 비번역영역(UTR)의 내부 리보솜 진입 부위(IRES) RNA 이차 구조 도해 — 출처: Wikimedia Commons — File:HCV IRES.svg (Public domain)]
+출처: https://commons.wikimedia.org/wiki/File:HCV_IRES.svg
+
+![[급성C형간염_2_HCV세포내복제경로_상세도해.png|450]]
+> [그림 4: ② 병태생리·세포내 생활사 — C형 간염 바이러스(HCV)의 수용체 부착·탈피, 소포체 기반 복제복합체 형성, 골지체 가공 및 세포외배출 상세 모식도 — 출처: Wikimedia Commons — File:HepC replication.svg (CC BY-SA 4.0)]
+출처: https://commons.wikimedia.org/wiki/File:HepC_replication.svg
 
 ### 2.1 바이러스 복제 및 면역학적 특성
 - 감염 후 1~2주 이내에 혈액 내에서 HCV RNA가 검출되며, 바이러스 역가는 빠르게 상승한다.
@@ -83,11 +99,19 @@ HCV 바이러스 오염 혈액 노출 (Day 0)
 ## 4. 현대의학적 치료
 
 ### 4.1 직접작용 항바이러스제 (DAA) 조기 치료 (패러다임의 전환)
+
+![[급성C형간염_4_글레카프레비르_화학구조식.png|320]]
+> [그림 5: ④ 약물 치료 — 급성 C형 간염 8주 조기 치료(마비렛)에 사용하는 NS3/4A 단백분해효소 억제제 글레카프레비르(Glecaprevir) 2D 화학 분자 구조식 — 출처: PubChem — Glecaprevir (CID: 66828839) (Public domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/66828839
+
+![[급성C형간염_4_소포스부비르_화학구조식.png|320]]
+> [그림 6: ④ 약물 치료 — 급성 C형 간염 12주 범유전자형 치료(엡클루사)의 핵심 NS5B 중합효소 억제제 소포스부비르(Sofosbuvir) 2D 화학 분자 구조식 — 출처: PubChem — Sofosbuvir (CID: 45375808) (Public domain)]
+출처: https://pubchem.ncbi.nlm.nih.gov/compound/45375808
 - **과거 치료**: 인터페론 주사 부작용이 심하여 12~16주간 자연 치유 여부를 관찰한 후 만성화 환자만 치료.
 - **최신 글로벌 가이드라인 (AASLD/EASL)**:
   - 감염 전파 방지 및 100%에 가까운 완치를 위해 **진단 즉시 범유전자형 DAA 치료 시작을 강력 권고(Test and Treat)**.
   - **글레카프레비르/피브렌타스비르 (마비렛)**: 8주 경구 복용.
-  - **소포스부비르/벨파타스비르 (앱클루사)**: 12주 경구 복용.
+  - **소포스부비르/벨파타스비르 (엡클루사)**: 12주 경구 복용.
 - 치료 결과: 98~100%에서 치료 종료 12주 후 바이러스 완전 박멸(SVR12) 달성.
 
 ---
@@ -121,7 +145,7 @@ HCV 바이러스 오염 혈액 노출 (Day 0)
 ## 7. 예후 및 합병증
 
 - 조기 DAA 투여 시 거의 100%에서 만성화를 방지하고 완전 완치(SVR)에 도달한다.
-- 치료받지 않은 환자의 약 80%는 [[만성 c형 간염]]으로 이행하여 수십 년 후 [[간경변증]], [[간부전]], [[간세포 암종]]의 치명적 합병증을 겪게 된다.
+- 치료받지 않은 환자의 약 80%는 [[만성 c형 간염]]으로 이행하여 수십 년 후 [[간경화|간경변증]], [[간부전]], [[간세포 암종]]의 치명적 합병증을 겪게 된다.
 
 ---
 
@@ -136,6 +160,6 @@ HCV 바이러스 오염 혈액 노출 (Day 0)
 
 ## 9. 📚 출처 및 현대 학술 연구
 
-- Mansour N et al. (2026). Efficacy of direct-acting antiviral regimens for acute HCV infection: a systematic review and meta-analysis.. *Virol J*. 23(1). PMID: 42850633.
+- Mansour N et al. (2026). Efficacy of direct-acting antiviral regimens for acute HCV infection: a systematic review and meta-analysis. *Virol J*. 23(1). PMID: 42850633.
 
-- Moran C et al. (2026). Hepatitis C: innovations in therapeutic interventions and elimination strategies.. *Expert Rev Gastroenterol Hepatol*. 20(8):701-719. PMID: 42596802.
+- Moran C et al. (2026). Hepatitis C: innovations in therapeutic interventions and elimination strategies. *Expert Rev Gastroenterol Hepatol*. 20(8):701-719. PMID: 42596802.

@@ -1,7 +1,7 @@
 ---
 title: CMC 골관절염
 created: 2026-09-25
-updated: 2026-11-24
+updated: 2026-12-26
 status: 완결
 출처:
   - "MSD 매뉴얼 (전문가용)"
@@ -25,9 +25,9 @@ tags:
 # 🖐️ [[CMC 골관절염]] (First Carpometacarpal Osteoarthritis / Rhizarthrosis)
 
 > **핵심 3줄 요약 (Key Summary)**:
-> - 📍 병소 부위 & 해부·병태생리: 엄지손가락 기저부의 **제1 수근중수관절(First CMC / Trapeziometacarpal, TMA joint)**에서 대능형골(Trapezium)과 제1중수골 기저부 사이의 안장 관절(Saddle joint) 연골 마모, 전사선인대(AOL / Beak ligament)의 이완 및 중수골 기저부의 배요측 아탈구로 발생하는 퇴행성 관절 질환.
+> - 📍 병소 부위 & 해부·병태생리: 엄지손가락 기저부의 **제1 수근중수관절(First CMC / Trapeziometacarpal, TMC joint)**에서 대능형골(Trapezium)과 제1중수골 기저부 사이의 안장 관절(Saddle joint) 연골 마모, 전사선인대(AOL / Beak ligament)의 이완 및 중수골 기저부의 배요측 아탈구로 발생하는 퇴행성 관절 질환.
 > - 🚩 전형적 임상 양상: 병뚜껑 돌리기, 열쇠 돌리기, 집게 집기(Pinch) 시 무지 기저부의 날카로운 통증, 관절 비대로 인한 엄지 뿌리의 각진 사각 변형(Squaring of hand), 파지력 및 핀치력의 현저한 감소.
-> - 🛠️ 핵심 감별 검사 & 한·양방 다각적 치료 전략: Grind Test(연삭 검사), 휠 견인 검사, Eaton-Littler X-ray 병기 분류. [[양계]](LI5)·[[태연]](LU9)·[[합곡]](LI4) 관절강 전침, 소염·신바로 약침 수력박리, 수근중수관절 견인 추나 및 무지 대립 안정화 부목(Thumb spica splint).
+> - 🛠️ 핵심 감별 검사 & 한·양방 다각적 치료 전략: Grind Test(연삭 검사), 견인-전위 검사(Traction-Shift Test), Eaton-Littler X-ray 병기 분류. 양계(LI5)·태연(LU9)·[[합곡(LI4)]] 관절강 전침, 소염·신바로 약침 수력박리, 수근중수관절 견인 추나 및 무지 대립 안정화 부목(Thumb spica splint).
 > - <font color="#fa7e7e">⚠️ 응급 의뢰 레드플래그: 제1중수골 기저부의 완전 탈구, 관절 간격의 완전 소실 및 극심한 골 파괴로 인한 핀치 불능(Eaton Stage 4) $\rightarrow$ 대능형골 절제술(Trapeziectomy) 또는 관절 성형술 정형외과 의뢰.</font>
 
 ---
@@ -47,8 +47,9 @@ tags:
 
 ## 1. 질환 개요 & 해부학적 병태생리
 
-![[CMC골관절염_01_Xray_수근중수관절아탈구.png|480]]
-> [그림 1: ① 질환/병태생리 영상 — 제1 수근중수관절(CMC) 골관절염 X-ray] 대능형골-제1중수골 관절강 협착, 연골하 골경화증 및 제1중수골 기저부의 배요측(Dorsoradial) 아탈구 소견.
+![[CMC골관절염_01_영상소견_EatonLittler3_4기_Xray및CT.jpg|480]]
+> [그림 1: ① 영상 병태(X-ray·CT) — Eaton-Littler 3~4기 제1 수근중수관절(TMC) 골관절염의 관절강 소실·골극·배요측 아탈구 전후면(A)·사면(B) X-ray 및 CT(C, D) — 출처: Europe PMC (PMC13760022) — Evaluation of Early Outcomes of Trapeziectomy With Suture-Button Suspensionplasty and Palmaris Longus Zig-Zag Augmentati. Cureus (2026) (CC BY)]
+> 출처: https://pmc.ncbi.nlm.nih.gov/articles/PMC13760022/
 
 * **질환 정의 및 개념**:
   * 제1 수근중수관절 골관절염(First CMC Joint Osteoarthritis), 일명 **근위무지관절염(Rhizarthrosis)**은 엄지손가락 기저부 안장 관절의 퇴행성 마모로 인해 통증, 변형 및 기능 장애를 초래하는 상지 최다빈도 골관절염 중 하나이다.
@@ -65,8 +66,13 @@ tags:
 
 ## 2. 병태생리 메커니즘 & 생체역학적 악순환 네트워크
 
-![[수근부_신전건_구획_해부도해_Wrist_extensor_compartments.png|500]]
-> [그림 2: ② 관련 해부 구조물 — 엄지 기저부 및 제1신전구획 해부도] CMC 관절 주변을 주행하는 단무지신근, 장무지외전근 및 장모지굴근과의 생체역학적 상호작용.
+![[수근부_신전건_구획_해부도해_Wrist_extensor_compartments.png|450]]
+> [그림 2: ② 관련 해부 구조물 — 손목 배측 신전건 6개 구획(1~6번 번호 표기) 및 제1 CMC 관절 배요측을 지나는 제1구획(장무지외전근·단무지신근) 주행 해부도 — 출처: Wikimedia Commons — File:Wrist_extensor_compartments_(numbered).PNG (Public domain)]
+> 출처: https://commons.wikimedia.org/wiki/File:Wrist_extensor_compartments_(numbered).PNG
+
+![[CMC골관절염_02_영상병태_제1수근중수관절골관절염_관상MRI.jpg|480]]
+> [그림 3: ② 영상 병태(MRI) — 제1 수근중수관절의 심한 연골 소실, 관절강 협착 및 연골하 골수부종(노란 점선 원)을 보여주는 좌측 손목 관상면 MRI — 출처: Europe PMC (PMC13840296) — Pulsed Radiofrequency Neuromodulation of the Anterior Interosseous Nerve for Pain Control in Trapeziometacarpal Osteoart. Cureus (2026) (CC BY)]
+> 출처: https://pmc.ncbi.nlm.nih.gov/articles/PMC13840296/
 
 ```mermaid
 graph TD
@@ -88,7 +94,8 @@ graph TD
 ## 3. 임상 증상 & 이학적 검사(Physical Exam) 알고리즘
 
 ![[CMC골관절염_03_영상의학_제1수근중수관절_심한아탈구_방사선소견.jpg|450]]
-> [그림 3: ③ 단순 방사선 Eaton-Littler 3~4기 소견 — 제1 수근중수관절(TMC)의 고도 관절강 협착 및 뚜렷한 배요측 아탈구] 척골-요골-중수골 복합 배열에서 대능형골과 맞물린 제1중수골 기저부의 심한 외측 전위 소견 — Wikimedia Commons / Projectional Radiography
+> [그림 4: ③ 단순 방사선 Eaton-Littler 3~4기 소견 — 대능형골과 맞물린 제1중수골 기저부의 고도 관절강 협착, 연골하 골경화 및 배요측 아탈구 단순 방사선 소견 — 출처: Wikimedia Commons — File:Trapeziometacarpal_osteoarthritis_with_subluxation.jpg (CC0)]
+> 출처: https://commons.wikimedia.org/wiki/File:Trapeziometacarpal_osteoarthritis_with_subluxation.jpg
 
 ### 1) 주요 임상 증상
 * **활동 시 악화되는 기저부 통증**:
@@ -101,7 +108,7 @@ graph TD
 ### 2) 단계별 이학적 검사법
 * **1단계: CMC 연삭 검사 (Grind Test)**:
   * 검사자가 환자의 제1중수골을 잡고 대능형골을 향해 축성 압박(Axial compression)을 가하면서 비틀며 회전 $\rightarrow$ 마찰음(Crepitus)과 통증 발생 시 양성.
-* **2단계: 휠 견인 검사 (Traction-Shift Test)**:
+* **2단계: 견인-전위 검사 (Traction-Shift Test)**:
   * 중수골 기저부를 잡고 전후로 흔들었을 때 인대 이완으로 인한 관절 유동성과 아탈구 평가.
 * **3단계: 단순 방사선 Eaton-Littler 병기 판정**:
   * 1기: 관절 간격 정상, 경미한 인대 이완.
@@ -115,9 +122,9 @@ graph TD
 
 | 감별 질환 | 호발 병소 및 조직 | 주요 통증 유발 동작 | 특징적 감별 포인트 |
 | :--- | :--- | :--- | :--- |
-| **[[CMC 골관절염]]** | 제1 수근중수관절(엄지 기저부) | 열쇠 돌리기, 병뚜껑 따기, 핀치 동작 | **Grind Test(+), 사각 변형**, X-ray 골극 |
-| **[[드퀘르벵 증후군]]** | 요골 경상돌기(제1신전구획 건초) | 엄지 척측 편위, 아기 안아 올리기 | **[[핀켈스타인 검사]](+)**, 건 주행로 압통 |
-| **[[수근관 증후군]]** | 수근관 내부 ([[정중신경]]) | 야간 손끝 저림, 1~3지 감각 이상 | Phalen(+), Tinel(+), 관절 운동통 없음 |
+| [[CMC 골관절염]] | 제1 수근중수관절(엄지 기저부) | 열쇠 돌리기, 병뚜껑 따기, 핀치 동작 | **Grind Test(+), 사각 변형**, X-ray 골극 |
+| [[드퀘르벵 건초염]] | 요골 경상돌기(제1신전구획 건초) | 엄지 척측 편위, 아기 안아 올리기 | [[Finkelstein test]](+), 건 주행로 압통 |
+| [[수근관 증후군]] | 수근관 내부 ([[정중신경]]) | 야간 손끝 저림, 1~3지 감각 이상 | Phalen(+), Tinel(+), 관절 운동통 없음 |
 | **주상골 골절 / 불유합** | 해부학적 코담배갑(Snuff box) 바닥 | 손 짚고 넘어짐 후 지속통 | Snuff box 직상 압통, X-ray 골절선 |
 | **방아쇠 수지 (Trigger Thumb)** | 무지 MCP 관절 장측 A1 도르래 | 엄지 굽혔다 펼 때 튕김 | A1 풀리 압통 결절, 탄발음(Clicking) |
 
@@ -125,13 +132,10 @@ graph TD
 
 ## 5. 한의 통합 치료 프로토콜 (침·약침·추나·한약)
 
-![[수부질환_05_수부침치료실사_수지침.jpg|480]]
-> [그림 4: ④ 한의 치료 술기 실사 — 손바닥 중앙부에 자침한 수부 침 치료 실사(제1 CMC 관절·양계·합곡 부위 자침 아님). — 출처: 한의 임상술기 · ⚠️ 원본 출처 재확인 필요]
-
 ### 1) 침구 치료 & 관절강 전침 요법
 * **핵심 선혈 혈위**:
-  * **국소 관절 혈위**: 제1 CMC 관절 틈새(양계혈 전하방 대능형골 관절면), [[양계]](LI5), [[태연]](LU9), [[어제]](LU10), [[합곡]](LI4).
-  * **근막 혈위**: [[수삼리]](LI10), [[곡지]](LI11), [[열결]](LU7).
+  * **국소 관절 혈위**: 제1 CMC 관절 틈새(양계혈 전하방 대능형골 관절면), 양계(LI5), 태연(LU9), 어제(LU10), [[합곡(LI4)]].
+  * **근막 혈위**: 수삼리(LI10), [[곡지(LI11)]], 열결(LU7).
 * **2Hz 관절강 전침**:
   * 제1 CMC 관절 전후 관절낭에 0.25×30mm 침을 자입하고 2Hz 저주파 통전을 15분간 시행하여 염증성 사이토카인(IL-1beta, TNF-alpha)을 억제하고 관절액 순환을 유도.
 
@@ -145,13 +149,17 @@ graph TD
   * 시술자가 한 손으로 대능형골을 단단히 고정하고 다른 손으로 제1중수골을 잡고 장축 방향으로 부드럽게 견인하면서, 배요측으로 아탈구된 중수골 기저부를 장측(Palmar)으로 밀어 넣는 관절 정복 가동술 적용.
 
 ### 4) 한약물 요법 (변증 시치)
-* **간신휴허·골비형(骨痺型)**: 만성 골극 형성, 조조강직, 고령 $\rightarrow$ [[독활기생탕]](獨活寄生湯), [[삼기음]](三痺飮).
-* **기체어혈형(氣滯瘀血型)**: 집게 동작 시 극심한 자통 $\rightarrow$ [[당귀수산]](當歸鬚散), [[활혈통기산]](活血通氣散).
+* **간신휴허·골비형(骨痺型)**: 만성 골극 형성, 조조강직, 고령 $\rightarrow$ [[독활기생탕]](獨活寄生湯), 삼기음(三痺飮).
+* **기체어혈형(氣滯瘀血型)**: 집게 동작 시 극심한 자통 $\rightarrow$ [[당귀수산]](當歸鬚散), 활혈통기산(活血通氣散).
 * **풍한습비형(風寒濕痺型)**: 찬물에 닿으면 관절 쑤심 $\rightarrow$ [[대강활탕]](大羌活湯), [[오적산]](五積散).
 
 ---
 
 ## 6. 양방 치료 & 병용·의뢰 기준 (Conventional Treatment & Referral)
+
+![[CMC골관절염_06_수술치료_대능형골절제및현수성형술_Xray.jpg|480]]
+> [그림 5: ⑤ 수술 추적 영상 — 말기(Eaton 3~4기) 수술 의뢰 후 대능형골 절제술 및 봉합-단추 현수성형술(Suture-button suspensionplasty) 2개월 추적 X-ray — 출처: Europe PMC (PMC13760022) — Evaluation of Early Outcomes of Trapeziectomy With Suture-Button Suspensionplasty and Palmaris Longus Zig-Zag Augmentati. Cureus (2026) (CC BY)]
+> 출처: https://pmc.ncbi.nlm.nih.gov/articles/PMC13760022/
 
 * **보존적 치료 및 스플린트**:
   * **무지 스피카 부목 (Thumb Spica Splint)**: CMC 관절과 MCP 관절을 30도 외전위로 고정하여 관절 부하를 경감(야간 착용 및 작업 시 착용).
@@ -169,11 +177,9 @@ graph TD
 
 ## 7. 재활 운동 & 생활습관 티칭 가이드
 
-![[CMC골관절염_07_무지대립스플린트.png|450]]
-> [그림 5: ⑤ 재활 보조기 — 무지 수근중수관절 고정 스플린트(Thumb Spica Splint)] 제1 CMC 관절의 배측 탈구를 방지하고 집기 동작 시 관절면 부하를 분산시키는 보호대.
-
-![[손목과사용증후군_07_수부스트레칭.jpg|480]]
-> [그림 6: ⑥ 재활 운동 — 손바닥을 펴 손가락을 벌린 채 바닥에 짚는 수부 스트레칭 실사(엄지 C-Grip 무지 외재근 운동 아님). — 출처: 한의 임상재활 · ⚠️ 슬롯 재조달 대상]
+![[CMC골관절염_07_임상알고리즘_제1CMC인공관절평가및재활단계.jpg|480]]
+> [그림 6: ⑥ 치료·재활 관리 도표 — 제1 수근중수관절(CMC) 골관절염의 환자 선별·영상 평가·관절 안정성 점검 및 술후 단계별 재활 관리 핵심 프로토콜 도표 — 출처: Europe PMC (PMC13853328) — The TOUCH CMC 1 Prosthesis: Indications, Technique, and Outcomes. Journal of hand surgery global online (2027) (CC BY)]
+> 출처: https://pmc.ncbi.nlm.nih.gov/articles/PMC13853328/
 
 ### 1) 엄지 첫째 물갈퀴 공간(First Web Space) 유지 운동
 * **C자형 쥐기 훈련 (C-Grip Exercise)**:
@@ -201,11 +207,11 @@ graph TD
 
 ## 9. 출처 및 학술 참고 문헌 (References)
 
-1. Ulusoy T, et al. Predictive factors affecting functional outcomes following conservative treatment in trapeziometacarpal osteoarthritis: A systematic review. *J Hand Ther*. 2026;39(3):345-356. [PMID: 41500919](https://pubmed.ncbi.nlm.nih.gov/41500919/)
+1. Ulusoy T, Ayhan Kuru C. Predictive factors affecting functional outcomes following conservative treatment in trapeziometacarpal osteoarthritis: A systematic review. *J Hand Ther*. 2026;39(3):674-682. [PMID: 41500919](https://pubmed.ncbi.nlm.nih.gov/41500919/)
    - [연구 요약]: 제1 수근중수관절(CMC) 골관절염 환자에서 보존적 치료(스플린트, 물리치료, 운동 요법) 후 기능적 회복에 영향을 미치는 생체역학적 예측 인자 체계적 문헌고찰.
 2. Baljer B, et al. Surgery for thumb (trapeziometacarpal joint) osteoarthritis. *Cochrane Database Syst Rev*. 2026;5(5):CD004631. [PMID: 42206643](https://pubmed.ncbi.nlm.nih.gov/42206643/)
    - [연구 요약]: 무지 수근중수관절염에 대한 다양한 수술적 기법(대능형골 절제술, 인대 재건술, 인공관절 치환술)의 장단기 임상 효과와 합병증을 분석한 코크란 메타분석.
-3. Kimura H, et al. Common Fascial Abnormalities in Five Thumb Pain Conditions: A Fifteen-Point Ultrasound-Guided Fascia Hydrorelease Clinical Protocol. *J Funct Morphol Kinesiol*. 2026;11(3):142. [PMID: 42647349](https://pubmed.ncbi.nlm.nih.gov/42647349/)
+3. Kimura H, et al. Common Fascial Abnormalities in Five Thumb Pain Conditions: A Fifteen-Point Ultrasound-Guided Fascia Hydrorelease Clinical Protocol. *J Funct Morphol Kinesiol*. 2026;11(3):308. [PMID: 42647349](https://pubmed.ncbi.nlm.nih.gov/42647349/)
    - [연구 요약]: CMC 관절염을 포함한 5대 무지 통증 질환에서 초음파 유도하 근막 수력박리술(Fascia Hydrorelease)의 임상적 유효성 및 인대-근막 유착 완화 기전 검증.
 ---
 ## 📎 개념 학습 보충 (2026-10-13 논문 연계)
