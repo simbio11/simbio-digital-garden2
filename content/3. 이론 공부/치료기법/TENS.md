@@ -1,7 +1,7 @@
 ---
 title: TENS
 created: 2026-09-18
-updated: 2026-12-18
+updated: 2026-12-28
 tags:
   - 이론
   - 치료기법
@@ -89,3 +89,10 @@ tags:
 - 관련: [[섬유근육통]] · [[움직임 유발 통증]] · [[관문조절설]] · [[하행성 통증억제계]] · [[전침]] · [[군집 무작위배정 임상시험]] · [[2026-12-18_신경계통증의학_심층리뷰]] 3번
 - 출처: Dailey DL, Vance CGT, Van Gorp BJ, et al. (2026). Transcutaneous Electrical Nerve Stimulation and Pain With Movement in People With Fibromyalgia: A Cluster Randomized Clinical Trial. *JAMA Netw Open*. 9(3):e262450. [PubMed PMID: 41893844](https://pubmed.ncbi.nlm.nih.gov/41893844/) | [DOI: 10.1001/jamanetworkopen.2026.2450](https://doi.org/10.1001/jamanetworkopen.2026.2450)
   - [연구 요약] 섬유근육통 384명에서 상·하부 등 2–125 Hz 변조파 TENS의 최소 유효 용량(월 1,600분)과 용량-반응 관계를 입증한 군집 RCT.
+
+---
+
+## 📎 개념 학습 보충 (2026-12-28 논문 연계)
+
+- **만성 비특이 요통에서 TENS 단독(가짜 도수 병행) vs 횡격막 근막이완술 병행 비교 (Yekta et al., *Sci Rep* 2026, PMID 42248964)**: L4–L5 극간 양측 외측 2~3 cm([[척추기립근]] 표적)에 100 Hz·200 µs 감각 역치 강도로 회당 20분 × 3회기 시행 시, TENS+가짜 도수 단독군에서는 [[시각아날로그척도(VAS)]] 변화가 비유의(−0.49 cm, p=0.14)였으나 [[횡격막]] [[근막이완술]]을 병행한 군은 −2.03 cm(p<0.001)로 [[MCID]]를 크게 초과했다. 이는 만성 [[요통]]에서 표재 [[관문조절설]] 전기치료 단독의 한계와 심부 호흡·근막 수기 병행의 시너지를 보여준다.
+- **관련 개념**: [[근막이완술]] · [[횡격막]] · [[요통]] · [[샴 대조군]] · [[관문조절설]] · [[2026-12-28_근골격계-척추관절_개념학습]]
