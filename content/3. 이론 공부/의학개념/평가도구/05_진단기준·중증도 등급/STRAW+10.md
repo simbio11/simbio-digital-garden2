@@ -69,3 +69,17 @@ category: 평가도구
 ## 6. 함께 보기
 
 - [[폐경전후증후군]] · [[조기 폐경]] · [[혈관운동 증상]] · [[MRS]] · [[MENQOL]] · [[KNDy 뉴런]] · [[FSH]] · [[AMH]] · [[에스트라디올]] · [[난소]] · [[시상하부]]
+
+## 7. 출처 및 참고문헌
+- Harlow SD, Gass M, Hall JE, et al. (2012). Executive summary of the Stages of Reproductive Aging Workshop + 10: addressing the unfinished agenda of staging reproductive aging. *J Clin Endocrinol Metab*. 97(4):1159-68. [PMID 22344196](https://pubmed.ncbi.nlm.nih.gov/22344196/)
+  - 대응 근거: STRAW+10 국제 합의문 정본(–5~+2단계 정의, 월경 주기 7일 이상 변동·60일 이상 무월경 주기준, FSH >25 IU/L·AMH·inhibin B·AFC 보조지표 및 적용 한계).
+- Soules MR, Sherman S, Parrott E, et al. (2001). Executive summary: Stages of Reproductive Aging Workshop (STRAW). *Fertil Steril*. 76(5):874-8. [PMID 11704104](https://pubmed.ncbi.nlm.nih.gov/11704104/)
+  - 대응 근거: STRAW+10 개정의 모태가 된 2001년 최초 생식노화 단계 분류 합의문.
+- Harlow SD, Mitchell ES, Crawford S, et al. (2008). The ReSTAGE Collaboration: defining optimal bleeding criteria for onset of early menopausal transition. *Fertil Steril*. 89(1):129-40. [PMID 17681300](https://pubmed.ncbi.nlm.nih.gov/17681300/)
+  - 대응 근거: 조기 폐경이행기 진입 표지인 '연속 월경 주기 길이 7일 이상 변동' 출혈 기준을 다기관 코호트로 검증한 ReSTAGE 연구.
+- Davis SR, Lambrinoudaki I, Lumsden M, et al. (2015). Menopause. *Nat Rev Dis Primers*. 1:15004. [PMID 27188659](https://pubmed.ncbi.nlm.nih.gov/27188659/)
+  - 대응 근거: 폐경이행기~폐경후 내분비 변화(FSH 변동 및 에스트라디올 저하), 혈관운동 증상 경과 및 조기 폐경 감별 종설.
+- Santoro N, Roeca C, Peters BA, et al. (2021). The Menopause Transition: Signs, Symptoms, and Management Options. *J Clin Endocrinol Metab*. 106(1):1-15. [PMID 33095879](https://pubmed.ncbi.nlm.nih.gov/33095879/)
+  - 대응 근거: STRAW+10 단계별 증상 발현(조기 폐경후 혈관운동 증상 최고조) 및 호르몬·비호르몬 치료 결정 원칙.
+- Wang HX, Yu XT, Hu J, et al. (2025). Electroacupuncture for hot flashes in early menopause: A randomized sham-controlled trial. *J Integr Med*. 23(5):519-527. [PMID 40846522](https://pubmed.ncbi.nlm.nih.gov/40846522/)
+  - 대응 근거: STRAW+10 조기 폐경후(+1) 기준을 임상시험 등록 대상으로 적용한 전침 샴대조 RCT.

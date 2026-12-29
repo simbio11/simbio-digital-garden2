@@ -1,7 +1,7 @@
 ---
 title: Kaltenborn 관절가동술
 created: 2026-10-13
-updated: 2026-10-13
+updated: 2026-12-29
 tags:
   - 이론
   - 개념사전
@@ -108,3 +108,9 @@ category: 치료기법
 2. **편측 Kaltenborn 관절가동술의 반대측 감각·운동 효과(2차 분석)**: Villafañe JH et al. (2014). Contralateral sensory and motor effects of unilateral kaltenborn mobilization in patients with thumb carpometacarpal osteoarthritis: a secondary analysis. *J Phys Ther Sci*. 26(6):807-12. [PMID 25013272](https://pubmed.ncbi.nlm.nih.gov/25013272/)
 3. **동결견(유착성 관절낭염)에서 Kaltenborn 가동술의 가동범위·통증·기능 개선 RCT**: Hammad SM et al. (2019). Comparing the effectiveness of kaltenborn mobilization with thermotherapy versus kaltenborn mobilization alone in patients with frozen shoulder [adhesive capsulitis]: A randomized control trial. *J Pak Med Assoc*. 69(10):1421-1424. [PMID 31622290](https://pubmed.ncbi.nlm.nih.gov/31622290/) · Pattnaik S et al. (2023). Comparison of Kaltenborn mobilization technique and muscle energy technique on range of motion, pain and function in subjects with chronic shoulder adhesive capsulitis. *Hong Kong Physiother J*. 43(2):149-159. [PMID 37583922](https://pubmed.ncbi.nlm.nih.gov/37583922/)
 4. **Kaltenborn-Evjenth 개념, 요철 법칙(Convex-Concave Rule) 및 I~III 등급 체계 원전**: Kaltenborn FM (2011). *Manual Mobilization of the Joints: The Extremities* (Vol. 1, 7th ed.). Orthopedic Physical Therapy Products (OPTP).
+
+---
+## 📎 개념 학습 보충 (2026-12-29 논문 연계)
+- **연계 논문**: 2026-12-29 심층리뷰 2번 — [[유착성 관절낭염]] [[관절낭 수압팽창술]]+매일 30분 가정 스트레칭 RCT (*JOSR* 2026, PMID 42947148).
+- **핵심 보충**: [[유착성 관절낭염]]에서 수압팽창술이 관절낭 신장의 '기계적 창'을 열어 장기 ROM 회복을 이끌었듯, 비스테로이드 한의·도수 현장에서는 견관절 하방·후방 활주(Grade III 신장) [[Kaltenborn 관절가동술]]로 관절낭을 이완한 직후 하루 30분(5분×4회+취침 전 10분) 분할 가정 스트레칭을 결합하면 실전 통합 프로토콜로 활용할 수 있다.
+- **관련 노트**: [[유착성 관절낭염]] · [[관절낭 수압팽창술]] · [[Maitland 관절가동술]] · [[2026-12-29_근골격계-사지말초_개념학습]]

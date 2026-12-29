@@ -84,3 +84,15 @@ graph TD
 ## 5. 함께 보기
 - [[인슐린]] · [[PI3K-Akt 경로]] · [[GLUT4]] · [[AMPK]] · [[인슐린 저항성]] · [[제2형 당뇨병]] · [[진세노사이드]] · [[홍삼]] · [[경구포도당부하검사]]
 - 관련 논문: [[2026-10-10_대사노인질환_심층리뷰]] 1번 · [[2026-10-10_대사노인질환_개념학습]]
+
+## 6. 출처 및 참고문헌
+- Sun XJ, Rothenberg P, Kahn CR, et al. (1991). Structure of the insulin receptor substrate IRS-1 defines a unique signal transduction protein. *Nature*. 352(6330):73-7. [PMID 1648180](https://pubmed.ncbi.nlm.nih.gov/1648180/)
+  - 대응 근거: IRS-1의 일차 구조 및 티로신 인산화 매개 인슐린 수용체 어댑터 단백질 개념을 확립한 원논문.
+- Copps KD, White MF (2012). Regulation of insulin sensitivity by serine/threonine phosphorylation of insulin receptor substrate proteins IRS1 and IRS2. *Diabetologia*. 55(10):2565-2582. [PMID 22869320](https://pubmed.ncbi.nlm.nih.gov/22869320/)
+  - 대응 근거: IRS-1의 PH·PTB 도메인 구조, 티로신 인산화→PI3K-Akt 신호전달 및 염증·유리지방산 유발 세린 인산화에 의한 인슐린 저항성 기전 종설.
+- Petersen MC, Shulman GI (2018). Mechanisms of Insulin Action and Insulin Resistance. *Physiol Rev*. 98(4):2133-2223. [PMID 30067154](https://pubmed.ncbi.nlm.nih.gov/30067154/)
+  - 대응 근거: 골격근·간·지방조직에서 IRS-1→PI3K-Akt→GLUT4 전위 및 제2형 당뇨병 말초 인슐린 저항성 분자 병태생리 종설.
+- Richter EA, Hargreaves M (2013). Exercise, GLUT4, and skeletal muscle glucose uptake. *Physiol Rev*. 93(3):993-1017. [PMID 23899560](https://pubmed.ncbi.nlm.nih.gov/23899560/)
+  - 대응 근거: 근수축 운동이 AMPK 경로를 통해 IRS-1/인슐린 신호와 독립적으로 GLUT4 전위와 포도당 흡수를 증가시키는 기전 종설.
+- Nam JS, Kim JG, Ahn CW, et al. (2026). Efficacy and safety of Korean red ginseng as adjunctive therapy in type 2 diabetes mellitus: a 12-week randomized, double-blind, placebo-controlled trial. *J Ginseng Res*. 50(4):101068. [PMID 42395024](https://pubmed.ncbi.nlm.nih.gov/42395024/)
+  - 대응 근거: 제2형 당뇨병 홍삼 보조요법 12주 RCT에서 진세노사이드의 IRS-1/Akt 신호 강화 기전(전임상 배경)을 고찰.

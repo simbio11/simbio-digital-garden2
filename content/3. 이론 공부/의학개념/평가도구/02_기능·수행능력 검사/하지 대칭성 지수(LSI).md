@@ -60,3 +60,17 @@ category: 평가도구
 ## 함께 보기
 
 - [[전방십자인대 재건술]] · [[전방십자인대]] · [[대퇴사두근]] · [[슬괵근]] · [[평형훈련]] · [[바이오피드백]] · [[고유수용감각]] · [[관절원성 근억제(AMI)]] · [[IKDC 주관적 슬관절 평가]] · [[MCID]] · [[퇴행성 슬관절염]] · [[반동점프(CMJ)]] · [[저항운동]] · [[1RM(최대반복)]] · [[2026-12-16_재활운동의학_개념학습]]
+
+## 출처 및 참고문헌
+- van Melick N, van Cingel RE, Brooijmans F, et al. (2016). Evidence-based clinical practice update: practice guidelines for anterior cruciate ligament rehabilitation based on a systematic review and multidisciplinary consensus. *Br J Sports Med*. 50(24):1506-1515. [PMID 27539507](https://pubmed.ncbi.nlm.nih.gov/27539507/)
+  - 대응 근거: ACL 재건술 후 단계별 근력·홉 검사 평가 및 스포츠 복귀 기준(LSI ≥90%, 피벗·접촉 스포츠 ≥90~100%) 다학제 진료지침.
+- Kotsifaki R, Korakakis V, King E, et al. (2023). Aspetar clinical practice guideline on rehabilitation after anterior cruciate ligament reconstruction. *Br J Sports Med*. 57(9):500-514. [PMID 36731908](https://pubmed.ncbi.nlm.nih.gov/36731908/)
+  - 대응 근거: ACL 재건술 후 등속성 근력·기능적 홉 검사·주관적 설문(IKDC 등)을 통합한 최신 재활 및 스포츠 복귀 임상진료지침.
+- Grindem H, Snyder-Mackler L, Moksnes H, et al. (2016). Simple decision rules can reduce reinjury risk by 84% after ACL reconstruction: the Delaware-Oslo ACL cohort study. *Br J Sports Med*. 50(13):804-8. [PMID 27162233](https://pubmed.ncbi.nlm.nih.gov/27162233/)
+  - 대응 근거: 대퇴사두근 근력 및 홉 검사 LSI ≥90% 등 복귀 기준 충족 시 슬관절 재손상 위험이 유의하게 감소함을 입증한 코호트 연구.
+- Wellsandt E, Failla MJ, Snyder-Mackler L (2017). Limb Symmetry Indexes Can Overestimate Knee Function After Anterior Cruciate Ligament Injury. *J Orthop Sports Phys Ther*. 47(5):334-338. [PMID 28355978](https://pubmed.ncbi.nlm.nih.gov/28355978/)
+  - 대응 근거: 수술 후 건측 탈훈련(detraining)으로 인해 LSI가 실제 슬관절 기능 회복을 과대평가할 수 있음을 입증한 연구.
+- Undheim MB, Cosgrave C, King E, et al. (2015). Isokinetic muscle strength and readiness to return to sport following anterior cruciate ligament reconstruction: is there an association? A systematic review and a protocol recommendation. *Br J Sports Med*. 49(20):1305-10. [PMID 26105017](https://pubmed.ncbi.nlm.nih.gov/26105017/)
+  - 대응 근거: ACL 재건술 후 등속성 근력검사(60°/s·180°/s) 및 H/Q 비율 평가 프로토콜을 검토한 체계적 고찰.
+- Ge X, Gao M, Suo L, et al. (2026). Effects of visual feedback balance training on muscle strength and balance ability in patients after anterior cruciate ligament reconstruction surgery. *BMC Musculoskelet Disord*. 27(1). [PMID 41998557](https://pubmed.ncbi.nlm.nih.gov/41998557/) | [DOI: 10.1186/s12891-026-09823-9](https://doi.org/10.1186/s12891-026-09823-9)
+  - 대응 근거: 자가 슬괵근 건 이식 ACLR 환자에서 60°/s·180°/s Qc·Hc LSI 회복에 대한 시각 피드백 평형훈련 효과를 입증한 RCT.

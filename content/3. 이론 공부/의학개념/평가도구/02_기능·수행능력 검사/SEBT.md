@@ -1,7 +1,7 @@
 ---
 title: SEBT
 created: 2026-09-29
-updated: 2026-09-29
+updated: 2026-12-29
 tags:
   - 이론
   - 개념사전
@@ -117,3 +117,9 @@ category: 평가도구
 3. **외측 발목 염좌 환자에서의 SEBT 최소 검출 변화(MDC) 및 신뢰도**: Pierobon A et al. (2020). Minimal detectable change and reliability of the star excursion balance test in patients with lateral ankle sprain. *Physiother Res Int*. 25(4):e1850. [PMID 32458531](https://pubmed.ncbi.nlm.nih.gov/32458531/)
 4. **만성 발목 불안정성(CAI)에서 균형 훈련 및 Maitland 관절가동술의 SEBT 개선 효과**: McKeon PO et al. (2008). Balance training improves function and postural control in those with chronic ankle instability. *Med Sci Sports Exerc*. 40(10):1810-9. [PMID 18799992](https://pubmed.ncbi.nlm.nih.gov/18799992/) · Tang F et al. (2024). The effect of joint mobilization of Maitland on chronic ankle instability: A randomized trial. *Medicine (Baltimore)*. 103(32):e39100. [PMID 39121319](https://pubmed.ncbi.nlm.nih.gov/39121319/)
 5. **전방십자인대 재건술(ACLR) 후 혈류제한(BFR) 재활의 YBT 동적 균형 평가**: Zheng QY et al. (2026). Blood flow restriction as an adjunct during mid-stage rehabilitation after ACL reconstruction: a randomized sham-controlled study. *BMC Musculoskelet Disord*. 27(1). [PMID 42092903](https://pubmed.ncbi.nlm.nih.gov/42092903/)
+
+---
+## 📎 개념 학습 보충 (2026-12-29 논문 연계)
+- **연계 논문**: 2026-12-29 심층리뷰 3번 — 기능적 [[만성 발목 불안정증]] 8주 [[고유수용성 신경근 촉진법(PNF)]] RCT (*Front Public Health* 2026, PMID 42718668, PP 61명).
+- **핵심 보충**: 다리길이 대비 %로 평가한 SEBT 전 8방향(전방·전외측·외측·후외측·후방·후내측·내측·전내측)에서 군×시간 상호작용이 모두 유의(p<0.05)했으며, **PNF군만 8방향 모두 유의하게 향상**(예: 후방 90.80→98.20%, p<0.001; 전내측 80.27→88.40%, p=0.012)된 반면 탄력밴드 근력+균형 대조군은 전 8방향 군내 유의 개선에 실패(p=0.270~0.550)했다.
+- **관련 노트**: [[고유수용성 신경근 촉진법(PNF)]] · [[만성 발목 불안정증]] · [[CAIT]] · [[2026-12-29_근골격계-사지말초_개념학습]]

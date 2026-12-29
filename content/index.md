@@ -28,9 +28,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,875</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">218,295</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+209</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,884</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">219,192</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+218</span></div>
 <div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,982</span></div>
 </div>
 <!-- SC:STATS:END -->
@@ -54,9 +54,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="65" data-folders="9" data-tags="243"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 65 · 📁 9 · 🏷️ 243</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="313"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 313</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1419" data-folders="51" data-tags="732"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1419 · 📁 51 · 🏷️ 732</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2800" data-folders="168" data-tags="1648"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2800 · 📁 168 · 🏷️ 1648</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="677" data-folders="134" data-tags="179"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 677 · 📁 134 · 🏷️ 179</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1193" data-folders="54" data-tags="492"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1193 · 📁 54 · 🏷️ 492</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2806" data-folders="168" data-tags="1650"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2806 · 📁 168 · 🏷️ 1650</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="678" data-folders="138" data-tags="179"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 678 · 📁 138 · 🏷️ 179</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1195" data-folders="54" data-tags="492"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1195 · 📁 54 · 🏷️ 492</span></span></span><span class="sc-go">→</span></a>
 </div>
 <!-- SC:GRID:END -->
 
@@ -65,14 +65,14 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
-- [[개원 리서치-2026-12-29|개원 리서치-2026-12-29]]<span class="sc-recent-d">2026-12-29</span>
-- [[주식 브리핑-2026-12-29|주식 브리핑-2026-12-29]]<span class="sc-recent-d">2026-12-29</span>
-- [[1주차_주식·매크로_주간_요약|1주차 주식·매크로 주간 요약]]<span class="sc-recent-d">2026-12-29</span>
-- [[복강내압(IAP)|복강내압(IAP)]]<span class="sc-recent-d">2026-12-28</span>
-- [[수도관주위회백질(PAG)|수도관주위회백질(PAG)]]<span class="sc-recent-d">2026-12-28</span>
-- [[PEG 통증 척도|PEG 통증 척도]]<span class="sc-recent-d">2026-12-28</span>
-- [[손끝-바닥 거리(FFT)|손끝-바닥 거리(FFT)]]<span class="sc-recent-d">2026-12-28</span>
-- [[옥스퍼드 무릎 점수(OKS)|옥스퍼드 무릎 점수(OKS)]]<span class="sc-recent-d">2026-12-28</span>
+- [[전반적 체감효과(GPE)|전반적 체감효과(GPE)]]<span class="sc-recent-d">2026-12-29</span>
+- [[30초 일어서기 검사(30s-CST)|30초 일어서기 검사(30s-CST)]]<span class="sc-recent-d">2026-12-29</span>
+- [[ASES 점수|ASES 점수]]<span class="sc-recent-d">2026-12-29</span>
+- [[STRICTOC 보고 지침|STRICTOC 보고 지침]]<span class="sc-recent-d">2026-12-29</span>
+- [[고유수용성 신경근 촉진법(PNF)|고유수용성 신경근 촉진법(PNF)]]<span class="sc-recent-d">2026-12-29</span>
+- [[관절낭 수압팽창술|관절낭 수압팽창술]]<span class="sc-recent-d">2026-12-29</span>
+- [[2026-12-29_근골격계-사지말초_개념학습|2026-12-29_근골격계-사지말초_개념학습]]<span class="sc-recent-d">2026-12-29</span>
+- [[2026-12-29_근골격계-사지말초_심층리뷰|근골격계-사지말초 심층리뷰]]<span class="sc-recent-d">2026-12-29</span>
 
 </div>
 <!-- SC:RECENT:END -->

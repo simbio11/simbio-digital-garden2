@@ -1,7 +1,7 @@
 ---
 title: Constant-Murley 점수
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-29
 tags:
   - 이론
   - 개념사전
@@ -80,3 +80,9 @@ aliases:
 - Kanto K, Lähdeoja T, Paavola M, et al. Minimal important difference and patient acceptable symptom state for pain, Constant-Murley score and Simple Shoulder Test in patients with subacromial pain syndrome. BMC Med Res Methodol. 2021;21(1):45. [PMID: 33676417](https://pubmed.ncbi.nlm.nih.gov/33676417/)
 - Hesseling B, Perry SIB, Hoelen MA, et al. The Dutch patient-based Constant Murley score cannot be used interchangeably with the clinician-based Constant Murley score. J Shoulder Elb Arthroplast. 2026;3:100034. [PMID: 42291510](https://pubmed.ncbi.nlm.nih.gov/42291510/)
 - Yan Z, Cui Y, Zhang K, et al. A randomized controlled trial of brachial plexus block manipulation versus steroid injection in conscious patients for moderate to severe shoulder stiffness. BMC Musculoskelet Disord. 2026;27(1). [PMID: 42472794](https://pubmed.ncbi.nlm.nih.gov/42472794/)
+
+---
+## 📎 개념 학습 보충 (2026-12-29 논문 연계)
+- **연계 논문**: 2026-12-29 심층리뷰 2번 — [[유착성 관절낭염]] 20 mL [[관절낭 수압팽창술]] RCT (*JOSR* 2026, PMID 42947148, PP 50명).
+- **핵심 보충**: MCID 10.1점 기준으로 7주(+5.28, p<0.001)→3개월(+7.72)→6개월(+9.81, 최종 63.8±7.4 vs 57.7±8.6, p=0.011)까지 수압팽창 병용군의 우위가 커졌으며, 특히 **6개월 MCID 초과 달성률이 92.3%(24/26) vs 50.0%(12/24)(p<0.001, 추정 [[NNT]] ≈2.4)**로 [[ASES 점수]]와 함께 강한 객관적 기능 우월성을 입증했다.
+- **관련 노트**: [[ASES 점수]] · [[관절낭 수압팽창술]] · [[유착성 관절낭염]] · [[관절가동범위]] · [[2026-12-29_근골격계-사지말초_개념학습]]
