@@ -1,7 +1,7 @@
 ---
 title: VO2peak
 created: 2026-09-12
-updated: 2026-11-15
+updated: 2026-12-30
 tags:
   - 이론
   - 개념사전
@@ -61,3 +61,9 @@ category: 평가도구
    - **핵심 요약**: 비만·허약 노인에서 집중 생활습관 중재가 최대산소섭취량과 6분 보행거리를 유의하게 높였으며 메트포르민 추가 효과는 없음을 보고한 무작위 대조시험이다.
 2. Chen S, et al. (2026). Effect of Nordic Walking on Anthropometrics, Glycemia, and Lipid Profile in Adults With Prediabetes or Diabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. *J Diabetes Res*. [PMID: 41523744](https://pubmed.ncbi.nlm.nih.gov/41523744/)
    - **핵심 요약**: 당뇨병 및 당뇨병전단계 성인에서 노르딕 워킹의 유산소 심폐체력 개선과 혈당·대사 지표 변화를 분석한 메타분석이다.
+
+---
+## 📎 개념 학습 보충 (2026-12-30 논문 연계)
+- **연계 논문**: [[뇌졸중]] [[편마비]] 8주 [[기능적 전기자극]](FES) 보조 사이클링 2기관 RCT (*J Neuroeng Rehabil* 2026;23(1):367, [PubMed PMID: 43218520](https://pubmed.ncbi.nlm.nih.gov/43218520/) · [[2026-12-30_재활운동의학_심층리뷰]] 3번)
+- **핵심 보충**: [[뇌졸중]] 편마비 31명에서 8주 FES 사이클링군은 비자극 대조군 대비 [[VO2peak]]을 **16.8→21.32 mL/min/kg(+27%)** vs **15.8→17.7 mL/min/kg(+12%)**로 유의하게 더 높였다(상호작용 P=0.038, ηp²=0.140). 최대출력(W)은 군간차가 없었는데 [[VO2peak]]만 크게 벌어진 해리는 자극된 마비측 [[대퇴사두근]]의 [[미토콘드리아]] 산화능과 말초 산소 추출 적응을 시사한다.
+- **관련 개념**: [[기능적 전기자극]] · [[뇌졸중]] · [[미토콘드리아]] · [[대퇴사두근]] · [[2026-12-30_재활운동의학_개념학습]]

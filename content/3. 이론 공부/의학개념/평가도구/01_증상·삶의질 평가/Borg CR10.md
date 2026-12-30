@@ -1,7 +1,7 @@
 ---
 title: Borg CR10
 created: 2026-09-12
-updated: 2026-11-15
+updated: 2026-12-30
 tags:
   - 이론
   - 개념사전
@@ -75,3 +75,9 @@ category: 평가도구
    - **핵심 요약**: 근감소증 노인 가정형 복합운동에서 6~20 Borg RPE 12~14 기준과 4주 단위 단계 조정을 적용한 무작위 대조시험이다.
 5. Danilovich M, et al. (2026). A high intensity vs. casual speed walking intervention to reverse frailty among older adults: a cluster randomized controlled trial. *PLoS One*. 21(9):e0357605. [PMID: 42814673](https://pubmed.ncbi.nlm.nih.gov/42814673/)
    - **핵심 요약**: 베타차단제 복용 비율이 높은 허약 노인에서 심박수 기준을 보완하는 강도 지표로 Borg 6~20 RPE(13~15)를 활용한 군집 무작위 대조시험이다.
+
+---
+## 📎 개념 학습 보충 (2026-12-30 논문 2·3 통합 연계)
+- **연계 논문**: ① 만성 비특이적 [[요통]] F-IMT RCT (*BMC Musculoskelet Disord* 2026, [PubMed PMID: 43167724](https://pubmed.ncbi.nlm.nih.gov/43167724/)) ② [[뇌졸중]] [[편마비]] FES 사이클링 RCT (*J Neuroeng Rehabil* 2026, [PubMed PMID: 43218520](https://pubmed.ncbi.nlm.nih.gov/43218520/) · [[2026-12-30_재활운동의학_심층리뷰]])
+- **핵심 보충**: 재활운동 처방에서 [[Borg CR10]]은 **부하 진행과 안전 중단 게이트**로 동시에 쓰인다 — ① F-IMT 2단계에서는 경강도 2~3점에서 중등도 4~6점으로 흡기 부하를 진행했고 ② [[뇌졸중]] FES 사이클링에서는 **Borg <6/10이면 다음 회기 +10 W 증량, Borg >6/10이면 즉시 운동 중단**하는 안전 규칙으로 이상반응 0건을 달성했다.
+- **관련 개념**: [[흡기근 훈련]] · [[기능적 전기자극]] · [[요통]] · [[뇌졸중]] · [[2026-12-30_재활운동의학_개념학습]]
