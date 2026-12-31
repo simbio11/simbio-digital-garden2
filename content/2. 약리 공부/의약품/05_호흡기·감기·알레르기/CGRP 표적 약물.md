@@ -1,7 +1,7 @@
 ---
 title: CGRP 표적 약물
 created: 2026-09-04
-updated: 2026-12-25
+updated: 2026-12-31
 tags:
   - 약리/양방약
   - 편두통
@@ -32,6 +32,12 @@ category: 양방약
 
 ## 1. 약물 기본 정보 및 시판 제품 (Brand Identification)
 
+![[CGRP표적약물_01_아토게판트_화학구조식.png|400]]
+> [그림 1: 경구 CGRP 수용체 길항제 아토게판트(Atogepant, CID 72163100) 2차원 화학 구조식 — PubChem(NIH/NLM), Public Domain (원문: https://pubchem.ncbi.nlm.nih.gov/compound/72163100)]
+
+![[CGRP표적약물_01_리메게판트_화학구조식.png|400]]
+> [그림 2: 경구 구강붕해정 CGRP 수용체 길항제 리메게판트(Rimegepant, CID 51049968) 2차원 화학 구조식 — PubChem(NIH/NLM), Public Domain (원문: https://pubchem.ncbi.nlm.nih.gov/compound/51049968)]
+
 > [!abstract]+ 🧪 3D 약리 분자 구조 (Interactive 3D Viewer: Rimegepant CID 134689033)
 > <iframe src="https://molecule-viewer-rho.vercel.app/?cid=134689033" width="100%" height="450px" frameborder="0" allow="webgl" style="border-radius: 8px;"></iframe>
 
@@ -60,6 +66,9 @@ category: 양방약
 ---
 
 ## 2. 분자 약리 기전 및 작용 경로 (Mechanism of Action)
+
+![[CGRP표적약물_02_삼차신경혈관계_CGRP차단기전_도해.png|500]]
+> [그림 3: 삼차신경 중추·말초 말단에서의 CGRP 유리·혈관확장 및 CGRP 수용체 길항제·트립탄·NSAIDs 작용 표적 도해 — Wikimedia Commons (File:Antimigrain drug.png), CC BY 4.0 (원문: https://commons.wikimedia.org/wiki/File:Antimigrain_drug.png)]
 
 ```mermaid
 graph TD

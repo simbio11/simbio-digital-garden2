@@ -28,9 +28,9 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 
 <!-- SC:STATS:START -->
 <div class="sc-stats">
-<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,897</span></div>
-<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">220,275</span></div>
-<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+231</span></div>
+<div class="sc-stat"><span class="sc-stat-k">총 문서</span><span class="sc-stat-v">6,908</span></div>
+<div class="sc-stat"><span class="sc-stat-k">백링크</span><span class="sc-stat-v sc-stat-green">221,176</span></div>
+<div class="sc-stat"><span class="sc-stat-k">이번 달</span><span class="sc-stat-v sc-stat-amber">+242</span></div>
 <div class="sc-stat"><span class="sc-stat-k">태그</span><span class="sc-stat-v sc-stat-blue">2,987</span></div>
 </div>
 <!-- SC:STATS:END -->
@@ -53,10 +53,10 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <div class="sc-grid">
 <a class="sc-card" href="0.-기본의학-공부/00_기본의학_MOC" style="--c:var(--cat-exam)" data-files="65" data-folders="9" data-tags="243"><span class="sc-ico">🩺</span><span class="sc-txt"><span class="sc-name">기본의학</span><span class="sc-sub"><span class="sc-desc">레드플래그 · 응급 감별 · 소화기 · 신경계</span><span class="sc-count">📄 65 · 📁 9 · 🏷️ 243</span></span></span><span class="sc-go">→</span></a>
 <a class="sc-card" href="1.-근골격계-공부/00_근골격계_MOC" style="--c:var(--cat-muscle)" data-files="562" data-folders="46" data-tags="313"><span class="sc-ico">🦴</span><span class="sc-txt"><span class="sc-name">근골격계</span><span class="sc-sub"><span class="sc-desc">근육 · 골격 · 신경 · 이학적 검사 · 추나</span><span class="sc-count">📄 562 · 📁 46 · 🏷️ 313</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1422" data-folders="51" data-tags="735"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1422 · 📁 51 · 🏷️ 735</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2811" data-folders="168" data-tags="1652"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2811 · 📁 168 · 🏷️ 1652</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="681" data-folders="138" data-tags="180"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 681 · 📁 138 · 🏷️ 180</span></span></span><span class="sc-go">→</span></a>
-<a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1197" data-folders="54" data-tags="492"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1197 · 📁 54 · 🏷️ 492</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="2.-약리-공부/00_약리_공부_MOC" style="--c:var(--cat-herb)" data-files="1422" data-folders="51" data-tags="734"><span class="sc-ico">🌿</span><span class="sc-txt"><span class="sc-name">약리 공부</span><span class="sc-sub"><span class="sc-desc">본초 · 처방 · 약리성분 · 약침</span><span class="sc-count">📄 1422 · 📁 51 · 🏷️ 734</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="3.-이론-공부/00_이론_공부_MOC" style="--c:var(--cat-theory)" data-files="2818" data-folders="168" data-tags="1653"><span class="sc-ico">🧠</span><span class="sc-txt"><span class="sc-name">이론 공부</span><span class="sc-sub"><span class="sc-desc">경락 · 생리 · 질환 · 영양학</span><span class="sc-count">📄 2818 · 📁 168 · 🏷️ 1653</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="보고서/주식-브리핑" style="--c:var(--cat-formula)" data-files="683" data-folders="138" data-tags="180"><span class="sc-ico">📊</span><span class="sc-txt"><span class="sc-name">라이프 보고서</span><span class="sc-sub"><span class="sc-desc">주식 · 부동산 브리핑 · 일상 리서치</span><span class="sc-count">📄 683 · 📁 138 · 🏷️ 180</span></span></span><span class="sc-go">→</span></a>
+<a class="sc-card" href="5.-독서,-노트/00_독서_노트_moc" style="--c:var(--cat-books)" data-files="1199" data-folders="54" data-tags="492"><span class="sc-ico">📚</span><span class="sc-txt"><span class="sc-name">독서·노트</span><span class="sc-sub"><span class="sc-desc">강의록 · 논문 리뷰 · 독서 노트 · 여행</span><span class="sc-count">📄 1199 · 📁 54 · 🏷️ 492</span></span></span><span class="sc-go">→</span></a>
 </div>
 <!-- SC:GRID:END -->
 
@@ -65,14 +65,14 @@ description: 옵시디언 기반 개인 지식 베이스 — 의학·한의학·
 <!-- SC:RECENT:START -->
 <div class="sc-recent">
 
-- [[홍경천|홍경천]]<span class="sc-recent-d">2026-12-30</span>
-- [[로사빈|로사빈]]<span class="sc-recent-d">2026-12-30</span>
-- [[살리드로사이드|살리드로사이드]]<span class="sc-recent-d">2026-12-30</span>
-- [[미토콘드리아|미토콘드리아]]<span class="sc-recent-d">2026-12-30</span>
-- [[Luomajoki 요추 운동조절검사|Luomajoki 요추 운동조절검사]]<span class="sc-recent-d">2026-12-30</span>
-- [[McGill 코어 지구력 검사|McGill 코어 지구력 검사]]<span class="sc-recent-d">2026-12-30</span>
-- [[윙게이트 무산소 검사(WAnT-30)|윙게이트 무산소 검사(WAnT-30)]]<span class="sc-recent-d">2026-12-30</span>
-- [[기능적 전기자극|기능적 전기자극]]<span class="sc-recent-d">2026-12-30</span>
+- [[항콜린 부하|항콜린 부하]]<span class="sc-recent-d">2026-12-31</span>
+- [[HADS|HADS]]<span class="sc-recent-d">2026-12-31</span>
+- [[수면다원검사(PSG)|수면다원검사(PSG)]]<span class="sc-recent-d">2026-12-31</span>
+- [[무호흡-저호흡 지수(AHI)|무호흡-저호흡 지수(AHI)]]<span class="sc-recent-d">2026-12-31</span>
+- [[비기허(脾氣虛)|비기허(脾氣虛)]]<span class="sc-recent-d">2026-12-31</span>
+- [[수면제한요법|수면제한요법]]<span class="sc-recent-d">2026-12-31</span>
+- [[양압기(PAP)|양압기(PAP)]]<span class="sc-recent-d">2026-12-31</span>
+- [[2026-12-31_통합의학약리학_개념학습|2026-12-31 통합의학약리학 개념학습]]<span class="sc-recent-d">2026-12-31</span>
 
 </div>
 <!-- SC:RECENT:END -->
