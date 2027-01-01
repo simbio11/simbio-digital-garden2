@@ -1,7 +1,7 @@
 ---
 title: GAD-7
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 aliases:
   - Generalized Anxiety Disorder-7
   - 범불안장애 척도
@@ -82,3 +82,10 @@ category: 평가도구
   - 대응 근거: GAD-7의 변화 민감도와 MCID 4점을 산출.
 - Yu DJ, Tang HT, Fang H, et al. (2026). Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial. *JAMA Netw Open*. 9(12):e2649482. [PMID 43203478](https://pubmed.ncbi.nlm.nih.gov/43203478/) | [DOI: 10.1001/jamanetworkopen.2026.49482](https://doi.org/10.1001/jamanetworkopen.2026.49482)
   - 대응 근거: 3단계 한약 군집 RCT에서 GAD-7 구간(5~9점→10~14점→미반응)을 단계 배정 기준으로 사용.
+
+---
+## 📎 개념 학습 보충 (2027-01-01 논문 연계)
+
+- **연계 논문**: Li Z, et al. *Front Neurol* 2026;17:2055985 ([PMID 43246740](https://pubmed.ncbi.nlm.nih.gov/43246740/) · [[2027-01-01_신경계통증의학_심층리뷰]])
+- **평가 사례**: [[대상포진]] 연관 통증+[[불면증]] RCT(n=90)에서 양측 전두엽 [[tDCS]] 5회 추가군은 4주 차 GAD-7 불안 점수가 샴 대비 **1.49점** 유의하게 낮았다(p<0.001). 고령 대상포진 환자에서 발병 초기부터 수면([[PSQI]]/[[불면지수]])과 함께 GAD-7 불안을 필수 스크리닝하는 근거가 된다.
+- **연관 개념**: [[PHQ-9]] · [[tDCS]] · [[대상포진]] · [[2027-01-01_신경계통증의학_개념학습]]

@@ -1,7 +1,7 @@
 ---
 title: PSQI
 created: 2026-10-07
-updated: 2026-12-14
+updated: 2027-01-01
 tags:
   - 이론
   - 개념사전
@@ -78,3 +78,10 @@ category: 평가도구
   - 대응 근거: 폐경 초기 전침 샴 대조 RCT에서 6주·12주 PSQI 개선이 확인된 한의 임상 연계 사례.
 - Aytar A, Gülşen M, Özen S, et al. (2026). The impact of muscle energy technique and aromatherapy on pain, disability, and sleep quality in office workers with nonspecific neck pain: randomized controlled study. *Rev Assoc Med Bras (1992)*. 72(2):e20250942. [PMID 42018838](https://pubmed.ncbi.nlm.nih.gov/42018838/)
   - 대응 근거: 만성 비특이 경부통 3군 RCT에서 근에너지기법·아로마테라피 후 PSQI 변화 및 MCID 초과 개선 사례.
+
+---
+## 📎 개념 학습 보충 (2027-01-01 논문 연계)
+
+- **연계 논문**: Li Z, et al. *Front Neurol* 2026;17:2055985 ([PMID 43246740](https://pubmed.ncbi.nlm.nih.gov/43246740/) · [[2027-01-01_신경계통증의학_심층리뷰]])
+- **평가 사례**: [[대상포진]] 연관 통증+[[불면증]] RCT(n=90)에서 일차지표 4주 차 PSQI 총점은 활성 [[tDCS]]군 8.24 vs 샴군 10.34(조정 군간 차 **2.10점**, 95% CI 0.97–3.23, p<0.001, SMD 0.97)였다. 하위 영역 중 수면 시간(0.55)·수면 방해(0.54)·수면제 사용(0.27)·주간 기능장애(0.60)가 우월했으나, 기존 불면증 [[MCID]](2.5–2.7점) 대비 경계선이며 평균 8.24점으로 잔여 수면장애가 남아 임상 체감 해석에 신중함이 필요하다.
+- **연관 개념**: [[불면지수]] · [[불면증]] · [[tDCS]] · [[MCID]] · [[2027-01-01_신경계통증의학_개념학습]]

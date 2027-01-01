@@ -1,7 +1,7 @@
 ---
 title: PHQ-9
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 aliases:
   - Patient Health Questionnaire-9
   - 우울증 선별도구
@@ -83,3 +83,10 @@ category: 평가도구
   - 대응 근거: 변화 점수가 호전·불변·악화 군을 유의하게 구분(ES −1.33 / −0.21 / +0.47)해 반응·관해 추적의 민감도를 입증.
 - Yu DJ, Tang HT, Fang H, et al. (2026). Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial. *JAMA Netw Open*. 9(12):e2649482. [PMID 43203478](https://pubmed.ncbi.nlm.nih.gov/43203478/) | [DOI: 10.1001/jamanetworkopen.2026.49482](https://doi.org/10.1001/jamanetworkopen.2026.49482)
   - 대응 근거: 일차의료 3단계 한약 군집 RCT에서 PHQ-9 구간(5~9점→10~19점→미반응)을 단계 배정 기준으로 사용하고 9번 ≥1점·≥20점은 제외.
+
+---
+## 📎 개념 학습 보충 (2027-01-01 논문 연계)
+
+- **연계 논문**: Li Z, et al. *Front Neurol* 2026;17:2055985 ([PMID 43246740](https://pubmed.ncbi.nlm.nih.gov/43246740/) · [[2027-01-01_신경계통증의학_심층리뷰]])
+- **평가 사례**: [[대상포진]] 연관 통증+[[불면증]] RCT(n=90)에서 좌측 DLPFC(F3) 양극 / 우측 F4 음극 [[tDCS]] 5회 추가 시 4주 차 PHQ-9 우울 점수가 샴 대비 **1.25점** 유의하게 낮아(p<0.001) 통증·수면·정서 동반 개선을 확인했다.
+- **연관 개념**: [[GAD-7]] · [[tDCS]] · [[배외측전전두피질]] · [[2027-01-01_신경계통증의학_개념학습]]

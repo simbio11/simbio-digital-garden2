@@ -1,7 +1,7 @@
 ---
 title: 관절위치감각(JPS)
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2027-01-01
 aliases:
   - 관절위치감각
   - 관절위치재현검사
@@ -97,3 +97,10 @@ graph LR
 
 1. Li Z, et al. (2025). Effect of low-intensity resistance training at different levels of blood flow restriction on pain, proprioception and muscle strength in patients with knee osteoarthritis: a randomized controlled trial. *BMC Musculoskeletal Disorders*. 26(1):769. [PubMed PMID: 40781308](https://pubmed.ncbi.nlm.nih.gov/40781308/) | [DOI: 10.1186/s12891-025-09051-7](https://doi.org/10.1186/s12891-025-09051-7)
    - [연구 요약] 편측 퇴행성 슬관절염 성인 100명에서 30·50·80% AOP 혈류제한 저강도 저항운동을 8주간 비교한 RCT로, 80% AOP군이 60° 굴곡 관절위치감각(JPS) 절대오차 개선에서 전 군 대비 가장 큰 효과크기를 보였다.
+
+---
+## 📎 개념 학습 보충 (2027-01-01 논문 연계)
+
+- **연계 논문**: Shehab EW, et al. *J Musculoskelet Neuronal Interact* 2026;26(1):97-107 ([PMID 41764757](https://pubmed.ncbi.nlm.nih.gov/41764757/) · [[2027-01-01_신경계통증의학_개념학습]])
+- **경추 특화 확장**: 경추 4방향 CROM 복귀 오차인 [[경추 관절위치오류(JPE)]] 평가에서 8주 [[키네틱 컨트롤 재훈련(KCR)]] 추가군은 대조군 대비 굴곡(0.99° vs 2.15°)·신전(2.10° vs 5.31°)·우회전(1.95° vs 5.48°)·좌회전(1.86° vs 4.37°) 모두 절반 이하로 줄였으며(모두 p=0.0001), 회전 JPE가 통증 VAS와 직접 상관(r=0.44~0.54)함을 확인했다.
+- **연관 개념**: [[경추 관절위치오류(JPE)]] · [[고유수용감각]] · [[키네틱 컨트롤 재훈련(KCR)]] · [[2027-01-01_신경계통증의학_개념학습]]
