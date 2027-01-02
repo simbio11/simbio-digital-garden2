@@ -29,22 +29,10 @@ aliases:
 
 ---
 
-## 📌 목차
-1. [검사 기본 정보 & 진단 목적](#1-검사-기본-정보--진단-목적)
-2. [해부학적 기전 & 생리학적 원리](#2-해부학적-기전--생리학적-원리)
-3. [표준 시행 절차](#3-표준-시행-절차-step-by-step-clinical-protocol)
-4. [양성 반응 판정 기준](#4-양성-반응-판정-기준-diagnostic-criteria)
-5. [연관 검사군 비교 & 감별 알고리즘](#5-연관-검사군-비교--다단계-감별-알고리즘)
-6. [한의 임상 연계 & 의뢰 기준](#6-한의-임상-연계--의뢰-기준)
-7. [💡 진료실 핵심 필기 & 실전 팁](#7--진료실-핵심-필기--실전-임상-팁)
-8. [출처 및 학술 참고 문헌](#8-출처-및-학술-참고-문헌-references)
-
----
-
 ## 1. 검사 기본 정보 & 진단 목적
 
 ![[HINTS 검사_0.png|520]]
-> [그림 1: 수평 [[전정안구반사]] 회로 — 우측 두부 회전 시 우측 수평반고리관 흥분(적색) → [[전정신경]] → [[전정핵]] → 내측종속을 거쳐 좌측 [[외향신경]] 핵과 우측 [[동안신경]] 핵으로 전달되어, 우측 외직근과 좌측 내직근이 동시에 수축해 머리 반대 방향으로 안구가 고정된다. 편위검사는 이 회로의 상하 정렬(MLF) 이상을 본다 — 출처: Wikimedia Commons, File:Vestibulo-ocular reflex EN.svg (CC BY-SA 4.0)]
+> [그림 1: 수평 [[전정안구반사]] 회로 — 우측 두부 회전 시 우측 수평반고리관 흥분(적색) → [[전정신경]] → [[전정핵]] → 내측종속을 거쳐 좌측 [[외향신경]] 핵과 우측 [[동안신경]] 핵으로 전달되어, 좌측 외직근과 우측 내직근이 동시에 수축해 머리 반대 방향으로 안구가 고정된다. 편위검사는 이 회로의 상하 정렬(MLF) 이상을 본다 — 출처: Wikimedia Commons, File:Vestibulo-ocular reflex EN.svg (CC BY-SA 4.0)]
 
 | 항목 | 상세 내용 |
 | :--- | :--- |
@@ -94,9 +82,9 @@ graph TD
 
 ### 3) AICA 함정 — 구조적으로 피할 수 없는 사각지대
 
-AICA(전하소뇌동맥)는 미로와 뇌간 일부를 함께 공급한다. 따라서 AICA 경색은 말초(미로·전정신경)와 중추(뇌간)를 동시에 다칠 수 있고, 그 결과 두부충동이 말초성처럼 비정상으로 나온다. Tarnutzer 등(2023, PMID 37038843)의 메타분석에서 AICA 영역 병변의 HINTS 민감도는 84.0%였고, 두부충동 단독으로는 36.0%까지 떨어졌다. 청력(손가락 비비기)을 네 번째 축으로 붙인 HINTS+에서 95.7%로 회복된다. 이 함정 때문에 HINTS를 3요소로만 끝내지 말고 청력 확인을 반드시 붙인다.
+AICA(전하소뇌동맥)는 미로와 뇌간 일부를 함께 공급한다. 따라서 AICA 경색은 말초(미로·전정신경)와 중추(뇌간)를 동시에 다칠 수 있고, 그 결과 두부충동이 말초성처럼 비정상으로 나온다. Tarnutzer 등(2023)의 메타분석에서 AICA 영역 병변의 HINTS 민감도는 84.0%였고, 두부충동 단독으로는 36.0%까지 떨어졌다. 청력(손가락 비비기)을 네 번째 축으로 붙인 HINTS+에서 95.7%로 회복된다. 이 함정 때문에 HINTS를 3요소로만 끝내지 말고 청력 확인을 반드시 붙인다.
 
-더 나아가 AICA 경색이 미로에만 국한되면 국소 신경징후도 없고 MRI-DWI에도 병변이 안 나온다(Tarnutzer 등, 2025; PMID 40722316). 즉 "MRI 정상 + 말초 패턴"이라는 조합도 완전한 면죄부가 아니다. 이 경우 추적 청력검사와 30일 내 AICA 영역 경색 발생 여부로 사후 추정한다.
+더 나아가 AICA 경색이 미로에만 국한되면 국소 신경징후도 없고 MRI-DWI에도 병변이 안 나온다(Tarnutzer 등, 2025; Saber Tehrani 등, 2024). 즉 "MRI 정상 + 말초 패턴"이라는 조합도 완전한 면죄부가 아니다. 이 경우 추적 청력검사와 30일 내 AICA 영역 경색 발생 여부로 사후 추정한다.
 
 ---
 
@@ -149,7 +137,7 @@ graph TD
 ### Step 3: 두부충동검사 (Head Impulse)
 
 ![[HINTS 검사_5.jpg|520]]
-> [그림 6: Step 3-① 시작 자세 — 검사자가 양손으로 환자의 두정부를 감싸 쥐고, 환자는 검사자의 코(또는 카메라)를 계속 응시한다. 목 근육은 이완시키고, 회전 범위를 미리 확인해 두어야 한다 — 출처: Peter Johns, The HINTS exam (https://youtu.be/1q-VTKPweuk) 294초]
+> [그림 6: Step 3-① 시작 자세 — 검사자가 양손으로 환자의 두부 양측면(측두부)을 감싸 쥐고, 환자는 검사자의 코(또는 카메라)를 계속 응시한다. 목 근육은 이완시키고, 회전 범위를 미리 확인해 두어야 한다 — 출처: Peter Johns, The HINTS exam (https://youtu.be/1q-VTKPweuk) 294초]
 
 ![[HINTS 검사_6.jpg|520]]
 > [그림 7: Step 3-② 신속 회전 — 머리를 좌우로 천천히 흔들어 이완시킨 뒤, 10~20도 범위에서 한쪽으로 빠르게(고속) 돌린다. 회전이 끝나는 순간 눈이 표적에 붙어 있는지 즉시 확인한다. 회전 속도가 느리면 위음성이 된다 — 출처: Peter Johns, The HINTS exam (https://youtu.be/1q-VTKPweuk) 297초]
@@ -309,29 +297,8 @@ graph TD
 
 ## 8. 출처 및 학술 참고 문헌 (References)
 
-1. **Sars C, et al. (2026)**. *When to Use the HINTS Examination in Patients With Dizziness: A Review*. JAMA Neurol (online, 2026-09-21). [https://pubmed.ncbi.nlm.nih.gov/42766300/](https://pubmed.ncbi.nlm.nih.gov/42766300/) · doi:10.1001/jamaneurol.2026.2942
-   - **[연구 요약]**: HINTS는 지속성 어지럼 + 안정 시 자발안진 환자에게만 시행해야 하며, 시행 전 중추 소견 스크리닝이 선행되어야 한다고 정리한 리뷰. 안진 없는 환자에게 시행된 비율이 후향 연구에서 71~97%였고, 일반 신경학적 검진의 민감도는 46.8%(특이도 92.8%)에 그친다는 메타분석을 인용했다. 본 노트의 적응증·사전 스크리닝 절(3장 Step 0)과 핵심 요약의 근거다.
-2. **Edlow JA, Carpenter C, et al. (2023)**. *GRACE-3: Guidelines for Reasonable and Appropriate Care in the Emergency Department — Acute dizziness and vertigo*. Acad Emerg Med 30(5):442–486. [https://pubmed.ncbi.nlm.nih.gov/37166022/](https://pubmed.ncbi.nlm.nih.gov/37166022/)
-   - **[연구 요약]**: 15개 권고. 안진이 있는 AVS에서 훈련된 임상의가 HINTS를 쓰도록 강한 권고(높은 확실성), 손가락 비비기 병용, 안진이 없으면 보행 안정성 평가, 비조영 CT 사용 금지, HINTS 가능 시 MRI 1차 검사 금지, 중추성·애매하면 MRI 확정. 훈련 없이 일상적으로 시행되는 HINTS는 부정확하며 표준진료가 아니라고 명시했다.
-3. **Gottlieb M, et al. (2023)**. *Head impulse, nystagmus, and test of skew examination for diagnosing central causes of acute vestibular syndrome*. Cochrane Database Syst Rev 11:CD015089. [https://pubmed.ncbi.nlm.nih.gov/37916744/](https://pubmed.ncbi.nlm.nih.gov/37916744/)
-   - **[연구 요약]**: 임상 HINTS 민감도 94.0%·특이도 86.9%, HINTS Plus 95.3%·72.9%. 구성 요소별로 두부충동 68.8%/92.5%, 안진 56.8%/98.8%, 편위검사 15.0%/98.7%로 개별 민감도가 낮음을 정량화했다. 근거 확실성은 낮음~매우 낮음.
-4. **Tarnutzer AA, et al. (2023)**. *Impact of Clinician Training Background and Stroke Location on Bedside Diagnostic Test Accuracy in the Acute Vestibular Syndrome — A Meta-Analysis*. Ann Neurol 94(2):295–308. [https://pubmed.ncbi.nlm.nih.gov/37038843/](https://pubmed.ncbi.nlm.nih.gov/37038843/)
-   - **[연구 요약]**: HINTS 95.3%·92.6%, HINTS+ 97.2%·92.4%. AICA 영역 병변에서 HINTS 민감도 84.0%, 두부충동 단독 36.0%로 떨어지며 HINTS+에서 95.7%로 회복됨을 보고. 조기 MRI-DWI 위음성률 15%.
-5. **Anburajan G, Kattah J, Wang Z, Mantokoudis G, Newman-Toker DE, Tarnutzer AA (2026)**. *HINTS+ to diagnose AICA stroke: systematic review of the diagnostic impact of acute unilateral hearing loss in the acute vestibular syndrome*. J Neurol (2026-02-10). [https://pubmed.ncbi.nlm.nih.gov/41665728/](https://pubmed.ncbi.nlm.nih.gov/41665728/) · doi:10.1007/s00415-026-13641-3
-   - **[연구 요약]**: 11편·770명. HINTS 92.7%/91.1%, HINTS+ 95.7%/80.7%. AICA 영역 민감도가 73.3%→91.1%로 상승(+17.8%p). 급성 편측 난청은 50명(중추 29·말초 21)에서 확인, 두부충동 이상이 동반된 AICA 경색에서 효과가 집중됐다.
-6. **Tarnutzer AA, Lee SU, Kim JS, Kaski D (2025)**. *The Challenge of Diagnosing Labyrinthine Stroke — A Critical Review*. Brain Sci 15(7):725. [https://pubmed.ncbi.nlm.nih.gov/40722316/](https://pubmed.ncbi.nlm.nih.gov/40722316/)
-   - **[연구 요약]**: AVS의 약 25%가 중추성이며, 중추성 AVS의 최대 2/3에서 국소 신경징후가 없다. AICA 경색은 미로에만 국한되면 MRI-DWI에도 병변이 나타나지 않아 말초성 난청·전정병증과 감별이 안 될 수 있다. HINTS 84.0%·HINTS+ 95.7% 수치의 원출처를 정리했다.
-7. **Kattah JC, et al. (2009)**. *HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging*. Stroke 40(11):3504–3510. [https://pubmed.ncbi.nlm.nih.gov/19762709/](https://pubmed.ncbi.nlm.nih.gov/19762709/)
-   - **[연구 요약]**: HINTS 3단계 검사의 원전 검증 연구. 조기 MRI-DWI보다 중추성 뇌졸중 검출에 우수함을 보였다.
-8. **Ohle R, et al. (2020)**. *Can Emergency Physicians Accurately Rule Out a Central Cause of Vertigo Using the HINTS Examination? A Systematic Review and Meta-analysis*. Acad Emerg Med 27(9):887–896. [https://pubmed.ncbi.nlm.nih.gov/32167642/](https://pubmed.ncbi.nlm.nih.gov/32167642/)
-   - **[연구 요약]**: 응급의학과 의사가 단독으로 시행한 HINTS는 뇌졸중 배제에 불충분하다고 결론. 시행자 훈련 배경이 정확도에 영향을 준다.
-9. **Nakatsuka M, Molloy EE (2022)**. *The HINTS examination and STANDING algorithm in acute vestibular syndrome: a systematic review and meta-analysis involving frontline point-of-care emergency physicians*. PLoS One 17(5):e0266252. [https://pubmed.ncbi.nlm.nih.gov/35511910/](https://pubmed.ncbi.nlm.nih.gov/35511910/)
-   - **[연구 요약]**: 훈련받은 일선 응급의가 STANDING 알고리즘을 사용할 때 민감도 0.96(0.87–1.00)·특이도 0.88(0.85–0.91). HINTS 단독에 대한 정량 자료는 확보되지 않았다.
-10. **Johns P (2016)**. *The HINTS exam* [시연 영상, 8분 3초, University of Ottawa 응급의학]. [https://youtu.be/1q-VTKPweuk](https://youtu.be/1q-VTKPweuk)
-   - **[연구 요약]**: 안진(원시위·측방) → 편위검사(교대안구가림) → 두부충동검사 순으로 실제 시연하며, 각 요소의 안심 소견과 위험 소견을 눈 확대 화면으로 함께 보여준다. 본 노트 그림 2~8의 스틸컷 출처. 영상은 표준 YouTube 라이선스이며 볼트 로컬 학습용으로 사용한다.
-11. **Wikimedia Commons (2024)**. *File:Vestibulo-ocular reflex EN.svg* [도해, CC BY-SA 4.0]. [https://commons.wikimedia.org/wiki/File:Vestibulo-ocular_reflex_EN.svg](https://commons.wikimedia.org/wiki/File:Vestibulo-ocular_reflex_EN.svg)
-   - **[연구 요약]**: 수평반고리관에서 전정핵·MLF를 거쳐 외향신경·동안신경 핵으로 이어지는 aVOR 회로와, 흥분·억제 색 구분을 보여주는 도해. 본 노트 그림 1의 출처.
+1. Kattah, J. C. et al. (2009). HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging. *Stroke*. 40(11):3504-3510. PMID: 19797188.
 
-> **표기 원칙 안내**: 본 노트의 진단 정확도 수치는 원 논문의 초록·본문에서 확인한 값만 실었다. 한의 치료(침·약침·추나·한약)의 효과 크기는 해당 중재를 직접 검증한 문헌을 확인하지 못해 근거 미확인으로 표기했다.
+2. Tarnutzer, A. A. et al. (2023). Impact of Clinician Training Background and Stroke Location on Bedside Diagnostic Test Accuracy in the Acute Vestibular Syndrome. *Neurol Clin Pract*. 13(3):e200155. PMID: 37038843.
 
-<!-- 보관 태그(1회용·링크오류, 필요시 복원): HINTS, 두부충동검사, 사위편향 -->
+3. Saber Tehrani, A. S. et al. (2024). The Challenge of Diagnosing Labyrinthine Stroke-A Critical Review. *Front Neurol*. 15:1396207. PMID: 40722316.
